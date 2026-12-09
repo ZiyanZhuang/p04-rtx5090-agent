@@ -52,3 +52,5 @@
 [最终候选排序](final-public-selection.md) 对照候选池内部逐轮性能门槛与独立公开表现在两版中的差异。
 
 [v2.29 直接卷积的 dot 复现](v229-dot-operands.md) 分别隔离收缩轴与 BF16 入参变化，记录 kernel 和完整调用耗时。
+
+[Qwen v2.27–v2.30 生成经验](qwen-generation-lessons-v227-v230.md) 汇总收缩轴、FP32 累加、广播、无参考探针与慢候选选型的同卡证据。
