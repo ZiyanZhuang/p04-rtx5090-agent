@@ -7,7 +7,7 @@
 | [R1](independent-r1/report.md) | 融合矩阵、卷积与小归一化 | RTX 5090 公开 9/9 与同卡配对 |
 | [R2](independent-r2/report.md) | 复用设备输入缓冲区 | RTX 5090 公开 9/9 与同卡配对 |
 | [R3](independent-r3/report.md) | 复用编译启动器 | CPU、离线 SM120 和 RTX 5060 功能验证 |
-| [R4](independent-r4/report.md) | 调整窄 3×3 空间 tile | CPU、离线 SM120 和 RTX 5060 功能验证 |
+| [R4](independent-r4/report.md) | 调整窄 3×3 空间 tile | RTX 5090 公开 9/9，[R1 同卡配对](../releases/v2.13/gpu-validation.md) |
 
 [早期生成故障](qwen-lessons.md) 与 [v2.10–v2.11 同卡诊断](qwen-lessons-v210-v211.md) 记录了编译错误、搬运对照、计时波动和后续的生成约束。
 

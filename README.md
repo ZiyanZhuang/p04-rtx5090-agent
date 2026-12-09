@@ -40,7 +40,7 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 | [v2.10](releases/v2.10/) | 现场生成追踪和无参考探针修复 |
 | [v2.11](releases/v2.11/) | 固定生成算术比较搬运路径，[无参考变体补跑](releases/v2.11/variant-recheck.md) |
 | [v2.12](releases/v2.12/) | 单 Task 进程预筛并保留完整校验，[双卡实测](releases/v2.12/gpu-validation.md) |
-| [v2.13](releases/v2.13/) | 窄 1×1 卷积定向生成 |
+| [v2.13](releases/v2.13/) | 窄 1×1 卷积定向生成，[双卡实测](releases/v2.13/gpu-validation.md) |
 | [v2.14](releases/v2.14/) | 识别并跳过同一运行内的重复候选检查 |
 | [v2.15](releases/v2.15/) | 缩短无参考变体探针提示与生成结构 |
 | [v2.16](releases/v2.16/) | 小 LayerNorm 的 pageable 直传对照 |
