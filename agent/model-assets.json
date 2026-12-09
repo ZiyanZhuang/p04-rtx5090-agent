@@ -1,0 +1,39 @@
+{
+  "model": {
+    "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+    "revision": "a13293c9b6e09d4a3d767b3f5cad8e0b8491eb11",
+    "files": [
+      {
+        "name": "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+        "bytes": 10948032,
+        "sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c"
+      },
+      {
+        "name": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+        "bytes": 27989660224,
+        "sha256": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634"
+      },
+      {
+        "name": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+        "bytes": 4897230240,
+        "sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7"
+      }
+    ]
+  },
+  "runtime": {
+    "tag": "b13098",
+    "directory": "llama-b13098-cuda12",
+    "archives": {
+      "llama": {
+        "name": "llama-b13098-bin-ubuntu-cuda-12.8-x64.tar.gz",
+        "bytes": 230601263,
+        "sha256": "ee4399e082e5c7e0a8020c19b258ed02e412eb4bc9d7e741601d9640d1dd1716"
+      },
+      "cuda": {
+        "name": "cudart-llama-b13098-bin-ubuntu-cuda-12.8-x64.tar.gz",
+        "bytes": 594379732,
+        "sha256": "900fd70d0e548873cb749794075e079171f573db9e948e013a2fbbfd39639d58"
+      }
+    }
+  }
+}
