@@ -19,4 +19,6 @@ v2.18 的两份直接卷积都编译成功，但在四种开发形状上数值�
 
 生成指引应要求模型按当前张量 stride 核对输入、权重和输出的地址。对连续 NCHW，输入通道步长是 `H * W`，相邻列步长是 1。`.contiguous()` 保持维度语义。验证可以先用稀疏非对称输入排查偏移，随后再跑全量数值、状态和性能用例。
 
+v2.21 的首个直接卷积暴露了另一类问题。生成代码把静态循环上下界先存入未声明为 `tl.constexpr` 的局部变量，Triton 3.3 拒绝编译。之后的修订触发可选预筛 90 秒上限。应把固定且短的 stencil 循环和按通道分块的运行时循环分别讲清楚。预筛退出保住了本轮公开、压力和无参考变体回执。[v2.21 双卡结果](../releases/v2.21/gpu-validation.md) · [Triton `static_range` 文档](https://triton-lang.org/main/python-api/generated/triton.language.static_range.html)
+
 [同卡分段数据](v211-stage-profile.md) · [相同输入上的 v2.12/v2.13](v212-v213-matched.md) · [v2.18 预筛限时](../releases/v2.18/report.md) · [v2.19 矩阵开发计时](../releases/v2.19/report.md)
