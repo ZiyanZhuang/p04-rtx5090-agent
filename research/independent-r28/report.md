@@ -6,8 +6,4 @@
 
 探针源码 SHA-256 为 `f5a3890edfea0408d2eca49a4243d0059972bcdfed71c1c6eaff057848e2b733`。
 
-本次发布记录 CPU、离线编译和 RTX 5060 功能验证。RTX 5090 的端到端数据待后续配对。
-
-复现公开数学检查时，可从课程官网获取第四题公开 ZIP。将包中的 `reference.py`、`check.py` 和 `cases.json` 分别复制为 `p04__reference.py`、`p04__check.py` 和 `p04__cases.json`，再将同一目录传入 `python verify.py`。可选 `--compile-blackwell` 检查 Triton 的 `sm_120` 编译。
-
-[第四题公开资料](https://mlsys.github.io/projects/#project-4)
+在有 CUDA 12.9 的 Worker 解包执行 `python3 -B hmm-capability/probe.py --device 0`。这一路径仅查询 GPU 属性。[RTX 5090 实测](gpu-validation.md)

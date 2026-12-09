@@ -6,8 +6,10 @@
 
 对照源码 SHA-256 为 `cf02f73dfb980fc065e9685792df5910b7614a2089d699b6312729aba174eba3`。
 
-本次发布记录 CPU、离线编译和 RTX 5060 功能验证。RTX 5090 的端到端数据待后续配对。
+本次计时来自 CPU 模拟。以同一个公开检查输入目录执行探针。
 
-复现公开数学检查时，可从课程官网获取第四题公开 ZIP。将包中的 `reference.py`、`check.py` 和 `cases.json` 分别复制为 `p04__reference.py`、`p04__check.py` 和 `p04__cases.json`，再将同一目录传入 `python verify.py`。可选 `--compile-blackwell` 检查 Triton 的 `sm_120` 编译。
+`python3 -B independent-r25/probe.py --public-payload "$PUBLIC_INPUTS" --output r25-cpu.json`
+
+复现公开数学检查时，可从课程官网获取第四题公开 ZIP。将包中的 `reference.py`、`check.py` 和 `cases.json` 分别复制为 `p04__reference.py`、`p04__check.py` 和 `p04__cases.json`，再用该目录作为下方 CPU 复测的 `PUBLIC_INPUTS`。
 
 [第四题公开资料](https://mlsys.github.io/projects/#project-4)

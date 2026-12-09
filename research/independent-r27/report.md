@@ -6,8 +6,10 @@
 
 探针源码 SHA-256 为 `85bc9313ab6523d2dc462a49922d9dc07d5a4b5856c8a215c8438777d51b5b20`。
 
-本次发布记录 CPU、离线编译和 RTX 5060 功能验证。RTX 5090 的端到端数据待后续配对。
+RTX 5090 对照使用经过组件清单核验的现场生成设备函数。
 
-复现公开数学检查时，可从课程官网获取第四题公开 ZIP。将包中的 `reference.py`、`check.py` 和 `cases.json` 分别复制为 `p04__reference.py`、`p04__check.py` 和 `p04__cases.json`，再将同一目录传入 `python verify.py`。可选 `--compile-blackwell` 检查 Triton 的 `sm_120` 编译。
+[窄 3×3 配对](gpu-validation.md) · [小 LayerNorm 配对](norm-validation.md)
+
+同卡验证使用自行从课程官网取得的第四题公开资料，保留 `cases.json`、`check.py` 和 `reference.py` 原名。
 
 [第四题公开资料](https://mlsys.github.io/projects/#project-4)

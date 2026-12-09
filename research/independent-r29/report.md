@@ -6,8 +6,8 @@
 
 对照源码 SHA-256 为 `f1694e9cd8539da8e77d90a80f269717c9f338c16688cb9ce7e89e1e2d684e05`。
 
-本次发布记录 CPU、离线编译和 RTX 5060 功能验证。RTX 5090 的端到端数据待后续配对。
+真卡同算术配对复用原 R16 绑定。运行 `python3 -B independent-r29/compare_worker.py --help` 查看输入。 [RTX 5090 实测](gpu-validation.md)
 
-复现公开数学检查时，可从课程官网获取第四题公开 ZIP。将包中的 `reference.py`、`check.py` 和 `cases.json` 分别复制为 `p04__reference.py`、`p04__check.py` 和 `p04__cases.json`，再将同一目录传入 `python verify.py`。可选 `--compile-blackwell` 检查 Triton 的 `sm_120` 编译。
+同卡验证使用自行从课程官网取得的第四题公开资料，保留 `cases.json`、`check.py` 和 `reference.py` 原名。
 
 [第四题公开资料](https://mlsys.github.io/projects/#project-4)

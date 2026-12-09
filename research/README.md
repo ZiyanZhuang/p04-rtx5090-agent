@@ -30,9 +30,10 @@
 | [R24](independent-r24/report.md) | 小输出使用映射宿主缓冲区 | [真卡路由、CUDA 活动和端到端耗时](independent-r24/gpu-validation.md) |
 | [R25](independent-r25/report.md) | 比较重复设备查询 | CPU 模拟配对节省 61.4 ns，入口沿用 R16 |
 | [R26](independent-r26/report.md) | 小 LayerNorm 的 pageable 输出提前触页 | [同卡配对与独立驻留探测，无稳定收益](independent-r26/gpu-validation.md) |
-| [R27](independent-r27/report.md) | 固定现场算术，单独对照通用 D2H 回传 | [窄 3×3 同卡配对](independent-r27/gpu-validation.md) · [小 LayerNorm 对照](independent-r27/norm-validation.md) |
+| [R27](independent-r27/report.md) | 固定现场算术，单独对照通用 D2H 回传 | [窄 3×3 同卡配对](independent-r27/gpu-validation.md) · [卷积复测](independent-r27/conv-holdout.md) · [小 LayerNorm](independent-r27/norm-validation.md) |
 | [R28](independent-r28/report.md) | 查询普通 pageable 内存能否由 GPU 直接访问 | [RTX 5090 实测能力](independent-r28/gpu-validation.md) |
 | [R29](independent-r29/report.md) | 对照窄 3×3 的归约块宽度 32 与 64 | [同卡结果，64×64 为 0/3 过 2×](independent-r29/gpu-validation.md) |
+| [R30](independent-r30/report.md) | 缓存不可变 CUDA 目标元数据 | CPU 模拟新增守卫开销，沿用 R16 |
 
 [早期生成故障](qwen-lessons.md) 与 [v2.10–v2.11 同卡诊断](qwen-lessons-v210-v211.md) 记录了编译错误、搬运对照、计时波动和后续的生成约束。
 
@@ -47,3 +48,5 @@
 [Qwen CPU MoE 放置对照](model-placement-order-study.md) 记录了相反启动顺序下的真实生成耗时、解码速率和实际上下文。
 
 [最终候选排序](final-public-selection.md) 对照候选池内部逐轮性能门槛与独立公开表现在两版中的差异。
+
+[v2.29 直接卷积的 dot 复现](v229-dot-operands.md) 分别隔离收缩轴与 BF16 入参变化，记录 kernel 和完整调用耗时。
