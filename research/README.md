@@ -18,3 +18,4 @@
 [分段剖析](v211-stage-profile.md) 给出窄卷积、小 LayerNorm 和较宽 LayerNorm 的 H2D、计算、D2H、主机暂存及端到端时间。
 [v2.12 与 v2.13 同输入复测](v212-v213-matched.md) 比较了固定面板上的各算子族失分。
 [现场生成算子的失速分析](qwen-generated-operator-notes.md) 对照 17 个哈希核验的组件与实际 GPU 分段结果。
+[固定 v2.13 算术的搬运对照](v213-transport-controlled.md) 记录了两个矩阵和两个归一化诊断形状。
