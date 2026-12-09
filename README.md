@@ -8,6 +8,7 @@
 [v2.10–v2.11 实测诊断](research/qwen-lessons-v210-v211.md) 提供任务失分拆解、同算术搬运试验与卷积生成约束。
 
 [独立对照 R1](research/independent-r1/report.md) 和 [输入缓冲复用 R2](research/independent-r2/report.md) 提供算子研究源码、逐版本增量及双卡流程中同一 Task 卡上的配对结果。两组公开 GPU 检查均为 9/9。第二版的输入缓冲复用在两项重点小算子上均降低了本次配对加速。
+[独立算子实验目录](research/) 也收录 R3、R4 的启动器和窄卷积 tile 对照。
 
 ## 算子配方
 
