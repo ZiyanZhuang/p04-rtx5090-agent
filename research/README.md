@@ -41,3 +41,5 @@
 [v2.20 直接卷积的 CUDA 分段](v220-direct-kernel-profile.md) 区分了已通过数值校验的生成算术与 CPU/GPU 搬运开销。
 
 [Qwen CPU MoE 放置对照](model-placement-order-study.md) 记录了相反启动顺序下的真实生成耗时、解码速率和实际上下文。
+
+[最终候选排序](final-public-selection.md) 对照候选池内部逐轮性能门槛与独立公开表现在两版中的差异。

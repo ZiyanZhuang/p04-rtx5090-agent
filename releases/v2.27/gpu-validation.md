@@ -15,8 +15,11 @@ Agent 读取公开第四题环境后调用 Qwen 13 次，13 次均生成文本�
 
 无参考变体的探针在生成后被既有 AST 约束拒绝，回执的最后错误为 `Generated module requested an unsupported operation: getattr`。探针两次尝试后都没有留下自测结果，最终变体是 `partial`，完整 Worker 为 `FAILED`，用时 1,028.224 秒。外部检查实际完成。下一版提示应要求按接口名直接调用 `submission` 的声明导出，避免动态反射并保留独立 oracle 与具名 fixture 字段。
 
+1×1 初稿和修订的四条搬运路线都通过数值与资源验证。修订把开发集最慢速比从 1.426× 提到 1.460×，普通 pageable 两次都快于输入锁页暂存。最终发布的 3×3 专用路线通过回退处理 1×1。直接 3×3 的初稿在 `tl.dot(w_tile, x_tile)` 被编译器拒绝，修订版成功运行，pageable 的最慢开发速比为 1.309×。后续需要拆测完整调用的搬运、分派和 kernel 时间。
+
 ## 回执
 
 - SCO `pt-ic9f4lu3`，用只读观察器 `pt-7vc4ydkz` 恢复 AFS 终态。恢复记录 SHA-256 `f24fa77764a45aa76abb6f9b3530001f74b5b09a1a37ee73a415fa96acd927cb`。
 - 双卡应用终态 SHA-256 `0368e7bf1b22686811846e1d5144ce9d5b0227a8b2d23cacf5574af782799ceb`，压力摘要 `7fd55101b792cd67128189b9998f7e8fdbd9416ffb4a1f20df0db24fca1124cb`，专项配对 `0be7705858505b177cf578a444a0feedbf717810709ee4c55210b6cf12ff7d53`。
+- 候选回执 `pt-y59zns6v`，SHA-256 `d24cac88d5bdc4688e02ed44d070ebdec79610ef5857469d94f83912265420e6`。
 - 冻结 BA/BB 输入 SHA-256 `8e299feedc60c4927f465a66e8d197eecaee4ba7b6401365a750365aff800467`。本次为独立预演。
