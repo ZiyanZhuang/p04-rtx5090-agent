@@ -2,7 +2,7 @@
 
 用于学习与复现实验的 GPU 编程 Agent。读取实际题面和数据清单，在 Agent 卡上离线调用 Qwen4，现场生成计算实现，再通过 Task 卡编译、校验、计时和选型。运行记录保存输入摘要、生成组件的校验和、验证结果与最终实现。
 
-[`agent/`](agent/) 展示已验证的 **v2.6** 基线源码。[v2.9](releases/v2.9/report.md) 记录最新一轮实验及其验证限制。[阶段测量](measurements.md) 记录 64×64 窄输出卷积、小 LayerNorm 和搬运路径的实测。
+[`agent/`](agent/) 展示已验证的 **v2.6** 基线源码。[v2.10](releases/v2.10/report.md) 记录最新一轮实验及其验证限制。[阶段测量](measurements.md) 记录 64×64 窄输出卷积、小 LayerNorm 和搬运路径的实测。
 
 [Qwen 算子生成诊断](research/qwen-lessons.md) 记录编译错误、无参考探针、端到端搬运开销，以及同卡对照计划。
 
@@ -35,5 +35,6 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 | [v2.7](releases/v2.7/) | 小算子搬运对照 |
 | [v2.8](releases/v2.8/) | CUDA 分段剖析和提示词配方库 |
 | [v2.9](releases/v2.9/) | 3×3 专用生成及小归一化搬运复测 |
+| [v2.10](releases/v2.10/) | 现场生成追踪和无参考探针修复 |
 
 版本报告区分公开正确性、独立压力代理分、资源检查及无参考变体验证。测试面板与正式评测各有自己的结果。原创源码按 [MIT License](LICENSE) 发布。
