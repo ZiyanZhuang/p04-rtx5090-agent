@@ -11,8 +11,10 @@
 | [R5](independent-r5/report.md) | 原生 WMMA 卷积与完整主机调用 | RTX 5090 公开 9/9，[完整调用配对](native-r5-r6-matched.md) |
 | [R6](independent-r6/report.md) | 同一原生 kernel，工作区由调用方分配 | RTX 5090 公开 9/9，[完整调用配对](native-r5-r6-matched.md) |
 | [R7](independent-r7/report.md) | 按实测兼容版本复用编译启动器 | RTX 5090 公开 9/9，[启用缓存的同卡复测](independent-r7/gpu-validation.md) |
+| [R8](independent-r8/report.md) | 固定 R1 cubin，合并主机入队 | RTX 5060 五组功能通过，排队复测 5090 |
 
 [早期生成故障](qwen-lessons.md) 与 [v2.10–v2.11 同卡诊断](qwen-lessons-v210-v211.md) 记录了编译错误、搬运对照、计时波动和后续的生成约束。
 
 [分段剖析](v211-stage-profile.md) 给出窄卷积、小 LayerNorm 和较宽 LayerNorm 的 H2D、计算、D2H、主机暂存及端到端时间。
 [v2.12 与 v2.13 同输入复测](v212-v213-matched.md) 比较了固定面板上的各算子族失分。
+[现场生成算子的失速分析](qwen-generated-operator-notes.md) 对照 17 个哈希核验的组件与实际 GPU 分段结果。
