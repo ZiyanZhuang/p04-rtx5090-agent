@@ -35,7 +35,7 @@
 | [R29](independent-r29/report.md) | 对照窄 3×3 的归约块宽度 32 与 64 | [同卡结果，64×64 为 0/3 过 2×](independent-r29/gpu-validation.md) |
 | [R30](independent-r30/report.md) | 缓存不可变 CUDA 目标元数据 | CPU 模拟新增守卫开销，沿用 R16 |
 | [R31](independent-r31/report.md) | 对照窄 3×3 的 Triton 流水级数 3 与 1 | [同卡端到端与真实寄存器](independent-r31/gpu-validation.md) |
-| [R32](independent-r32/report.md) | 合并当次 Tensor 元数据检查 | [真卡配对](independent-r32/gpu-validation.md) |
+| [R32](independent-r32/report.md) | 合并当次 Tensor 元数据检查 | [真卡配对](independent-r32/gpu-validation.md) · [新形状复测](independent-r32/holdout-validation.md) |
 
 [早期生成故障](qwen-lessons.md) 与 [v2.10–v2.11 同卡诊断](qwen-lessons-v210-v211.md) 记录了编译错误、搬运对照、计时波动和后续的生成约束。
 
