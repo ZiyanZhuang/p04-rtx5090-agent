@@ -2,7 +2,7 @@
 
 用于学习与复现实验的 GPU 编程 Agent。读取实际题面和数据清单，在 Agent 卡上离线调用 Qwen4，现场生成计算实现，再通过 Task 卡编译、校验、计时和选型。运行记录保存输入摘要、生成组件的校验和、验证结果与最终实现。
 
-[`agent/`](agent/) 展示已验证的 **v2.6** 基线源码。[v2.11](releases/v2.11/report.md) 记录最新一轮实验及其验证范围。[阶段测量](measurements.md) 记录 64×64 窄输出卷积、小 LayerNorm 和搬运路径的实测。
+[`agent/`](agent/) 展示已验证的 **v2.6** 基线源码。[版本归档](#版本归档) 列出后续的发布和实测结果。[阶段测量](measurements.md) 记录 64×64 窄输出卷积、小 LayerNorm 和搬运路径的实测。
 
 [Qwen 算子生成诊断](research/qwen-lessons.md) 记录编译错误、无参考探针、端到端搬运开销，以及同卡对照计划。
 [v2.10–v2.11 实测诊断](research/qwen-lessons-v210-v211.md) 提供任务失分拆解、同算术搬运试验与卷积生成约束。
@@ -45,5 +45,6 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 | [v2.15](releases/v2.15/) | 缩短无参考变体探针提示与生成结构，[实测和异常定位](releases/v2.15/variant-recheck.md) |
 | [v2.16](releases/v2.16/) | 小 LayerNorm 的 pageable 直传对照 |
 | [v2.17](releases/v2.17/) | 无参考探针独立参考异常修复，[双卡专项实测](releases/v2.17/variant-recheck.md) |
+| [v2.18](releases/v2.18/) | 可选卷积预筛超时和子进程清理，双卡复测进行中 |
 
 版本报告区分公开正确性、独立压力代理分、资源检查及无参考变体验证。测试面板与正式评测各有自己的结果。原创源码按 [MIT License](LICENSE) 发布。
