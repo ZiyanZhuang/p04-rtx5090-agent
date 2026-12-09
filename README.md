@@ -42,5 +42,6 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 | [v2.12](releases/v2.12/) | 单 Task 进程预筛并保留完整校验 |
 | [v2.13](releases/v2.13/) | 窄 1×1 卷积定向生成 |
 | [v2.14](releases/v2.14/) | 识别并跳过同一运行内的重复候选检查 |
+| [v2.15](releases/v2.15/) | 缩短无参考变体探针提示与生成结构 |
 
 版本报告区分公开正确性、独立压力代理分、资源检查及无参考变体验证。测试面板与正式评测各有自己的结果。原创源码按 [MIT License](LICENSE) 发布。
