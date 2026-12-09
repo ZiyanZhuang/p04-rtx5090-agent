@@ -46,7 +46,8 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 | [v2.16](releases/v2.16/) | 小 LayerNorm 的 pageable 直传对照，[双卡阶段回执](releases/v2.16/gpu-validation.md) |
 | [v2.17](releases/v2.17/) | 无参考探针独立参考异常修复，[双卡专项实测](releases/v2.17/variant-recheck.md) |
 | [v2.18](releases/v2.18/) | 可选卷积预筛超时和子进程清理，[双卡结果](releases/v2.18/gpu-validation.md) |
-| [v2.19](releases/v2.19/) | 两种矩阵压力形状纳入开发计时 |
+| [v2.19](releases/v2.19/) | 两种矩阵压力形状纳入开发计时，[双卡结果](releases/v2.19/gpu-validation.md) |
 | [v2.20](releases/v2.20/) | 窄 3×3 现场生成时提示复用输入 stencil |
+| [v2.21](releases/v2.21/) | 窄 3×3 现场生成时明确输入与权重 stride |
 
 版本报告区分公开正确性、独立压力代理分、资源检查及无参考变体验证。测试面板与正式评测各有自己的结果。原创源码按 [MIT License](LICENSE) 发布。
