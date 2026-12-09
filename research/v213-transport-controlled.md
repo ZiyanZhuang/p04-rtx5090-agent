@@ -24,4 +24,6 @@
 
 默认配置下，20 个长块与同一计时窗出现限流的 20 个块完全重合，分布在三个执行位置，分别为 7、7、6 个。换用单线程也改变了常规耗时。例如，小 LayerNorm 的直接传输中位数从 121.35 降至 83.07 µs，参考从 205.46 降至 156.22 µs。该样本说明 Worker 的 CPU 配额和线程设置会显著影响端到端测量。本节作为独立诊断，原三轮和压力代理分照常保留。`throttled_usec` 是 cgroup 计数，不能直接从单次调用墙钟扣除。[Linux cgroup CPU 计数](https://docs.kernel.org/admin-guide/cgroup-v2.html#cpu-interface-files)
 
+同配额规格的第二个 Worker 扩展到 1、4、8、14、64 线程，每种设置 144 块。64 线程又出现 18 个超过 40 ms 且同窗限流的块，1、4、8、14 线程都为 0。在小 LayerNorm 上，1 线程直传 83.87 µs、暂存 113.53 µs，4 线程直传 97.18 µs、暂存 90.76 µs。传输路径的优先级会随主机设置翻转。现有 Agent 启动器默认请求 4 个 OpenMP 线程，外层测评进程的实际线程数依各自运行环境确定。
+
 [现场生成算子的失速分析](qwen-generated-operator-notes.md) · [v2.13 双卡验证](../releases/v2.13/gpu-validation.md)
