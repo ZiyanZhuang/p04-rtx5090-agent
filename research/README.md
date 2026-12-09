@@ -28,6 +28,7 @@
 | [R22](independent-r22/report.md) | 对照输入及输出锁页暂存 | [同卡配对与缓冲区边界](independent-r22/gpu-validation.md) |
 | [R23](independent-r23/report.md) | 单独尝试小输出锁页暂存 | [同卡初测](independent-r23/gpu-validation.md) · [换形状复测](independent-r23/holdout-validation.md) |
 | [R24](independent-r24/report.md) | 小输出使用映射宿主缓冲区 | [真卡路由、CUDA 活动和端到端耗时](independent-r24/gpu-validation.md) |
+| [R25](independent-r25/report.md) | 比较重复设备查询 | CPU 模拟配对节省 61.4 ns，入口沿用 R16 |
 
 [早期生成故障](qwen-lessons.md) 与 [v2.10–v2.11 同卡诊断](qwen-lessons-v210-v211.md) 记录了编译错误、搬运对照、计时波动和后续的生成约束。
 
