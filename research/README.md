@@ -32,6 +32,7 @@
 | [R26](independent-r26/report.md) | 小 LayerNorm 的 pageable 输出提前触页 | [同卡配对与独立驻留探测，无稳定收益](independent-r26/gpu-validation.md) |
 | [R27](independent-r27/report.md) | 固定现场算术，单独对照通用 D2H 回传 | [窄 3×3 同卡配对](independent-r27/gpu-validation.md) · [小 LayerNorm 对照](independent-r27/norm-validation.md) |
 | [R28](independent-r28/report.md) | 查询普通 pageable 内存能否由 GPU 直接访问 | [RTX 5090 实测能力](independent-r28/gpu-validation.md) |
+| [R29](independent-r29/report.md) | 对照窄 3×3 的归约块宽度 32 与 64 | [同卡结果，64×64 为 0/3 过 2×](independent-r29/gpu-validation.md) |
 
 [早期生成故障](qwen-lessons.md) 与 [v2.10–v2.11 同卡诊断](qwen-lessons-v210-v211.md) 记录了编译错误、搬运对照、计时波动和后续的生成约束。
 
