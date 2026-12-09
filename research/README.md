@@ -21,6 +21,13 @@
 | [R15](independent-r15/report.md) | C++ 合并本次 Tensor 分配与入队 | [RTX 5090 实际构建、公开 9/9、64×64 中位 79.55 µs](independent-r15/gpu-validation.md) |
 | [R16](independent-r16/report.md) | 小 LayerNorm 使用 C++ 交付 | [RTX 5090 公开 9/9，主要小 LN 中位 100.52 µs](independent-r16/gpu-validation.md) |
 | [R17](independent-r17/report.md) | 交付路径扩展到窄 1×1 卷积 | [RTX 5090 公开 9/9，窄 1×1 中位 83.15 µs](independent-r17/gpu-validation.md) |
+| [R18](independent-r18/report.md) | 窄 1×1 有界原生路径 | [八形状配对与 512 KiB 边界](independent-r18/gpu-validation.md) |
+| [R19](independent-r19/report.md) | 尝试单个原生工作区 | [原生分配及自然顺序复核](independent-r19/gpu-validation.md) |
+| [R20](independent-r20/report.md) | 细分 Python、驱动和 C++ 延时 | [同卡分段和等价形状桶](independent-r20/gpu-validation.md) |
+| [R21](independent-r21/report.md) | 跟踪小归一化与窄卷积的 CUDA 调用和 DMA | [RTX 5090 分段结果](independent-r21/gpu-validation.md) |
+| [R22](independent-r22/report.md) | 对照输入及输出锁页暂存 | [同卡配对与缓冲区边界](independent-r22/gpu-validation.md) |
+| [R23](independent-r23/report.md) | 单独尝试小输出锁页暂存 | [同卡初测](independent-r23/gpu-validation.md) · [换形状复测](independent-r23/holdout-validation.md) |
+| [R24](independent-r24/report.md) | 小输出使用映射宿主缓冲区 | [真卡路由、CUDA 活动和端到端耗时](independent-r24/gpu-validation.md) |
 
 [早期生成故障](qwen-lessons.md) 与 [v2.10–v2.11 同卡诊断](qwen-lessons-v210-v211.md) 记录了编译错误、搬运对照、计时波动和后续的生成约束。
 
@@ -31,3 +38,5 @@
 [v2.18 与 v2.19 的匹配困难集复测](v218-v219-matched-holdout.md) 记录新种子下两个冻结生成产物的同卡表现。
 [R11 的空间布局分解](independent-r11/layout-grid.md) 控制长宽、输入通道和体量，比较计时与各 CUDA 阶段。
 [v2.20 直接卷积的 CUDA 分段](v220-direct-kernel-profile.md) 区分了已通过数值校验的生成算术与 CPU/GPU 搬运开销。
+
+[Qwen CPU MoE 放置对照](model-placement-order-study.md) 记录了相反启动顺序下的真实生成耗时、解码速率和实际上下文。
