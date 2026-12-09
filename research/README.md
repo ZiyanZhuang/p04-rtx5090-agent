@@ -14,7 +14,7 @@
 | [R8](independent-r8/report.md) | 固定 R1 cubin，合并主机入队 | [RTX 5090 公开 9/9 与同卡分段](independent-r8/gpu-validation.md) |
 | [R9](independent-r9/report.md) | 共享库路径在导入时预建 | [RTX 5090 公开 9/9，同库同卡复测](independent-r9/gpu-validation.md) |
 | [R10](independent-r10/report.md) | 试测预组装原生 launch 参数 | RTX 5060 的 108 对 GPU 输出一致，计时收益不稳定，保留 R9 源码 |
-| [R11](independent-r11/report.md) | 一次新分配承载设备 X 与 Y | RTX 5060 两条 stream 功能验证，RTX 5090 同卡对照进行中 |
+| [R11](independent-r11/report.md) | 一次新分配承载设备 X 与 Y | [RTX 5090 公开 9/9，64×64 有 4/6 轮超过 2×](independent-r11/gpu-validation.md) |
 
 [早期生成故障](qwen-lessons.md) 与 [v2.10–v2.11 同卡诊断](qwen-lessons-v210-v211.md) 记录了编译错误、搬运对照、计时波动和后续的生成约束。
 
@@ -22,3 +22,4 @@
 [v2.12 与 v2.13 同输入复测](v212-v213-matched.md) 比较了固定面板上的各算子族失分。
 [现场生成算子的失速分析](qwen-generated-operator-notes.md) 对照 17 个哈希核验的组件与实际 GPU 分段结果。
 [固定 v2.13 算术的搬运对照](v213-transport-controlled.md) 记录了两个矩阵和两个归一化诊断形状。
+[v2.18 与 v2.19 的匹配困难集复测](v218-v219-matched-holdout.md) 记录新种子下两个冻结生成产物的同卡表现。
