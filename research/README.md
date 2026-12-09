@@ -18,6 +18,7 @@
 | [R12](independent-r12/report.md) | 复测参数地址及输入字节数 | RTX 5060 的 144 对逐位相同，计时不足以采用，保留 R11 源码 |
 | [R13](independent-r13/report.md) | 小 LayerNorm 复用 R1 cubin 和原生交付路径 | [RTX 5090 公开 9/9，小 LayerNorm 中位 98.38 µs](independent-r13/gpu-validation.md) |
 | [R14](independent-r14/report.md) | 当次锁页暂存较大卷积输入 | RTX 5060 两组各40对正确，计时均较慢，保留 R11 源码 |
+| [R15](independent-r15/report.md) | C++ 合并本次 Tensor 分配与入队 | [RTX 5090 实际构建、公开 9/9、64×64 中位 79.55 µs](independent-r15/gpu-validation.md) |
 
 [早期生成故障](qwen-lessons.md) 与 [v2.10–v2.11 同卡诊断](qwen-lessons-v210-v211.md) 记录了编译错误、搬运对照、计时波动和后续的生成约束。
 
