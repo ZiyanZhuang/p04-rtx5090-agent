@@ -38,7 +38,7 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 | [v2.8](releases/v2.8/) | CUDA 分段剖析和提示词配方库 |
 | [v2.9](releases/v2.9/) | 3×3 专用生成及小归一化搬运复测 |
 | [v2.10](releases/v2.10/) | 现场生成追踪和无参考探针修复 |
-| [v2.11](releases/v2.11/) | 固定生成算术比较搬运路径 |
+| [v2.11](releases/v2.11/) | 固定生成算术比较搬运路径，[无参考变体补跑](releases/v2.11/variant-recheck.md) |
 | [v2.12](releases/v2.12/) | 单 Task 进程预筛并保留完整校验 |
 | [v2.13](releases/v2.13/) | 窄 1×1 卷积定向生成 |
 | [v2.14](releases/v2.14/) | 识别并跳过同一运行内的重复候选检查 |
