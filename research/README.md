@@ -14,3 +14,4 @@
 [早期生成故障](qwen-lessons.md) 与 [v2.10–v2.11 同卡诊断](qwen-lessons-v210-v211.md) 记录了编译错误、搬运对照、计时波动和后续的生成约束。
 
 [分段剖析](v211-stage-profile.md) 给出窄卷积、小 LayerNorm 和较宽 LayerNorm 的 H2D、计算、D2H、主机暂存及端到端时间。
+[v2.12 与 v2.13 同输入复测](v212-v213-matched.md) 比较了固定面板上的各算子族失分。
