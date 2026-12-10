@@ -1,0 +1,989 @@
+{
+  "host_timer_rounds": [
+    {
+      "binding_ns": [
+        {
+          "inclusive": 59173,
+          "pageable_cpu_output_allocate": 571,
+          "queue_call": 56117,
+          "torch_workspace_allocate": 2008
+        },
+        {
+          "inclusive": 60884,
+          "pageable_cpu_output_allocate": 1049,
+          "queue_call": 57209,
+          "torch_workspace_allocate": 2186
+        },
+        {
+          "inclusive": 58726,
+          "pageable_cpu_output_allocate": 1052,
+          "queue_call": 55230,
+          "torch_workspace_allocate": 2000
+        },
+        {
+          "inclusive": 68520,
+          "pageable_cpu_output_allocate": 1136,
+          "queue_call": 64953,
+          "torch_workspace_allocate": 1958
+        },
+        {
+          "inclusive": 59833,
+          "pageable_cpu_output_allocate": 1022,
+          "queue_call": 56244,
+          "torch_workspace_allocate": 2142
+        },
+        {
+          "inclusive": 67283,
+          "pageable_cpu_output_allocate": 809,
+          "queue_call": 63814,
+          "torch_workspace_allocate": 2196
+        },
+        {
+          "inclusive": 67368,
+          "pageable_cpu_output_allocate": 987,
+          "queue_call": 63818,
+          "torch_workspace_allocate": 2075
+        },
+        {
+          "inclusive": 67463,
+          "pageable_cpu_output_allocate": 1344,
+          "queue_call": 63393,
+          "torch_workspace_allocate": 2300
+        },
+        {
+          "inclusive": 65069,
+          "pageable_cpu_output_allocate": 869,
+          "queue_call": 61806,
+          "torch_workspace_allocate": 1864
+        },
+        {
+          "inclusive": 66227,
+          "pageable_cpu_output_allocate": 1255,
+          "queue_call": 62658,
+          "torch_workspace_allocate": 1876
+        },
+        {
+          "inclusive": 66061,
+          "pageable_cpu_output_allocate": 1431,
+          "queue_call": 62356,
+          "torch_workspace_allocate": 1886
+        },
+        {
+          "inclusive": 63783,
+          "pageable_cpu_output_allocate": 1061,
+          "queue_call": 60382,
+          "torch_workspace_allocate": 1919
+        },
+        {
+          "inclusive": 65006,
+          "pageable_cpu_output_allocate": 961,
+          "queue_call": 61733,
+          "torch_workspace_allocate": 1887
+        },
+        {
+          "inclusive": 66455,
+          "pageable_cpu_output_allocate": 1039,
+          "queue_call": 63048,
+          "torch_workspace_allocate": 1884
+        },
+        {
+          "inclusive": 64106,
+          "pageable_cpu_output_allocate": 986,
+          "queue_call": 60730,
+          "torch_workspace_allocate": 1971
+        },
+        {
+          "inclusive": 65959,
+          "pageable_cpu_output_allocate": 1311,
+          "queue_call": 62255,
+          "torch_workspace_allocate": 1950
+        },
+        {
+          "inclusive": 64843,
+          "pageable_cpu_output_allocate": 1043,
+          "queue_call": 61226,
+          "torch_workspace_allocate": 2078
+        },
+        {
+          "inclusive": 61646,
+          "pageable_cpu_output_allocate": 933,
+          "queue_call": 58318,
+          "torch_workspace_allocate": 1971
+        },
+        {
+          "inclusive": 62148,
+          "pageable_cpu_output_allocate": 1141,
+          "queue_call": 58623,
+          "torch_workspace_allocate": 1898
+        },
+        {
+          "inclusive": 60644,
+          "pageable_cpu_output_allocate": 685,
+          "queue_call": 57706,
+          "torch_workspace_allocate": 1797
+        }
+      ],
+      "order": [
+        "r16",
+        "r21"
+      ],
+      "queue_ns": [
+        {
+          "d2h_api": 23934,
+          "explicit_stream_sync": 744,
+          "h2d_api": 27848,
+          "inclusive": 55882,
+          "kernel_enqueue_api": 3247
+        },
+        {
+          "d2h_api": 24083,
+          "explicit_stream_sync": 757,
+          "h2d_api": 28937,
+          "inclusive": 56991,
+          "kernel_enqueue_api": 3103
+        },
+        {
+          "d2h_api": 24485,
+          "explicit_stream_sync": 725,
+          "h2d_api": 26646,
+          "inclusive": 55048,
+          "kernel_enqueue_api": 3081
+        },
+        {
+          "d2h_api": 24252,
+          "explicit_stream_sync": 754,
+          "h2d_api": 36865,
+          "inclusive": 64860,
+          "kernel_enqueue_api": 2901
+        },
+        {
+          "d2h_api": 16012,
+          "explicit_stream_sync": 756,
+          "h2d_api": 35828,
+          "inclusive": 56149,
+          "kernel_enqueue_api": 3417
+        },
+        {
+          "d2h_api": 23817,
+          "explicit_stream_sync": 842,
+          "h2d_api": 35722,
+          "inclusive": 63524,
+          "kernel_enqueue_api": 3023
+        },
+        {
+          "d2h_api": 23944,
+          "explicit_stream_sync": 744,
+          "h2d_api": 35721,
+          "inclusive": 63559,
+          "kernel_enqueue_api": 3039
+        },
+        {
+          "d2h_api": 24976,
+          "explicit_stream_sync": 720,
+          "h2d_api": 34562,
+          "inclusive": 63110,
+          "kernel_enqueue_api": 2760
+        },
+        {
+          "d2h_api": 23516,
+          "explicit_stream_sync": 691,
+          "h2d_api": 34387,
+          "inclusive": 61563,
+          "kernel_enqueue_api": 2887
+        },
+        {
+          "d2h_api": 23855,
+          "explicit_stream_sync": 662,
+          "h2d_api": 35126,
+          "inclusive": 62596,
+          "kernel_enqueue_api": 2870
+        },
+        {
+          "d2h_api": 23461,
+          "explicit_stream_sync": 656,
+          "h2d_api": 34907,
+          "inclusive": 62116,
+          "kernel_enqueue_api": 2993
+        },
+        {
+          "d2h_api": 22309,
+          "explicit_stream_sync": 649,
+          "h2d_api": 34277,
+          "inclusive": 60150,
+          "kernel_enqueue_api": 2796
+        },
+        {
+          "d2h_api": 22712,
+          "explicit_stream_sync": 644,
+          "h2d_api": 34958,
+          "inclusive": 61497,
+          "kernel_enqueue_api": 3080
+        },
+        {
+          "d2h_api": 23376,
+          "explicit_stream_sync": 676,
+          "h2d_api": 35688,
+          "inclusive": 62984,
+          "kernel_enqueue_api": 3164
+        },
+        {
+          "d2h_api": 22986,
+          "explicit_stream_sync": 690,
+          "h2d_api": 33636,
+          "inclusive": 60484,
+          "kernel_enqueue_api": 3070
+        },
+        {
+          "d2h_api": 23755,
+          "explicit_stream_sync": 736,
+          "h2d_api": 34341,
+          "inclusive": 61986,
+          "kernel_enqueue_api": 3048
+        },
+        {
+          "d2h_api": 24162,
+          "explicit_stream_sync": 689,
+          "h2d_api": 32920,
+          "inclusive": 60965,
+          "kernel_enqueue_api": 3103
+        },
+        {
+          "d2h_api": 23731,
+          "explicit_stream_sync": 638,
+          "h2d_api": 30724,
+          "inclusive": 58252,
+          "kernel_enqueue_api": 3080
+        },
+        {
+          "d2h_api": 23586,
+          "explicit_stream_sync": 709,
+          "h2d_api": 31093,
+          "inclusive": 58418,
+          "kernel_enqueue_api": 2951
+        },
+        {
+          "d2h_api": 23542,
+          "explicit_stream_sync": 638,
+          "h2d_api": 30389,
+          "inclusive": 57639,
+          "kernel_enqueue_api": 2985
+        }
+      ],
+      "r16_host_ns": [
+        79721,
+        74915,
+        69490,
+        76310,
+        78589,
+        84646,
+        82084,
+        78788,
+        77688,
+        76964,
+        80519,
+        75390,
+        77052,
+        77985,
+        73236,
+        71889,
+        71831,
+        70142,
+        78768,
+        70315
+      ],
+      "r21_host_ns": [
+        75560,
+        79225,
+        74158,
+        82694,
+        81285,
+        82301,
+        80762,
+        82143,
+        79324,
+        80110,
+        79430,
+        77203,
+        77989,
+        78658,
+        77041,
+        78916,
+        77711,
+        75230,
+        74733,
+        73789
+      ],
+      "stream": "default"
+    },
+    {
+      "binding_ns": [
+        {
+          "inclusive": 62462,
+          "pageable_cpu_output_allocate": 6876,
+          "queue_call": 53238,
+          "torch_workspace_allocate": 1955
+        },
+        {
+          "inclusive": 51463,
+          "pageable_cpu_output_allocate": 882,
+          "queue_call": 48008,
+          "torch_workspace_allocate": 2112
+        },
+        {
+          "inclusive": 63636,
+          "pageable_cpu_output_allocate": 907,
+          "queue_call": 60504,
+          "torch_workspace_allocate": 1832
+        },
+        {
+          "inclusive": 62849,
+          "pageable_cpu_output_allocate": 1099,
+          "queue_call": 59416,
+          "torch_workspace_allocate": 1899
+        },
+        {
+          "inclusive": 58990,
+          "pageable_cpu_output_allocate": 1144,
+          "queue_call": 55387,
+          "torch_workspace_allocate": 1995
+        },
+        {
+          "inclusive": 58538,
+          "pageable_cpu_output_allocate": 750,
+          "queue_call": 55476,
+          "torch_workspace_allocate": 1891
+        },
+        {
+          "inclusive": 58488,
+          "pageable_cpu_output_allocate": 1369,
+          "queue_call": 54409,
+          "torch_workspace_allocate": 2234
+        },
+        {
+          "inclusive": 58463,
+          "pageable_cpu_output_allocate": 1122,
+          "queue_call": 55084,
+          "torch_workspace_allocate": 1810
+        },
+        {
+          "inclusive": 56616,
+          "pageable_cpu_output_allocate": 582,
+          "queue_call": 53716,
+          "torch_workspace_allocate": 1900
+        },
+        {
+          "inclusive": 57043,
+          "pageable_cpu_output_allocate": 849,
+          "queue_call": 53901,
+          "torch_workspace_allocate": 1863
+        },
+        {
+          "inclusive": 56104,
+          "pageable_cpu_output_allocate": 784,
+          "queue_call": 52939,
+          "torch_workspace_allocate": 1891
+        },
+        {
+          "inclusive": 50301,
+          "pageable_cpu_output_allocate": 604,
+          "queue_call": 47460,
+          "torch_workspace_allocate": 1851
+        },
+        {
+          "inclusive": 57824,
+          "pageable_cpu_output_allocate": 1183,
+          "queue_call": 53917,
+          "torch_workspace_allocate": 2215
+        },
+        {
+          "inclusive": 56384,
+          "pageable_cpu_output_allocate": 976,
+          "queue_call": 53123,
+          "torch_workspace_allocate": 1907
+        },
+        {
+          "inclusive": 55628,
+          "pageable_cpu_output_allocate": 580,
+          "queue_call": 52911,
+          "torch_workspace_allocate": 1767
+        },
+        {
+          "inclusive": 49427,
+          "pageable_cpu_output_allocate": 805,
+          "queue_call": 46131,
+          "torch_workspace_allocate": 2051
+        },
+        {
+          "inclusive": 53866,
+          "pageable_cpu_output_allocate": 659,
+          "queue_call": 50951,
+          "torch_workspace_allocate": 1898
+        },
+        {
+          "inclusive": 55096,
+          "pageable_cpu_output_allocate": 747,
+          "queue_call": 52026,
+          "torch_workspace_allocate": 1912
+        },
+        {
+          "inclusive": 55770,
+          "pageable_cpu_output_allocate": 1172,
+          "queue_call": 51716,
+          "torch_workspace_allocate": 2400
+        },
+        {
+          "inclusive": 53586,
+          "pageable_cpu_output_allocate": 922,
+          "queue_call": 50528,
+          "torch_workspace_allocate": 1729
+        }
+      ],
+      "order": [
+        "r21",
+        "r16"
+      ],
+      "queue_ns": [
+        {
+          "d2h_api": 16502,
+          "explicit_stream_sync": 645,
+          "h2d_api": 31894,
+          "inclusive": 53147,
+          "kernel_enqueue_api": 4009
+        },
+        {
+          "d2h_api": 16145,
+          "explicit_stream_sync": 698,
+          "h2d_api": 26992,
+          "inclusive": 47892,
+          "kernel_enqueue_api": 3937
+        },
+        {
+          "d2h_api": 23679,
+          "explicit_stream_sync": 681,
+          "h2d_api": 32613,
+          "inclusive": 60403,
+          "kernel_enqueue_api": 3323
+        },
+        {
+          "d2h_api": 22901,
+          "explicit_stream_sync": 640,
+          "h2d_api": 32296,
+          "inclusive": 59310,
+          "kernel_enqueue_api": 3382
+        },
+        {
+          "d2h_api": 23591,
+          "explicit_stream_sync": 634,
+          "h2d_api": 27954,
+          "inclusive": 55282,
+          "kernel_enqueue_api": 3001
+        },
+        {
+          "d2h_api": 23724,
+          "explicit_stream_sync": 674,
+          "h2d_api": 27333,
+          "inclusive": 55361,
+          "kernel_enqueue_api": 3536
+        },
+        {
+          "d2h_api": 22953,
+          "explicit_stream_sync": 629,
+          "h2d_api": 27234,
+          "inclusive": 54172,
+          "kernel_enqueue_api": 3265
+        },
+        {
+          "d2h_api": 24177,
+          "explicit_stream_sync": 683,
+          "h2d_api": 26613,
+          "inclusive": 54977,
+          "kernel_enqueue_api": 3391
+        },
+        {
+          "d2h_api": 23647,
+          "explicit_stream_sync": 694,
+          "h2d_api": 26294,
+          "inclusive": 53623,
+          "kernel_enqueue_api": 2889
+        },
+        {
+          "d2h_api": 22706,
+          "explicit_stream_sync": 642,
+          "h2d_api": 26889,
+          "inclusive": 53772,
+          "kernel_enqueue_api": 3456
+        },
+        {
+          "d2h_api": 22896,
+          "explicit_stream_sync": 605,
+          "h2d_api": 26116,
+          "inclusive": 52820,
+          "kernel_enqueue_api": 3117
+        },
+        {
+          "d2h_api": 16352,
+          "explicit_stream_sync": 665,
+          "h2d_api": 26668,
+          "inclusive": 47371,
+          "kernel_enqueue_api": 3592
+        },
+        {
+          "d2h_api": 23797,
+          "explicit_stream_sync": 738,
+          "h2d_api": 26205,
+          "inclusive": 53824,
+          "kernel_enqueue_api": 2996
+        },
+        {
+          "d2h_api": 23673,
+          "explicit_stream_sync": 615,
+          "h2d_api": 24955,
+          "inclusive": 52926,
+          "kernel_enqueue_api": 3604
+        },
+        {
+          "d2h_api": 23984,
+          "explicit_stream_sync": 621,
+          "h2d_api": 24587,
+          "inclusive": 52839,
+          "kernel_enqueue_api": 3566
+        },
+        {
+          "d2h_api": 17581,
+          "explicit_stream_sync": 654,
+          "h2d_api": 24111,
+          "inclusive": 46010,
+          "kernel_enqueue_api": 3562
+        },
+        {
+          "d2h_api": 23493,
+          "explicit_stream_sync": 605,
+          "h2d_api": 23780,
+          "inclusive": 50873,
+          "kernel_enqueue_api": 2904
+        },
+        {
+          "d2h_api": 24103,
+          "explicit_stream_sync": 701,
+          "h2d_api": 23601,
+          "inclusive": 51927,
+          "kernel_enqueue_api": 3432
+        },
+        {
+          "d2h_api": 24018,
+          "explicit_stream_sync": 667,
+          "h2d_api": 23919,
+          "inclusive": 51610,
+          "kernel_enqueue_api": 2918
+        },
+        {
+          "d2h_api": 23715,
+          "explicit_stream_sync": 659,
+          "h2d_api": 23127,
+          "inclusive": 50450,
+          "kernel_enqueue_api": 2849
+        }
+      ],
+      "r16_host_ns": [
+        74332,
+        76399,
+        76367,
+        70497,
+        72988,
+        69240,
+        66227,
+        70314,
+        66622,
+        68129,
+        69091,
+        66599,
+        66504,
+        65266,
+        64277,
+        62277,
+        67113,
+        60637,
+        60100,
+        64266
+      ],
+      "r21_host_ns": [
+        78128,
+        69112,
+        77733,
+        76121,
+        72855,
+        72262,
+        71553,
+        71538,
+        70549,
+        70721,
+        69805,
+        63136,
+        71116,
+        68740,
+        68812,
+        62359,
+        65726,
+        68856,
+        68207,
+        65747
+      ],
+      "stream": "alternate"
+    },
+    {
+      "binding_ns": [
+        {
+          "inclusive": 56071,
+          "pageable_cpu_output_allocate": 516,
+          "queue_call": 53232,
+          "torch_workspace_allocate": 1931
+        },
+        {
+          "inclusive": 59138,
+          "pageable_cpu_output_allocate": 558,
+          "queue_call": 56146,
+          "torch_workspace_allocate": 1989
+        },
+        {
+          "inclusive": 57694,
+          "pageable_cpu_output_allocate": 854,
+          "queue_call": 54369,
+          "torch_workspace_allocate": 1984
+        },
+        {
+          "inclusive": 57241,
+          "pageable_cpu_output_allocate": 1041,
+          "queue_call": 53820,
+          "torch_workspace_allocate": 1913
+        },
+        {
+          "inclusive": 57972,
+          "pageable_cpu_output_allocate": 795,
+          "queue_call": 54547,
+          "torch_workspace_allocate": 2173
+        },
+        {
+          "inclusive": 63658,
+          "pageable_cpu_output_allocate": 709,
+          "queue_call": 60587,
+          "torch_workspace_allocate": 1911
+        },
+        {
+          "inclusive": 59793,
+          "pageable_cpu_output_allocate": 681,
+          "queue_call": 56833,
+          "torch_workspace_allocate": 1894
+        },
+        {
+          "inclusive": 56431,
+          "pageable_cpu_output_allocate": 641,
+          "queue_call": 53576,
+          "torch_workspace_allocate": 1812
+        },
+        {
+          "inclusive": 55399,
+          "pageable_cpu_output_allocate": 598,
+          "queue_call": 52515,
+          "torch_workspace_allocate": 1903
+        },
+        {
+          "inclusive": 59266,
+          "pageable_cpu_output_allocate": 1003,
+          "queue_call": 55973,
+          "torch_workspace_allocate": 1815
+        },
+        {
+          "inclusive": 65553,
+          "pageable_cpu_output_allocate": 651,
+          "queue_call": 62149,
+          "torch_workspace_allocate": 2287
+        },
+        {
+          "inclusive": 55853,
+          "pageable_cpu_output_allocate": 727,
+          "queue_call": 52868,
+          "torch_workspace_allocate": 1890
+        },
+        {
+          "inclusive": 54586,
+          "pageable_cpu_output_allocate": 702,
+          "queue_call": 51569,
+          "torch_workspace_allocate": 1907
+        },
+        {
+          "inclusive": 54648,
+          "pageable_cpu_output_allocate": 584,
+          "queue_call": 51654,
+          "torch_workspace_allocate": 1971
+        },
+        {
+          "inclusive": 54546,
+          "pageable_cpu_output_allocate": 572,
+          "queue_call": 51670,
+          "torch_workspace_allocate": 1913
+        },
+        {
+          "inclusive": 52971,
+          "pageable_cpu_output_allocate": 678,
+          "queue_call": 50068,
+          "torch_workspace_allocate": 1831
+        },
+        {
+          "inclusive": 56686,
+          "pageable_cpu_output_allocate": 641,
+          "queue_call": 53549,
+          "torch_workspace_allocate": 2120
+        },
+        {
+          "inclusive": 52267,
+          "pageable_cpu_output_allocate": 529,
+          "queue_call": 49533,
+          "torch_workspace_allocate": 1766
+        },
+        {
+          "inclusive": 51713,
+          "pageable_cpu_output_allocate": 560,
+          "queue_call": 48819,
+          "torch_workspace_allocate": 1937
+        },
+        {
+          "inclusive": 54448,
+          "pageable_cpu_output_allocate": 714,
+          "queue_call": 51503,
+          "torch_workspace_allocate": 1738
+        }
+      ],
+      "order": [
+        "r16",
+        "r21"
+      ],
+      "queue_ns": [
+        {
+          "d2h_api": 24303,
+          "explicit_stream_sync": 649,
+          "h2d_api": 24854,
+          "inclusive": 53161,
+          "kernel_enqueue_api": 3253
+        },
+        {
+          "d2h_api": 25801,
+          "explicit_stream_sync": 825,
+          "h2d_api": 26129,
+          "inclusive": 55931,
+          "kernel_enqueue_api": 3081
+        },
+        {
+          "d2h_api": 23407,
+          "explicit_stream_sync": 791,
+          "h2d_api": 26989,
+          "inclusive": 54274,
+          "kernel_enqueue_api": 2980
+        },
+        {
+          "d2h_api": 23027,
+          "explicit_stream_sync": 717,
+          "h2d_api": 26915,
+          "inclusive": 53701,
+          "kernel_enqueue_api": 2953
+        },
+        {
+          "d2h_api": 24430,
+          "explicit_stream_sync": 671,
+          "h2d_api": 26190,
+          "inclusive": 54461,
+          "kernel_enqueue_api": 3071
+        },
+        {
+          "d2h_api": 24094,
+          "explicit_stream_sync": 693,
+          "h2d_api": 32702,
+          "inclusive": 60511,
+          "kernel_enqueue_api": 2913
+        },
+        {
+          "d2h_api": 23466,
+          "explicit_stream_sync": 729,
+          "h2d_api": 29384,
+          "inclusive": 56768,
+          "kernel_enqueue_api": 3100
+        },
+        {
+          "d2h_api": 24742,
+          "explicit_stream_sync": 705,
+          "h2d_api": 24791,
+          "inclusive": 53326,
+          "kernel_enqueue_api": 2997
+        },
+        {
+          "d2h_api": 24564,
+          "explicit_stream_sync": 665,
+          "h2d_api": 23979,
+          "inclusive": 52453,
+          "kernel_enqueue_api": 3154
+        },
+        {
+          "d2h_api": 24447,
+          "explicit_stream_sync": 744,
+          "h2d_api": 27536,
+          "inclusive": 55886,
+          "kernel_enqueue_api": 3079
+        },
+        {
+          "d2h_api": 35137,
+          "explicit_stream_sync": 695,
+          "h2d_api": 23154,
+          "inclusive": 62093,
+          "kernel_enqueue_api": 3008
+        },
+        {
+          "d2h_api": 24250,
+          "explicit_stream_sync": 697,
+          "h2d_api": 24685,
+          "inclusive": 52777,
+          "kernel_enqueue_api": 3054
+        },
+        {
+          "d2h_api": 24134,
+          "explicit_stream_sync": 642,
+          "h2d_api": 23802,
+          "inclusive": 51514,
+          "kernel_enqueue_api": 2830
+        },
+        {
+          "d2h_api": 25493,
+          "explicit_stream_sync": 673,
+          "h2d_api": 22407,
+          "inclusive": 51564,
+          "kernel_enqueue_api": 2906
+        },
+        {
+          "d2h_api": 23685,
+          "explicit_stream_sync": 678,
+          "h2d_api": 23927,
+          "inclusive": 51581,
+          "kernel_enqueue_api": 3206
+        },
+        {
+          "d2h_api": 23506,
+          "explicit_stream_sync": 656,
+          "h2d_api": 22579,
+          "inclusive": 49995,
+          "kernel_enqueue_api": 3174
+        },
+        {
+          "d2h_api": 24658,
+          "explicit_stream_sync": 661,
+          "h2d_api": 24921,
+          "inclusive": 53452,
+          "kernel_enqueue_api": 3131
+        },
+        {
+          "d2h_api": 23925,
+          "explicit_stream_sync": 673,
+          "h2d_api": 21743,
+          "inclusive": 49475,
+          "kernel_enqueue_api": 3048
+        },
+        {
+          "d2h_api": 23894,
+          "explicit_stream_sync": 678,
+          "h2d_api": 20803,
+          "inclusive": 48731,
+          "kernel_enqueue_api": 3248
+        },
+        {
+          "d2h_api": 25601,
+          "explicit_stream_sync": 709,
+          "h2d_api": 22054,
+          "inclusive": 51426,
+          "kernel_enqueue_api": 2959
+        }
+      ],
+      "r16_host_ns": [
+        65168,
+        68045,
+        70975,
+        69623,
+        68489,
+        78456,
+        73494,
+        67768,
+        65338,
+        69934,
+        70340,
+        67223,
+        67694,
+        63757,
+        65287,
+        63079,
+        76532,
+        79398,
+        68441,
+        69001
+      ],
+      "r21_host_ns": [
+        75943,
+        75878,
+        72780,
+        70449,
+        70941,
+        78139,
+        72983,
+        69037,
+        67749,
+        71656,
+        78181,
+        67938,
+        66974,
+        66479,
+        66706,
+        64783,
+        68467,
+        64699,
+        64264,
+        66440
+      ],
+      "stream": "default"
+    }
+  ],
+  "r21_archive_sha256": "aed05aebe0895c57822311ce90f210583da5151aee226ac6907aa2a65e071335",
+  "separate_cupti_windows": [
+    {
+      "kernel_end_minus_d2h_api_start_us": 4.3798828125,
+      "kernel_us": 4.416
+    },
+    {
+      "kernel_end_minus_d2h_api_start_us": 5.54296875,
+      "kernel_us": 3.616
+    },
+    {
+      "kernel_end_minus_d2h_api_start_us": 8.4033203125,
+      "kernel_us": 3.616
+    },
+    {
+      "kernel_end_minus_d2h_api_start_us": 8.416015625,
+      "kernel_us": 3.616
+    },
+    {
+      "kernel_end_minus_d2h_api_start_us": 8.3095703125,
+      "kernel_us": 3.616
+    },
+    {
+      "kernel_end_minus_d2h_api_start_us": 8.4404296875,
+      "kernel_us": 3.616
+    },
+    {
+      "kernel_end_minus_d2h_api_start_us": 8.3056640625,
+      "kernel_us": 3.839
+    }
+  ],
+  "workload": {
+    "B": 1,
+    "Cin": 32,
+    "Cout": 8,
+    "H": 64,
+    "W": 64,
+    "family": "conv",
+    "kernel": 3
+  }
+}

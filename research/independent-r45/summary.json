@@ -1,0 +1,79 @@
+{
+  "historical_separate_profiler": {
+    "kernel_end_minus_d2h_start_us": {
+      "max": 8.4404296875,
+      "median": 8.3095703125,
+      "min": 4.3798828125
+    },
+    "samples": 7
+  },
+  "host_samples": 60,
+  "native_binding_intervals": {
+    "inclusive": {
+      "max_ns": 68520,
+      "median_ns": 58513.0,
+      "p95_nearest_rank_ns": 67283
+    },
+    "pageable_cpu_output_allocate": {
+      "max_ns": 6876,
+      "median_ns": 861.5,
+      "p95_nearest_rank_ns": 1344
+    },
+    "queue_call": {
+      "max_ns": 64953,
+      "median_ns": 54815.5,
+      "p95_nearest_rank_ns": 63393
+    },
+    "torch_workspace_allocate": {
+      "max_ns": 2400,
+      "median_ns": 1912.5,
+      "p95_nearest_rank_ns": 2234
+    }
+  },
+  "output_allocation_over_5us": [
+    {
+      "binding_ns": {
+        "inclusive": 62462,
+        "pageable_cpu_output_allocate": 6876,
+        "queue_call": 53238,
+        "torch_workspace_allocate": 1955
+      },
+      "call": 1,
+      "queue_ns": {
+        "d2h_api": 16502,
+        "explicit_stream_sync": 645,
+        "h2d_api": 31894,
+        "inclusive": 53147,
+        "kernel_enqueue_api": 4009
+      },
+      "r16_host_ns": 74332,
+      "r21_host_ns": 78128,
+      "round": 2,
+      "stream": "alternate"
+    }
+  ],
+  "output_allocation_per_round": [
+    {
+      "max_ns": 1431,
+      "median_ns": 1041.0,
+      "p95_nearest_rank_ns": 1344,
+      "round": 1,
+      "stream": "default"
+    },
+    {
+      "max_ns": 6876,
+      "median_ns": 894.5,
+      "p95_nearest_rank_ns": 1369,
+      "round": 2,
+      "stream": "alternate"
+    },
+    {
+      "max_ns": 1041,
+      "median_ns": 664.5,
+      "p95_nearest_rank_ns": 1003,
+      "round": 3,
+      "stream": "default"
+    }
+  ],
+  "r21_archive_sha256": "aed05aebe0895c57822311ce90f210583da5151aee226ac6907aa2a65e071335"
+}

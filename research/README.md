@@ -84,3 +84,5 @@
 [R39 小 LayerNorm 映射输入](independent-r39/report.md) 将跨 PCIe 的输入读取从显式 H2D 移入同一 kernel，比较同缓冲区和同算术。
 
 [R39 同卡结果](independent-r39/RESULTS.md) 固定算术和资源，测得映射输入省去显式 H2D 后仍在 kernel 内读取 PCIe 数据。
+
+[R45 窄卷积 CPU 输出分配](independent-r45/report.md) 从 60 条实卡历史计时复算新普通 CPU 输出的分配成本，解释当前为何优先测试其它阶段。
