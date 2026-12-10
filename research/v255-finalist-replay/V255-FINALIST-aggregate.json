@@ -1,0 +1,476 @@
+{
+  "binding": {
+    "archive_manifest_sha256": "606ebeb2c292470c910b71d16813ab927394cac4c82e6c53c94d6f6f9d2ad10d",
+    "candidates": {
+      "challenger": {
+        "entry": "submission.py",
+        "files": {
+          "dense.py": "43ee9c539a1d6846bdcc88f563906628d0534195dcd3a7aae24352473d62d69c",
+          "original/dense.py": "371ce2aa966775ad8f14793760feb5024833d928e7804b68287ac64baf40c70f",
+          "original/submission.py": "03c13595de0bfa2b6731bca701aaac4d1f807919ad91b09b758d09c4583d54a6",
+          "submission.py": "625dc62a4fae654ac24478544d3f7ece73256f0598a2dbc1b8e4bd77a5fda2cc"
+        },
+        "route": "focused-norm-row-small-pageable"
+      },
+      "incumbent": {
+        "entry": "submission.py",
+        "files": {
+          "dense.py": "371ce2aa966775ad8f14793760feb5024833d928e7804b68287ac64baf40c70f",
+          "submission.py": "03c13595de0bfa2b6731bca701aaac4d1f807919ad91b09b758d09c4583d54a6"
+        },
+        "route": "bounded-1"
+      }
+    },
+    "decision_sha256": "8f9b49a53a7279ce43367b655f787836b3ba350c802d03bdb751b3967d849244",
+    "historical_qualification": {
+      "challenger": {
+        "probe_cases": 12,
+        "public_correctness": 9,
+        "public_floor": 2.249561318162842,
+        "resource_qualified": true
+      },
+      "incumbent": {
+        "probe_cases": 12,
+        "public_correctness": 9,
+        "public_floor": 2.178828408150625,
+        "resource_qualified": true
+      }
+    },
+    "public_files_sha256": {
+      "cases.json": "0c5382046b2d4eb9b0c8739bd22715c05e9d1b0d1b97469e568b28cdb3bf315d",
+      "check.py": "f69f9feba1cd7ae343b328dd51818b330df9c4f0745b2b7d9f98c07669ddde44",
+      "reference.py": "605f7461892d3b67081f91685ae2fd48095f61b33a23ca5bbcfc6676f7f28b4e"
+    },
+    "source_bytes": 51622,
+    "strict_pool_candidates": 7
+  },
+  "challenger_faster_of_nine": 3,
+  "comparison": [
+    {
+      "challenger_faster": 1,
+      "id": "public-matrix-1",
+      "median_seconds": {
+        "challenger": 0.0003932340070605278,
+        "incumbent": 0.00039003286510705946,
+        "reference": 0.0009991297498345374
+      }
+    },
+    {
+      "challenger_faster": 1,
+      "id": "public-conv-1",
+      "median_seconds": {
+        "challenger": 0.0001039275899529457,
+        "incumbent": 0.00010344795882701873,
+        "reference": 0.0003266168758273125
+      }
+    },
+    {
+      "challenger_faster": 1,
+      "id": "public-norm-1",
+      "median_seconds": {
+        "challenger": 0.00048407558351755143,
+        "incumbent": 0.0004774617031216621,
+        "reference": 0.0009267615154385566
+      }
+    }
+  ],
+  "complete": true,
+  "correctness": [
+    {
+      "arms": {
+        "challenger": {
+          "cpu_bf16": true,
+          "official_tolerance": true
+        },
+        "incumbent": {
+          "cpu_bf16": true,
+          "official_tolerance": true
+        }
+      },
+      "id": "public-matrix-0",
+      "seed": 4100
+    },
+    {
+      "arms": {
+        "challenger": {
+          "cpu_bf16": true,
+          "official_tolerance": true
+        },
+        "incumbent": {
+          "cpu_bf16": true,
+          "official_tolerance": true
+        }
+      },
+      "id": "public-matrix-1",
+      "seed": 4101
+    },
+    {
+      "arms": {
+        "challenger": {
+          "cpu_bf16": true,
+          "official_tolerance": true
+        },
+        "incumbent": {
+          "cpu_bf16": true,
+          "official_tolerance": true
+        }
+      },
+      "id": "public-matrix-2",
+      "seed": 4102
+    },
+    {
+      "arms": {
+        "challenger": {
+          "cpu_bf16": true,
+          "official_tolerance": true
+        },
+        "incumbent": {
+          "cpu_bf16": true,
+          "official_tolerance": true
+        }
+      },
+      "id": "public-conv-0",
+      "seed": 4200
+    },
+    {
+      "arms": {
+        "challenger": {
+          "cpu_bf16": true,
+          "official_tolerance": true
+        },
+        "incumbent": {
+          "cpu_bf16": true,
+          "official_tolerance": true
+        }
+      },
+      "id": "public-conv-1",
+      "seed": 4201
+    },
+    {
+      "arms": {
+        "challenger": {
+          "cpu_bf16": true,
+          "official_tolerance": true
+        },
+        "incumbent": {
+          "cpu_bf16": true,
+          "official_tolerance": true
+        }
+      },
+      "id": "public-conv-2",
+      "seed": 4202
+    },
+    {
+      "arms": {
+        "challenger": {
+          "cpu_bf16": true,
+          "official_tolerance": true
+        },
+        "incumbent": {
+          "cpu_bf16": true,
+          "official_tolerance": true
+        }
+      },
+      "id": "public-norm-0",
+      "seed": 4300
+    },
+    {
+      "arms": {
+        "challenger": {
+          "cpu_bf16": true,
+          "official_tolerance": true
+        },
+        "incumbent": {
+          "cpu_bf16": true,
+          "official_tolerance": true
+        }
+      },
+      "id": "public-norm-1",
+      "seed": 4301
+    },
+    {
+      "arms": {
+        "challenger": {
+          "cpu_bf16": true,
+          "official_tolerance": true
+        },
+        "incumbent": {
+          "cpu_bf16": true,
+          "official_tolerance": true
+        }
+      },
+      "id": "public-norm-2",
+      "seed": 4302
+    }
+  ],
+  "correctness_passed": {
+    "challenger": 9,
+    "incumbent": 9
+  },
+  "hardware": {
+    "assigned_physical_gpu_verified": true,
+    "capability": [
+      12,
+      0
+    ],
+    "cuda_runtime": "12.9",
+    "name": "NVIDIA GeForce RTX 5090",
+    "tf32_cudnn": false,
+    "tf32_matmul": false,
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "torch_interop_threads": 64,
+    "torch_threads": 64,
+    "uid": 65534,
+    "visible": 1
+  },
+  "official_score": false,
+  "paired_minimum_of_nine_speedups": {
+    "challenger": 1.6056694490360015,
+    "incumbent": 0.05959769646067936
+  },
+  "protocol": {
+    "host_timing": true,
+    "measurements": 5,
+    "rounds": 3,
+    "time_unit": "mean_seconds_per_measured_call",
+    "warmups": 5
+  },
+  "resource_retested": false,
+  "timing": [
+    {
+      "id": "public-matrix-1",
+      "rounds": [
+        {
+          "errors": {},
+          "order": [
+            "reference",
+            "incumbent",
+            "challenger"
+          ],
+          "outputs": {
+            "challenger": {
+              "cpu_bf16": true,
+              "official_tolerance": true
+            },
+            "incumbent": {
+              "cpu_bf16": true,
+              "official_tolerance": true
+            }
+          },
+          "round": 1,
+          "seconds": {
+            "challenger": 0.0003932340070605278,
+            "incumbent": 0.00039003286510705946,
+            "reference": 0.0009991297498345374
+          }
+        },
+        {
+          "errors": {},
+          "order": [
+            "incumbent",
+            "challenger",
+            "reference"
+          ],
+          "outputs": {
+            "challenger": {
+              "cpu_bf16": true,
+              "official_tolerance": true
+            },
+            "incumbent": {
+              "cpu_bf16": true,
+              "official_tolerance": true
+            }
+          },
+          "round": 2,
+          "seconds": {
+            "challenger": 0.0004049813374876976,
+            "incumbent": 0.016627788357436658,
+            "reference": 0.0009909778833389281
+          }
+        },
+        {
+          "errors": {},
+          "order": [
+            "challenger",
+            "reference",
+            "incumbent"
+          ],
+          "outputs": {
+            "challenger": {
+              "cpu_bf16": true,
+              "official_tolerance": true
+            },
+            "incumbent": {
+              "cpu_bf16": true,
+              "official_tolerance": true
+            }
+          },
+          "round": 3,
+          "seconds": {
+            "challenger": 0.00039067137986421586,
+            "incumbent": 0.0003866683691740036,
+            "reference": 0.01714976653456688
+          }
+        }
+      ],
+      "seed": 4101
+    },
+    {
+      "id": "public-conv-1",
+      "rounds": [
+        {
+          "errors": {},
+          "order": [
+            "incumbent",
+            "challenger",
+            "reference"
+          ],
+          "outputs": {
+            "challenger": {
+              "cpu_bf16": true,
+              "official_tolerance": true
+            },
+            "incumbent": {
+              "cpu_bf16": true,
+              "official_tolerance": true
+            }
+          },
+          "round": 1,
+          "seconds": {
+            "challenger": 0.00010659806430339814,
+            "incumbent": 0.00010658800601959229,
+            "reference": 0.0003460375592112541
+          }
+        },
+        {
+          "errors": {},
+          "order": [
+            "challenger",
+            "reference",
+            "incumbent"
+          ],
+          "outputs": {
+            "challenger": {
+              "cpu_bf16": true,
+              "official_tolerance": true
+            },
+            "incumbent": {
+              "cpu_bf16": true,
+              "official_tolerance": true
+            }
+          },
+          "round": 2,
+          "seconds": {
+            "challenger": 0.0001039275899529457,
+            "incumbent": 0.00010344795882701873,
+            "reference": 0.0003266168758273125
+          }
+        },
+        {
+          "errors": {},
+          "order": [
+            "reference",
+            "incumbent",
+            "challenger"
+          ],
+          "outputs": {
+            "challenger": {
+              "cpu_bf16": true,
+              "official_tolerance": true
+            },
+            "incumbent": {
+              "cpu_bf16": true,
+              "official_tolerance": true
+            }
+          },
+          "round": 3,
+          "seconds": {
+            "challenger": 8.415747433900833e-05,
+            "incumbent": 9.812973439693451e-05,
+            "reference": 0.000323253870010376
+          }
+        }
+      ],
+      "seed": 4201
+    },
+    {
+      "id": "public-norm-1",
+      "rounds": [
+        {
+          "errors": {},
+          "order": [
+            "challenger",
+            "reference",
+            "incumbent"
+          ],
+          "outputs": {
+            "challenger": {
+              "cpu_bf16": true,
+              "official_tolerance": true
+            },
+            "incumbent": {
+              "cpu_bf16": true,
+              "official_tolerance": true
+            }
+          },
+          "round": 1,
+          "seconds": {
+            "challenger": 0.0005703007802367211,
+            "incumbent": 0.0004774617031216621,
+            "reference": 0.0009157145395874977
+          }
+        },
+        {
+          "errors": {},
+          "order": [
+            "reference",
+            "incumbent",
+            "challenger"
+          ],
+          "outputs": {
+            "challenger": {
+              "cpu_bf16": true,
+              "official_tolerance": true
+            },
+            "incumbent": {
+              "cpu_bf16": true,
+              "official_tolerance": true
+            }
+          },
+          "round": 2,
+          "seconds": {
+            "challenger": 0.00048407558351755143,
+            "incumbent": 0.0004758531227707863,
+            "reference": 0.0009267615154385566
+          }
+        },
+        {
+          "errors": {},
+          "order": [
+            "incumbent",
+            "challenger",
+            "reference"
+          ],
+          "outputs": {
+            "challenger": {
+              "cpu_bf16": true,
+              "official_tolerance": true
+            },
+            "incumbent": {
+              "cpu_bf16": true,
+              "official_tolerance": true
+            }
+          },
+          "round": 3,
+          "seconds": {
+            "challenger": 0.0004683302715420723,
+            "incumbent": 0.0004804493859410286,
+            "reference": 0.016794851049780846
+          }
+        }
+      ],
+      "seed": 4301
+    }
+  ],
+  "verified_receipt_sha256": "a809b5bad327d2b60aa242605f4e052a7ad03150b6668fcc57ac5299cbb0c00d"
+}

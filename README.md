@@ -96,6 +96,6 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 
 [R41 宽 LayerNorm 同卡结果](research/independent-r41/R6-RESULTS.md) · [v2.44 同源委托对照](research/v244-norm-forwarding/report.md)
 
-[v2.41 与 v2.55 同卡困难集复测](research/v241-v255-matched-dw-dx.md)
+[v2.41 与 v2.55 同卡困难集复测](research/v241-v255-matched-dw-dx.md) · [v2.55 同次终选配对](research/v255-finalist-replay/RESULTS.md)
 
 [R42 窄 3×3 设备查询对照](research/independent-r42/report.md)
