@@ -8,7 +8,7 @@
 
 [卷积 launch 时间线](research/v233-conv-same-boundary/launch-timeline.md) 和 [小 LayerNorm 四线程复测](research/layernorm-v230-v232-controlled/omp4-validation.md) 记录固定搬运边界的阶段测量和热端到端计时。
 
-[Qwen 算子生成诊断](research/qwen-lessons.md) 记录编译错误、无参考探针、端到端搬运开销，以及同卡对照计划。
+[Qwen 现场生成的故障定位](research/qwen-field-guide.md) 汇总已复现的错误、同卡证据和提示修订。[早期生成诊断](research/qwen-lessons.md) 记录前三组小算子的调试过程。
 [v2.10–v2.11 实测诊断](research/qwen-lessons-v210-v211.md) 提供任务失分拆解、同算术搬运试验与卷积生成约束。
 
 [独立对照 R1](research/independent-r1/report.md) 和 [输入缓冲复用 R2](research/independent-r2/report.md) 提供算子研究源码、逐版本增量及双卡流程中同一 Task 卡上的配对结果。两组公开 GPU 检查均为 9/9。第二版的输入缓冲复用在两项重点小算子上均降低了本次配对加速。
