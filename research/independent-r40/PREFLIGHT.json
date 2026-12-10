@@ -1,0 +1,140 @@
+{
+  "sources": {
+    "independent/submission.py": "efaf246f58e1e6863aeff48ae637d98411b10c6fce4897409f596b87f8923fcf",
+    "independent-r16/submission.py": "cf02f73dfb980fc065e9685792df5910b7614a2089d699b6312729aba174eba3",
+    "independent-r16/binding.cpp": "d213f6d2385597b7bfcf77cdb9664adfab50bebf99d40bde0ff3144929d39422",
+    "independent-r8/queue_bridge.cu": "b075ebccf5918577ef2614d031d6c609d70870c69ef02c5206ba1720ec3feaee",
+    "independent-r16/build.py": "dd61aa7b0473cbae89a6221d8061c2d87f488bd13496337f5af21d94f41dda03",
+    "independent-r36/audit.py": "29be74ce80e947c6449a5a0dbd05596ca3054acc9625c321670d6e3840d655c9",
+    "independent-r37/audit.py": "57a86a47a32d1b3317324c772b015ac0d4b59cd9abea679529f96eb5138521fe",
+    "independent-r37/gpu-study/worker.py": "b9812530a161de57c540588eabdfff76c7877cf7ce94576b04b361c3648f2253",
+    "independent-r37/gpu-study/r3_worker.py": "9c933303a4d68fb9fd27bd7c3055bcabe50b3d9eccfdb07399f69970cda4fe92",
+    "independent-r36/gpu-study/worker.py": "b60fa9e37b0922ba3e60efacae41a33f3152d3f30e63f4b63dd4079c37693b54",
+    "independent-r36/gpu-study/route.py": "a21af4d5e8f40fbf4a7a115734f158bf1a248282267fad9210692831e9e97125"
+  },
+  "study_sources": {
+    "worker.py": "e26d1e4e772b8397564bfb88cafedd13a859be0ea3ef600376417d562efd35bb",
+    "fallback.py": "b438c8170bd78d1995a0fd3299c23b32a062344b033bb708212503c875be2f4e",
+    "r40_trace.py": "456ef24040290adc5fb3b2cb1b33d474d0dc2c1e968cf24af599dc32bf964e9f",
+    "queue_driver.cu": "5784c00c1a6057064c4e9d927d8ad2e00f7702ad9c2ae46c26237083f4f0dc92",
+    "witness.cu": "b6a89310e7694bb1a2cd22d7c7d8a7a6ab4415a7bb5b2f2ca66bb573ce7d69d7",
+    "build.py": "ddf7511ed95fcdeb033a70feada83e8d2d931d6cb2f244e16208ec96b8f69cc6"
+  },
+  "public": {
+    "cases.json": "0c5382046b2d4eb9b0c8739bd22715c05e9d1b0d1b97469e568b28cdb3bf315d",
+    "reference.py": "605f7461892d3b67081f91685ae2fd48095f61b33a23ca5bbcfc6676f7f28b4e",
+    "check.py": "f69f9feba1cd7ae343b328dd51818b330df9c4f0745b2b7d9f98c07669ddde44"
+  },
+  "helpers": {
+    "paired.py": "a152031d8568513e846dc3566fe5d4186abd318c2bb766545451a238936120fc",
+    "stages.py": "649637769552c8d5e2fb5d6531b4c299c404fcc52753b4d15eba8cf68a0b2b71"
+  },
+  "cpu_threads": 4,
+  "rounds": 3,
+  "block_threads": 128,
+  "routes": {
+    "A": "cudaMemcpyAsync_device_to_host",
+    "B": "cuMemcpyDtoHAsync"
+  },
+  "cases": [
+    {
+      "case": {
+        "id": "public-d128-anchor",
+        "split": "r40-evaluator-only",
+        "seed": 740361709,
+        "calls": 2,
+        "workload": {
+          "family": "norm",
+          "M": 1049,
+          "D": 128
+        }
+      },
+      "geometry": [
+        [
+          263,
+          1,
+          1
+        ],
+        [
+          1049,
+          128,
+          4,
+          128
+        ],
+        {
+          "input_bytes": 268544,
+          "output_bytes": 268544,
+          "aligned_input_span": 268544,
+          "workspace_requested_bytes": 537343,
+          "illustrative_workspace_roundup_512_bytes": 537600
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "synthetic-d128-recheck",
+        "split": "r40-evaluator-only",
+        "seed": 740362718,
+        "calls": 2,
+        "workload": {
+          "family": "norm",
+          "M": 1469,
+          "D": 128
+        }
+      },
+      "geometry": [
+        [
+          368,
+          1,
+          1
+        ],
+        [
+          1469,
+          128,
+          4,
+          128
+        ],
+        {
+          "input_bytes": 376064,
+          "output_bytes": 376064,
+          "aligned_input_span": 376064,
+          "workspace_requested_bytes": 752383,
+          "illustrative_workspace_roundup_512_bytes": 752640
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "accessible-input-cap",
+        "split": "r40-evaluator-only",
+        "seed": 740363727,
+        "calls": 2,
+        "workload": {
+          "family": "norm",
+          "M": 1024,
+          "D": 256
+        }
+      },
+      "geometry": [
+        [
+          256,
+          1,
+          1
+        ],
+        [
+          1024,
+          256,
+          4,
+          256
+        ],
+        {
+          "input_bytes": 524288,
+          "output_bytes": 524288,
+          "aligned_input_span": 524288,
+          "workspace_requested_bytes": 1048831,
+          "illustrative_workspace_roundup_512_bytes": 1049088
+        }
+      ]
+    }
+  ]
+}

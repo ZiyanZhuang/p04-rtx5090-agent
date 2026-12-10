@@ -1,0 +1,330 @@
+{
+  "queue": {
+    "baseline_source_sha256": "b075ebccf5918577ef2614d031d6c609d70870c69ef02c5206ba1720ec3feaee",
+    "candidate_library_sha256": "347474573f91ed02bd9c633893efa745ce2ce93653cac55a8b2fbb7d11d7e31b",
+    "cpu_mock": "2 streams; 5/6 pointer ABI; updated live parameters; independent result; 4 failure classes; mock driver only",
+    "no_cuda_device_execution": true,
+    "one_reversible_branch": true,
+    "queue_source_sha256": "5784c00c1a6057064c4e9d927d8ad2e00f7702ad9c2ae46c26237083f4f0dc92"
+  },
+  "same_norm": {
+    "compiled": {
+      "accessible-input-cap": {
+        "cluster_dims": [
+          1,
+          1,
+          1
+        ],
+        "compiled": true,
+        "constants": {
+          "BD": 256,
+          "BR": 4,
+          "D": 256,
+          "M": 1024
+        },
+        "cubin_sha256": "ede57e5e8c16644c5ce4e4d0c7132405fe3ed7b2428ef584b500b5cf8e771a19",
+        "grid": [
+          256,
+          1,
+          1
+        ],
+        "launch": {
+          "argument_count": 6,
+          "block_bound_kind": "reqntid",
+          "block_bound_x": 128,
+          "global_load_static_sites": 3,
+          "global_store_static_sites": 1,
+          "mma_sync_static_sites": 0
+        },
+        "llvm_sha256": "a0ce48366658e6e2b3363459752429d0c430f54ed85a07698b6e4300e9cbb557",
+        "math_source_sha256": "efaf246f58e1e6863aeff48ae637d98411b10c6fce4897409f596b87f8923fcf",
+        "num_ctas": 1,
+        "num_stages": 3,
+        "num_warps": 4,
+        "ptx_sha256": "8dd6fb4b0bd265360f4bdce92e5e4b3af907ff1e825a120d0702a4a7a3e74474",
+        "resources": {
+          "dynamic_shared_bytes": 512,
+          "local_bytes": 0,
+          "registers_per_thread": 37,
+          "spill_load_bytes": 0,
+          "spill_store_bytes": 0,
+          "stack_bytes": 0,
+          "static_shared_bytes": 1024,
+          "unrounded_registers_per_cta": 4736
+        },
+        "separate_output_pointer": true
+      },
+      "public-d128-anchor": {
+        "cluster_dims": [
+          1,
+          1,
+          1
+        ],
+        "compiled": true,
+        "constants": {
+          "BD": 128,
+          "BR": 4,
+          "D": 128,
+          "M": 1049
+        },
+        "cubin_sha256": "d661821a74cfdb6494dc1f4c338a7768a4d9f44059dcb55ca0dd01914bcebf88",
+        "grid": [
+          263,
+          1,
+          1
+        ],
+        "launch": {
+          "argument_count": 6,
+          "block_bound_kind": "reqntid",
+          "block_bound_x": 128,
+          "global_load_static_sites": 3,
+          "global_store_static_sites": 1,
+          "mma_sync_static_sites": 0
+        },
+        "llvm_sha256": "997a8f64020408ac6efff84a52d614334be29c0e0b3fb96dc3237877ea339f63",
+        "math_source_sha256": "efaf246f58e1e6863aeff48ae637d98411b10c6fce4897409f596b87f8923fcf",
+        "num_ctas": 1,
+        "num_stages": 3,
+        "num_warps": 4,
+        "ptx_sha256": "b0fb4b3686ad04e5fd58d59b3c3d1f373d3830e3957b7e328e65d1ddd5cf125e",
+        "resources": {
+          "dynamic_shared_bytes": 256,
+          "local_bytes": 0,
+          "registers_per_thread": 28,
+          "spill_load_bytes": 0,
+          "spill_store_bytes": 0,
+          "stack_bytes": 0,
+          "static_shared_bytes": 1024,
+          "unrounded_registers_per_cta": 3584
+        },
+        "separate_output_pointer": true
+      },
+      "synthetic-d128-recheck": {
+        "cluster_dims": [
+          1,
+          1,
+          1
+        ],
+        "compiled": true,
+        "constants": {
+          "BD": 128,
+          "BR": 4,
+          "D": 128,
+          "M": 1469
+        },
+        "cubin_sha256": "4247c039d47001d5723a4d74cc440035103dc38f46f6c75ebf7594e9deccbeb1",
+        "grid": [
+          368,
+          1,
+          1
+        ],
+        "launch": {
+          "argument_count": 6,
+          "block_bound_kind": "reqntid",
+          "block_bound_x": 128,
+          "global_load_static_sites": 3,
+          "global_store_static_sites": 1,
+          "mma_sync_static_sites": 0
+        },
+        "llvm_sha256": "92164178a987056b8fc30c237a2e7f067a9fa96c79b51b4e778479fc8f6a27cd",
+        "math_source_sha256": "efaf246f58e1e6863aeff48ae637d98411b10c6fce4897409f596b87f8923fcf",
+        "num_ctas": 1,
+        "num_stages": 3,
+        "num_warps": 4,
+        "ptx_sha256": "2183a33c28e3d4442f93e251eb669474c5c70a6692a3b2d644a67565b082f10d",
+        "resources": {
+          "dynamic_shared_bytes": 256,
+          "local_bytes": 0,
+          "registers_per_thread": 28,
+          "spill_load_bytes": 0,
+          "spill_store_bytes": 0,
+          "stack_bytes": 0,
+          "static_shared_bytes": 1024,
+          "unrounded_registers_per_cta": 3584
+        },
+        "separate_output_pointer": true
+      }
+    },
+    "cpu_fixed_arithmetic": {
+      "cases": {
+        "accessible-input-cap": {
+          "calls": [
+            {
+              "br4_bitwise": true,
+              "call": 1,
+              "updated_parameter_storage_in_place": false,
+              "variants": {
+                "4": {
+                  "canaries_and_inputs_unchanged": true,
+                  "elementwise": true,
+                  "relative_l2": 2.838226237145136e-06
+                }
+              }
+            },
+            {
+              "br4_bitwise": true,
+              "call": 2,
+              "updated_parameter_storage_in_place": true,
+              "variants": {
+                "4": {
+                  "canaries_and_inputs_unchanged": true,
+                  "elementwise": true,
+                  "relative_l2": 1.988964104526758e-09
+                }
+              }
+            }
+          ],
+          "grid": {
+            "4": [
+              256,
+              1,
+              1
+            ]
+          },
+          "shape": [
+            1024,
+            256
+          ],
+          "valid_rows_in_last_cta": {
+            "4": 4
+          },
+          "workspace": {
+            "aligned_input_span": 524288,
+            "illustrative_workspace_roundup_512_bytes": 1049088,
+            "input_bytes": 524288,
+            "output_bytes": 524288,
+            "workspace_requested_bytes": 1048831
+          }
+        },
+        "public-d128-anchor": {
+          "calls": [
+            {
+              "br4_bitwise": true,
+              "call": 1,
+              "updated_parameter_storage_in_place": false,
+              "variants": {
+                "4": {
+                  "canaries_and_inputs_unchanged": true,
+                  "elementwise": true,
+                  "relative_l2": 5.48086820373328e-09
+                }
+              }
+            },
+            {
+              "br4_bitwise": true,
+              "call": 2,
+              "updated_parameter_storage_in_place": true,
+              "variants": {
+                "4": {
+                  "canaries_and_inputs_unchanged": true,
+                  "elementwise": true,
+                  "relative_l2": 1.0626703073057797e-08
+                }
+              }
+            }
+          ],
+          "grid": {
+            "4": [
+              263,
+              1,
+              1
+            ]
+          },
+          "shape": [
+            1049,
+            128
+          ],
+          "valid_rows_in_last_cta": {
+            "4": 1
+          },
+          "workspace": {
+            "aligned_input_span": 268544,
+            "illustrative_workspace_roundup_512_bytes": 537600,
+            "input_bytes": 268544,
+            "output_bytes": 268544,
+            "workspace_requested_bytes": 537343
+          }
+        },
+        "synthetic-d128-recheck": {
+          "calls": [
+            {
+              "br4_bitwise": true,
+              "call": 1,
+              "updated_parameter_storage_in_place": false,
+              "variants": {
+                "4": {
+                  "canaries_and_inputs_unchanged": true,
+                  "elementwise": true,
+                  "relative_l2": 2.9815925017828704e-07
+                }
+              }
+            },
+            {
+              "br4_bitwise": true,
+              "call": 2,
+              "updated_parameter_storage_in_place": true,
+              "variants": {
+                "4": {
+                  "canaries_and_inputs_unchanged": true,
+                  "elementwise": true,
+                  "relative_l2": 5.789094075225876e-07
+                }
+              }
+            }
+          ],
+          "grid": {
+            "4": [
+              368,
+              1,
+              1
+            ]
+          },
+          "shape": [
+            1469,
+            128
+          ],
+          "valid_rows_in_last_cta": {
+            "4": 1
+          },
+          "workspace": {
+            "aligned_input_span": 376064,
+            "illustrative_workspace_roundup_512_bytes": 752640,
+            "input_bytes": 376064,
+            "output_bytes": 376064,
+            "workspace_requested_bytes": 752383
+          }
+        }
+      },
+      "fallback_shapes": [
+        [
+          0,
+          128
+        ],
+        [
+          1024,
+          0
+        ],
+        [
+          2049,
+          128
+        ],
+        [
+          1025,
+          256
+        ],
+        [
+          1024,
+          257
+        ],
+        [
+          1024,
+          512
+        ]
+      ],
+      "scope": "CPU CTA ownership and BF16 dual-buffer model, Torch FP32 public-form oracle",
+      "variants_passing_cpu_checks": 6
+    },
+    "kernel_shared_by_A_B": true
+  },
+  "scope": "CPU fake CUDA ABI and offline SM120; no GPU execution, cloud staging or score."
+}

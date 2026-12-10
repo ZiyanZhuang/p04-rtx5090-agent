@@ -1,0 +1,34 @@
+{
+  "archive_entries": 24,
+  "official_submission": false,
+  "portable_files": {
+    "BUILD-RECOVERY.md": {
+      "bytes": 1573,
+      "sha256": "f8a276286bc5ffe261ff0676f27d7b26bb132b4e887574e882fdfe3faa5af73b"
+    },
+    "PREFLIGHT.json": {
+      "bytes": 4358,
+      "sha256": "bd78c71d928048f3b027173526e5653a80bbc5296f4250652b9dd6bce614fc07"
+    },
+    "R40-OFFLINE.json": {
+      "bytes": 9455,
+      "sha256": "1a38d0b46ee8f388cb7db6463271547e0856f6b064da138fcd026f151addfa0d"
+    },
+    "R40-aggregate.json": {
+      "bytes": 105578,
+      "sha256": "56fe80ce9c9e7ea52dc0f57e9b2d6ffc8dec8bd64da5dde738221e4c89fad7cd"
+    },
+    "R40-task-source-r2.zip": {
+      "bytes": 61864,
+      "sha256": "c8d80866be4cd2065980b11d5906e241dab0fabc2e78f5b889f09505d8eb8125"
+    },
+    "RESULTS.md": {
+      "bytes": 3234,
+      "sha256": "a2edf49fa701acd52b771bd69a99114571871d5c28b6075519df27c66874924b"
+    }
+  },
+  "reproduction": "Use source archive README and provide public reference, checker, case and runner files bound by PREFLIGHT.json.",
+  "retained_evidence": "The aggregate contains three warm pairs per workload and seven CUPTI sample windows per arm and workload.",
+  "schema_version": 1,
+  "scope": "Single RTX 5090 evaluator-only study"
+}
