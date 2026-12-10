@@ -1,0 +1,210 @@
+{
+  "accepted_private_receipt_sha256": "e072e6cdda6992498d47f827023dbaacf3d003f68b061fffeb1967e7c1f18143",
+  "cases": {
+    "narrow128x32": {
+      "cuda_profile_medians": {
+        "r1": {
+          "d2h_count": 1,
+          "d2h_sum_us": 1.504,
+          "gpu_span_us": 63.488,
+          "h2d_count": 1,
+          "h2d_sum_us": 5.76,
+          "kernels_count": 1,
+          "kernels_sum_us": 4.032,
+          "other_gpu_count": 0
+        },
+        "v261": {
+          "d2h_count": 1,
+          "d2h_sum_us": 1.535,
+          "gpu_span_us": 67.456,
+          "h2d_count": 1,
+          "h2d_sum_us": 5.824,
+          "kernels_count": 1,
+          "kernels_sum_us": 11.296,
+          "other_gpu_count": 0
+        }
+      },
+      "cuda_windows_per_arm": 3,
+      "e2e_us": {
+        "r1": {
+          "max": 124.981,
+          "median": 74.768,
+          "min": 60.487,
+          "p95": 118.336
+        },
+        "v261": {
+          "max": 122.67,
+          "median": 110.1595,
+          "min": 66.248,
+          "p95": 121.088
+        }
+      },
+      "kernel_speedup_same_seed_profile_windows": [
+        2.838709677419355,
+        2.8015873015873014,
+        2.8015873015873014
+      ],
+      "paired_e2e_speedup_stats": {
+        "max": 1.6295785548441568,
+        "median": 1.4812440584119673,
+        "min": 0.698164548404543,
+        "p95": 1.6291677567512572
+      },
+      "paired_warm_calls": 24,
+      "r1_e2e_faster_count": 16,
+      "r1_e2e_gt_2x_vs_v261_count": 0,
+      "rounds": [
+        {
+          "caller_stream": "default",
+          "median_us": {
+            "r1": 74.0515,
+            "v261": 115.411
+          },
+          "order": [
+            "v261",
+            "r1"
+          ],
+          "paired_calls": 8,
+          "r1_faster_count": 8,
+          "second_faster_count": 8
+        },
+        {
+          "caller_stream": "alternate",
+          "median_us": {
+            "r1": 114.6685,
+            "v261": 86.0775
+          },
+          "order": [
+            "r1",
+            "v261"
+          ],
+          "paired_calls": 8,
+          "r1_faster_count": 0,
+          "second_faster_count": 8
+        },
+        {
+          "caller_stream": "default",
+          "median_us": {
+            "r1": 73.203,
+            "v261": 111.513
+          },
+          "order": [
+            "v261",
+            "r1"
+          ],
+          "paired_calls": 8,
+          "r1_faster_count": 8,
+          "second_faster_count": 8
+        }
+      ]
+    },
+    "narrow64": {
+      "cuda_profile_medians": {
+        "r1": {
+          "d2h_count": 1,
+          "d2h_sum_us": 1.537,
+          "gpu_span_us": 60.545,
+          "h2d_count": 1,
+          "h2d_sum_us": 5.824,
+          "kernels_count": 1,
+          "kernels_sum_us": 3.616,
+          "other_gpu_count": 0
+        },
+        "v261": {
+          "d2h_count": 1,
+          "d2h_sum_us": 1.536,
+          "gpu_span_us": 76.545,
+          "h2d_count": 1,
+          "h2d_sum_us": 5.824,
+          "kernels_count": 1,
+          "kernels_sum_us": 11.328,
+          "other_gpu_count": 0
+        }
+      },
+      "cuda_windows_per_arm": 3,
+      "e2e_us": {
+        "r1": {
+          "max": 127.518,
+          "median": 80.679,
+          "min": 61.556,
+          "p95": 125.691
+        },
+        "v261": {
+          "max": 137.413,
+          "median": 112.7265,
+          "min": 68.22,
+          "p95": 131.426
+        }
+      },
+      "kernel_speedup_same_seed_profile_windows": [
+        3.0999999999999996,
+        3.1238938053097343,
+        3.132743362831858
+      ],
+      "paired_e2e_speedup_stats": {
+        "max": 1.7200705988383738,
+        "median": 1.4192566752051867,
+        "min": 0.6352085670413952,
+        "p95": 1.6643775474096694
+      },
+      "paired_warm_calls": 24,
+      "r1_e2e_faster_count": 16,
+      "r1_e2e_gt_2x_vs_v261_count": 0,
+      "rounds": [
+        {
+          "caller_stream": "default",
+          "median_us": {
+            "r1": 78.59649999999999,
+            "v261": 122.7865
+          },
+          "order": [
+            "v261",
+            "r1"
+          ],
+          "paired_calls": 8,
+          "r1_faster_count": 8,
+          "second_faster_count": 8
+        },
+        {
+          "caller_stream": "alternate",
+          "median_us": {
+            "r1": 111.36449999999999,
+            "v261": 78.9485
+          },
+          "order": [
+            "r1",
+            "v261"
+          ],
+          "paired_calls": 8,
+          "r1_faster_count": 0,
+          "second_faster_count": 8
+        },
+        {
+          "caller_stream": "default",
+          "median_us": {
+            "r1": 75.8085,
+            "v261": 115.5755
+          },
+          "order": [
+            "v261",
+            "r1"
+          ],
+          "paired_calls": 8,
+          "r1_faster_count": 8,
+          "second_faster_count": 8
+        }
+      ]
+    }
+  },
+  "official_score": false,
+  "platform_elapsed_seconds": 37,
+  "primary_complete": true,
+  "profiles_complete": true,
+  "rtx_5090_cards": 1,
+  "same_input_oracle_validation": true,
+  "stock_public_correctness": {
+    "r1": 9,
+    "v261": 9
+  },
+  "study": "R55 shared host transport device arithmetic"
+}
