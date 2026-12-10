@@ -100,3 +100,5 @@
 [R48 矩阵真实计算与 16 MiB 边界](independent-r48/report.md) 两份现场终选在九个新形状上对照完整调用与 81 个独立 CUDA 窗。v2.58 九格计算均慢，两版均跨 16 MiB 两段运行。
 
 [R49 同一生成算术的窄卷积 H2D](independent-r49/RESULTS.md) 固定 v2.58 实际算术和锁页 D2H，单独将 H2D 的来源改为普通 CPU 输入。六轮完整调用均变慢。
+
+[R50 · 两份现场终选的矩阵分派](independent-r50/RESULTS.md) 从准确源码的 AST 核验相同的矩阵 tile 和核内 GELU，并与 R48 的计算段对照。
