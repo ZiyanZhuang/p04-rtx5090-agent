@@ -37,6 +37,7 @@
 | [R31](independent-r31/report.md) | 对照窄 3×3 的 Triton 流水级数 3 与 1 | [同卡端到端与真实寄存器](independent-r31/gpu-validation.md) |
 | [R32](independent-r32/report.md) | 合并当次 Tensor 元数据检查 | [真卡配对](independent-r32/gpu-validation.md) · [新形状复测](independent-r32/holdout-validation.md) |
 | [R34](independent-r34/report.md) | 对照 pageable H2D 的 CUDA Driver 与 Runtime 入口 | [RTX 5090 同卡结果](independent-r34/gpu-validation.md) |
+| [R35](independent-r35/report.md) | 小 LayerNorm 的单指针当次设备工作区 | 五种形状的离线 SM120 编译，CPU 独立参考 10/10 |
 
 [早期生成故障](qwen-lessons.md) 与 [v2.10–v2.11 同卡诊断](qwen-lessons-v210-v211.md) 记录了编译错误、搬运对照、计时波动和后续的生成约束。
 
@@ -57,3 +58,5 @@
 [Qwen v2.27–v2.30 生成经验](qwen-generation-lessons-v227-v230.md) 汇总收缩轴、FP32 累加、广播、无参考探针与慢候选选型的同卡证据。
 
 [Task 进程 CPU 线程对照](task-validation-cpu-threads.md) 复测公开数值检查和开发程序的完整进程耗时，记录实际 Torch 线程与 cgroup 限流。
+
+[1×1 输出通道 tile 对照](pointwise-output-tile/report.md) 在真实 Qwen 候选的冻结广播修复上只改一个发射常量，配对测 kernel 和完整调用，并提供脱敏复现包。
