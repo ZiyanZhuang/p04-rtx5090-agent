@@ -1,0 +1,560 @@
+{
+  "accepted_private_receipt_sha256": "99cffda6a387dd82fb2eac88abdaa9c997f281d788d7692d4dcbf3ea4afaf0ba",
+  "cases": {
+    "narrow128x32": {
+      "all_calls": {
+        "calls": 32,
+        "complete_us": {
+          "r1": {
+            "maximum": 127.281,
+            "median": 83.651,
+            "minimum": 58.389,
+            "p95": 116.522
+          },
+          "v261": {
+            "maximum": 119.956,
+            "median": 86.8815,
+            "minimum": 72.995,
+            "p95": 117.294
+          }
+        },
+        "r1_e2e_gt_2x_vs_v261": 0,
+        "r1_faster": 17,
+        "r1_speedup_vs_v261": {
+          "maximum": 1.6891642610716047,
+          "median": 1.198106658357426,
+          "minimum": 0.6373425681845591,
+          "p95": 1.672346950584423
+        },
+        "second_faster": 31
+      },
+      "cupti": {
+        "alternate": {
+          "complete": true,
+          "complete_matched_pairs": 8,
+          "profile_median_us": {
+            "r1": {
+              "d2h": 1.504,
+              "h2d": 5.663,
+              "kernels": 4.224
+            },
+            "v261": {
+              "d2h": 1.4565000000000001,
+              "h2d": 5.664,
+              "kernels": 11.68
+            }
+          },
+          "r1_kernel_speedup_vs_v261": {
+            "maximum": 2.7878787878787876,
+            "median": 2.7756766134628728,
+            "minimum": 2.3417721518987342,
+            "p95": 2.7878787878787876
+          },
+          "single_copy_single_kernel_each": true,
+          "valid_windows": 16
+        },
+        "default": {
+          "complete": true,
+          "complete_matched_pairs": 8,
+          "profile_median_us": {
+            "r1": {
+              "d2h": 1.504,
+              "h2d": 5.7275,
+              "kernels": 4.2245
+            },
+            "v261": {
+              "d2h": 1.504,
+              "h2d": 5.6965,
+              "kernels": 11.744499999999999
+            }
+          },
+          "r1_kernel_speedup_vs_v261": {
+            "maximum": 3.20074609466076,
+            "median": 2.790704187180993,
+            "minimum": 2.7593984962406015,
+            "p95": 3.20074609466076
+          },
+          "single_copy_single_kernel_each": true,
+          "valid_windows": 16
+        }
+      },
+      "stream": {
+        "alternate": {
+          "all_orders": {
+            "calls": 16,
+            "complete_us": {
+              "r1": {
+                "maximum": 116.522,
+                "median": 83.651,
+                "minimum": 58.389,
+                "p95": 116.522
+              },
+              "v261": {
+                "maximum": 119.956,
+                "median": 89.747,
+                "minimum": 72.995,
+                "p95": 119.956
+              }
+            },
+            "r1_e2e_gt_2x_vs_v261": 0,
+            "r1_faster": 9,
+            "r1_speedup_vs_v261": {
+              "maximum": 1.6891642610716047,
+              "median": 1.198106658357426,
+              "minimum": 0.7460888596255321,
+              "p95": 1.6891642610716047
+            },
+            "second_faster": 15
+          },
+          "balanced_v261_minus_r1_us": {
+            "maximum": 14.5385,
+            "median": 9.4295,
+            "minimum": 0.2915,
+            "p95": 14.5385
+          },
+          "matched_values": 8,
+          "order": {
+            "r1 then v261": {
+              "calls": 8,
+              "complete_us": {
+                "r1": {
+                  "maximum": 116.522,
+                  "median": 105.439,
+                  "minimum": 68.806,
+                  "p95": 116.522
+                },
+                "v261": {
+                  "maximum": 92.047,
+                  "median": 84.5075,
+                  "minimum": 72.995,
+                  "p95": 92.047
+                }
+              },
+              "r1_e2e_gt_2x_vs_v261": 0,
+              "r1_faster": 1,
+              "r1_speedup_vs_v261": {
+                "maximum": 1.0608813184896666,
+                "median": 0.7954058272332447,
+                "minimum": 0.7460888596255321,
+                "p95": 1.0608813184896666
+              },
+              "second_faster": 7
+            },
+            "v261 then r1": {
+              "calls": 8,
+              "complete_us": {
+                "r1": {
+                  "maximum": 83.913,
+                  "median": 70.76050000000001,
+                  "minimum": 58.389,
+                  "p95": 83.913
+                },
+                "v261": {
+                  "maximum": 119.956,
+                  "median": 110.3355,
+                  "minimum": 83.277,
+                  "p95": 119.956
+                }
+              },
+              "r1_e2e_gt_2x_vs_v261": 0,
+              "r1_faster": 8,
+              "r1_speedup_vs_v261": {
+                "maximum": 1.6891642610716047,
+                "median": 1.4817235884803313,
+                "minimum": 1.3353319982251857,
+                "p95": 1.6891642610716047
+              },
+              "second_faster": 8
+            }
+          },
+          "order_effect_component_us": {
+            "maximum": 37.543,
+            "median": 27.21275,
+            "minimum": 10.3495,
+            "p95": 37.543
+          },
+          "r1_positive_after_order_balance": 8
+        },
+        "default": {
+          "all_orders": {
+            "calls": 16,
+            "complete_us": {
+              "r1": {
+                "maximum": 127.281,
+                "median": 93.98599999999999,
+                "minimum": 59.398,
+                "p95": 127.281
+              },
+              "v261": {
+                "maximum": 115.992,
+                "median": 86.136,
+                "minimum": 73.984,
+                "p95": 115.992
+              }
+            },
+            "r1_e2e_gt_2x_vs_v261": 0,
+            "r1_faster": 8,
+            "r1_speedup_vs_v261": {
+              "maximum": 1.672346950584423,
+              "median": 1.0732653003448447,
+              "minimum": 0.6373425681845591,
+              "p95": 1.672346950584423
+            },
+            "second_faster": 16
+          },
+          "balanced_v261_minus_r1_us": {
+            "maximum": 10.2305,
+            "median": 3.11475,
+            "minimum": -10.7505,
+            "p95": 10.2305
+          },
+          "matched_values": 8,
+          "order": {
+            "r1 then v261": {
+              "calls": 8,
+              "complete_us": {
+                "r1": {
+                  "maximum": 127.281,
+                  "median": 112.9935,
+                  "minimum": 106.413,
+                  "p95": 127.281
+                },
+                "v261": {
+                  "maximum": 86.316,
+                  "median": 85.1365,
+                  "minimum": 73.984,
+                  "p95": 86.316
+                }
+              },
+              "r1_e2e_gt_2x_vs_v261": 0,
+              "r1_faster": 0,
+              "r1_speedup_vs_v261": {
+                "maximum": 0.8111414958698655,
+                "median": 0.7459298791756392,
+                "minimum": 0.6373425681845591,
+                "p95": 0.8111414958698655
+              },
+              "second_faster": 8
+            },
+            "v261 then r1": {
+              "calls": 8,
+              "complete_us": {
+                "r1": {
+                  "maximum": 81.559,
+                  "median": 73.3165,
+                  "minimum": 59.398,
+                  "p95": 81.559
+                },
+                "v261": {
+                  "maximum": 115.992,
+                  "median": 112.142,
+                  "minimum": 79.995,
+                  "p95": 115.992
+                }
+              },
+              "r1_e2e_gt_2x_vs_v261": 0,
+              "r1_faster": 8,
+              "r1_speedup_vs_v261": {
+                "maximum": 1.672346950584423,
+                "median": 1.50464687919209,
+                "minimum": 1.3353891048198236,
+                "p95": 1.672346950584423
+              },
+              "second_faster": 8
+            }
+          },
+          "order_effect_component_us": {
+            "maximum": 45.7865,
+            "median": 31.901000000000003,
+            "minimum": 26.8935,
+            "p95": 45.7865
+          },
+          "r1_positive_after_order_balance": 7
+        }
+      }
+    },
+    "narrow64": {
+      "all_calls": {
+        "calls": 32,
+        "complete_us": {
+          "r1": {
+            "maximum": 136.987,
+            "median": 78.102,
+            "minimum": 58.543,
+            "p95": 126.824
+          },
+          "v261": {
+            "maximum": 136.575,
+            "median": 89.74350000000001,
+            "minimum": 72.777,
+            "p95": 133.479
+          }
+        },
+        "r1_e2e_gt_2x_vs_v261": 0,
+        "r1_faster": 18,
+        "r1_speedup_vs_v261": {
+          "maximum": 1.8539760540819374,
+          "median": 1.1929520106929812,
+          "minimum": 0.607152503522232,
+          "p95": 1.7814650688932903
+        },
+        "second_faster": 30
+      },
+      "cupti": {
+        "alternate": {
+          "complete": true,
+          "complete_matched_pairs": 8,
+          "profile_median_us": {
+            "r1": {
+              "d2h": 1.5525,
+              "h2d": 5.7115,
+              "kernels": 3.744
+            },
+            "v261": {
+              "d2h": 1.536,
+              "h2d": 5.744,
+              "kernels": 11.743500000000001
+            }
+          },
+          "r1_kernel_speedup_vs_v261": {
+            "maximum": 3.154322650148128,
+            "median": 3.1276618861364622,
+            "minimum": 2.5842869718309864,
+            "p95": 3.154322650148128
+          },
+          "single_copy_single_kernel_each": true,
+          "valid_windows": 16
+        },
+        "default": {
+          "complete": true,
+          "complete_matched_pairs": 8,
+          "profile_median_us": {
+            "r1": {
+              "d2h": 1.5045,
+              "h2d": 5.7285,
+              "kernels": 3.776
+            },
+            "v261": {
+              "d2h": 1.504,
+              "h2d": 5.696,
+              "kernels": 11.7285
+            }
+          },
+          "r1_kernel_speedup_vs_v261": {
+            "maximum": 3.5609756097560976,
+            "median": 3.1202084346620813,
+            "minimum": 3.093220338983051,
+            "p95": 3.5609756097560976
+          },
+          "single_copy_single_kernel_each": true,
+          "valid_windows": 16
+        }
+      },
+      "stream": {
+        "alternate": {
+          "all_orders": {
+            "calls": 16,
+            "complete_us": {
+              "r1": {
+                "maximum": 119.049,
+                "median": 78.102,
+                "minimum": 58.543,
+                "p95": 119.049
+              },
+              "v261": {
+                "maximum": 136.575,
+                "median": 88.555,
+                "minimum": 72.777,
+                "p95": 136.575
+              }
+            },
+            "r1_e2e_gt_2x_vs_v261": 0,
+            "r1_faster": 9,
+            "r1_speedup_vs_v261": {
+              "maximum": 1.8539760540819374,
+              "median": 1.218335867124141,
+              "minimum": 0.7068770002267973,
+              "p95": 1.8539760540819374
+            },
+            "second_faster": 15
+          },
+          "balanced_v261_minus_r1_us": {
+            "maximum": 16.4445,
+            "median": 8.1205,
+            "minimum": 3.304,
+            "p95": 16.4445
+          },
+          "matched_values": 8,
+          "order": {
+            "r1 then v261": {
+              "calls": 8,
+              "complete_us": {
+                "r1": {
+                  "maximum": 119.049,
+                  "median": 109.4325,
+                  "minimum": 71.474,
+                  "p95": 119.049
+                },
+                "v261": {
+                  "maximum": 89.903,
+                  "median": 84.6105,
+                  "minimum": 72.777,
+                  "p95": 89.903
+                }
+              },
+              "r1_e2e_gt_2x_vs_v261": 0,
+              "r1_faster": 1,
+              "r1_speedup_vs_v261": {
+                "maximum": 1.018230405462126,
+                "median": 0.7833698060072318,
+                "minimum": 0.7068770002267973,
+                "p95": 1.018230405462126
+              },
+              "second_faster": 7
+            },
+            "v261 then r1": {
+              "calls": 8,
+              "complete_us": {
+                "r1": {
+                  "maximum": 79.17,
+                  "median": 73.11099999999999,
+                  "minimum": 58.543,
+                  "p95": 79.17
+                },
+                "v261": {
+                  "maximum": 136.575,
+                  "median": 112.4325,
+                  "minimum": 83.265,
+                  "p95": 136.575
+                }
+              },
+              "r1_e2e_gt_2x_vs_v261": 0,
+              "r1_faster": 8,
+              "r1_speedup_vs_v261": {
+                "maximum": 1.8539760540819374,
+                "median": 1.530289317283316,
+                "minimum": 1.4184413287861564,
+                "p95": 1.8539760540819374
+              },
+              "second_faster": 8
+            }
+          },
+          "order_effect_component_us": {
+            "maximum": 48.9025,
+            "median": 31.596249999999998,
+            "minimum": 11.7095,
+            "p95": 48.9025
+          },
+          "r1_positive_after_order_balance": 8
+        },
+        "default": {
+          "all_orders": {
+            "calls": 16,
+            "complete_us": {
+              "r1": {
+                "maximum": 136.987,
+                "median": 78.56,
+                "minimum": 63.233,
+                "p95": 136.987
+              },
+              "v261": {
+                "maximum": 133.479,
+                "median": 94.004,
+                "minimum": 74.781,
+                "p95": 133.479
+              }
+            },
+            "r1_e2e_gt_2x_vs_v261": 0,
+            "r1_faster": 9,
+            "r1_speedup_vs_v261": {
+              "maximum": 1.7403418647404723,
+              "median": 1.1929520106929812,
+              "minimum": 0.607152503522232,
+              "p95": 1.7403418647404723
+            },
+            "second_faster": 15
+          },
+          "balanced_v261_minus_r1_us": {
+            "maximum": 13.143,
+            "median": 4.882,
+            "minimum": -4.8445,
+            "p95": 13.143
+          },
+          "matched_values": 8,
+          "order": {
+            "r1 then v261": {
+              "calls": 8,
+              "complete_us": {
+                "r1": {
+                  "maximum": 136.987,
+                  "median": 120.25450000000001,
+                  "minimum": 70.503,
+                  "p95": 136.987
+                },
+                "v261": {
+                  "maximum": 98.424,
+                  "median": 85.06700000000001,
+                  "minimum": 74.781,
+                  "p95": 98.424
+                }
+              },
+              "r1_e2e_gt_2x_vs_v261": 0,
+              "r1_faster": 1,
+              "r1_speedup_vs_v261": {
+                "maximum": 1.0606782690098293,
+                "median": 0.7093286142189518,
+                "minimum": 0.607152503522232,
+                "p95": 1.0606782690098293
+              },
+              "second_faster": 7
+            },
+            "v261 then r1": {
+              "calls": 8,
+              "complete_us": {
+                "r1": {
+                  "maximum": 80.423,
+                  "median": 75.868,
+                  "minimum": 63.233,
+                  "p95": 80.423
+                },
+                "v261": {
+                  "maximum": 133.479,
+                  "median": 118.55449999999999,
+                  "minimum": 83.798,
+                  "p95": 133.479
+                }
+              },
+              "r1_e2e_gt_2x_vs_v261": 0,
+              "r1_faster": 8,
+              "r1_speedup_vs_v261": {
+                "maximum": 1.7403418647404723,
+                "median": 1.5851667822101583,
+                "minimum": 1.3252257523761328,
+                "p95": 1.7403418647404723
+              },
+              "second_faster": 8
+            }
+          },
+          "order_effect_component_us": {
+            "maximum": 48.9705,
+            "median": 39.138999999999996,
+            "minimum": 8.1435,
+            "p95": 48.9705
+          },
+          "r1_positive_after_order_balance": 7
+        }
+      }
+    }
+  },
+  "official_score": false,
+  "platform_elapsed_seconds": 37,
+  "platform_state": "SUCCEEDED",
+  "primary_complete": true,
+  "profiles_complete": true,
+  "public_correctness": {
+    "r1": 9,
+    "v261": 9
+  },
+  "same_card": "one RTX 5090",
+  "study": "R55 device arithmetic stream/order cross-over"
+}
