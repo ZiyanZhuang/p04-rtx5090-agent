@@ -1,0 +1,806 @@
+{
+  "accepted_receipt_sha256": "2d41ecf55cdef35852f5d881370eba107e8a2086ba533d3ebded15cf95887a2e",
+  "cases": {
+    "rectangle": {
+      "metadata": {
+        "r1": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "constants": [
+            32,
+            16,
+            16,
+            128,
+            3,
+            16,
+            32,
+            32
+          ],
+          "cubin_sha256": "8fb8051e6ad251fcf4552585e0eaeee46059381353bf8563e24a1e69a87af336",
+          "grid": [
+            64,
+            1,
+            1
+          ],
+          "num_stages": 3,
+          "registers_per_thread": 40,
+          "shared_bytes": 4096,
+          "spills": 0,
+          "ttgir_layout_sha256": "4ba491968609558402373d4f3d52fcd918efa4c118989cf96d727f6f13bdb1a3",
+          "warps": 4
+        },
+        "r59": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "constants": [
+            32,
+            16,
+            16,
+            128,
+            3,
+            16,
+            64,
+            32
+          ],
+          "cubin_sha256": "d2f02f4708da055e39a1ea99b09052c0f154699ab98bf391c8d8acde77b0f2c0",
+          "grid": [
+            32,
+            1,
+            1
+          ],
+          "num_stages": 3,
+          "registers_per_thread": 72,
+          "shared_bytes": 6144,
+          "spills": 0,
+          "ttgir_layout_sha256": "cdf7fb7ef3e0c200835abfdd8784f4c2a12105b726bc13c89f13b32f126adb35",
+          "warps": 4
+        }
+      },
+      "state_checks": [
+        {
+          "bitwise_across_arms": true,
+          "new_at_same_address": false,
+          "stream": "default",
+          "valid": true
+        },
+        {
+          "bitwise_across_arms": true,
+          "new_at_same_address": true,
+          "stream": "alternate",
+          "valid": true
+        }
+      ],
+      "streams": {
+        "alternate": {
+          "calls": 18,
+          "e2e_us": {
+            "r1": {
+              "max": 103.797,
+              "median": 78.185,
+              "min": 62.252,
+              "p95": 103.797
+            },
+            "r59": {
+              "max": 105.035,
+              "median": 79.4785,
+              "min": 61.737,
+              "p95": 105.035
+            },
+            "reference": {
+              "max": 167.365,
+              "median": 151.166,
+              "min": 129.148,
+              "p95": 167.365
+            }
+          },
+          "paired_r1_over_r59_e2e": {
+            "max": 1.5753551481301602,
+            "median": 1.0620787762335084,
+            "min": 0.6456805617499715,
+            "p95": 1.5753551481301602
+          },
+          "profile": {
+            "arms": {
+              "r1": {
+                "d2h_us": {
+                  "max": 1.376,
+                  "median": 1.376,
+                  "min": 1.376,
+                  "p95": 1.376
+                },
+                "h2d_us": {
+                  "max": 3.456,
+                  "median": 3.424,
+                  "min": 3.424,
+                  "p95": 3.456
+                },
+                "kernel_us": {
+                  "max": 4.032,
+                  "median": 4.0,
+                  "min": 3.968,
+                  "p95": 4.032
+                },
+                "physical_block": [
+                  128,
+                  1,
+                  1
+                ],
+                "physical_grid": [
+                  64,
+                  1,
+                  1
+                ]
+              },
+              "r59": {
+                "d2h_us": {
+                  "max": 1.44,
+                  "median": 1.376,
+                  "min": 1.344,
+                  "p95": 1.44
+                },
+                "h2d_us": {
+                  "max": 3.488,
+                  "median": 3.44,
+                  "min": 3.392,
+                  "p95": 3.488
+                },
+                "kernel_us": {
+                  "max": 6.88,
+                  "median": 5.792,
+                  "min": 5.76,
+                  "p95": 6.88
+                },
+                "physical_block": [
+                  128,
+                  1,
+                  1
+                ],
+                "physical_grid": [
+                  32,
+                  1,
+                  1
+                ]
+              }
+            },
+            "complete": true,
+            "matched_pairs": 4,
+            "r1_over_r59_kernel": {
+              "max": 0.6961325966850829,
+              "median": 0.6869858809085329,
+              "min": 0.586046511627907,
+              "p95": 0.6961325966850829
+            },
+            "windows": 8
+          },
+          "r59_win_counts": {
+            "earlier": 0,
+            "later": 9
+          },
+          "reference_2x_round_counts": {
+            "r1": 0,
+            "r59": 0
+          },
+          "rounds": [
+            {
+              "complete_us": {
+                "r1": 87.085,
+                "r59": 79.711,
+                "reference": 151.6485
+              },
+              "reference_over_arm": {
+                "r1": 1.7413848538783947,
+                "r59": 1.902478955225753
+              },
+              "round": 1
+            },
+            {
+              "complete_us": {
+                "r1": 78.185,
+                "r59": 81.233,
+                "reference": 150.9495
+              },
+              "reference_over_arm": {
+                "r1": 1.9306708447912004,
+                "r59": 1.8582287986409465
+              },
+              "round": 2
+            },
+            {
+              "complete_us": {
+                "r1": 82.1265,
+                "r59": 77.959,
+                "reference": 148.055
+              },
+              "reference_over_arm": {
+                "r1": 1.8027676815644158,
+                "r59": 1.8991392911658693
+              },
+              "round": 3
+            }
+          ]
+        },
+        "default": {
+          "calls": 18,
+          "e2e_us": {
+            "r1": {
+              "max": 119.775,
+              "median": 74.932,
+              "min": 60.496,
+              "p95": 119.775
+            },
+            "r59": {
+              "max": 109.484,
+              "median": 80.445,
+              "min": 61.784,
+              "p95": 109.484
+            },
+            "reference": {
+              "max": 170.515,
+              "median": 154.0405,
+              "min": 129.017,
+              "p95": 170.515
+            }
+          },
+          "paired_r1_over_r59_e2e": {
+            "max": 1.520045179385002,
+            "median": 0.9223297702768063,
+            "min": 0.6019509700047495,
+            "p95": 1.520045179385002
+          },
+          "profile": {
+            "arms": {
+              "r1": {
+                "d2h_us": {
+                  "max": 1.408,
+                  "median": 1.3605,
+                  "min": 1.344,
+                  "p95": 1.408
+                },
+                "h2d_us": {
+                  "max": 3.488,
+                  "median": 3.44,
+                  "min": 3.392,
+                  "p95": 3.488
+                },
+                "kernel_us": {
+                  "max": 4.736,
+                  "median": 4.016,
+                  "min": 3.999,
+                  "p95": 4.736
+                },
+                "physical_block": [
+                  128,
+                  1,
+                  1
+                ],
+                "physical_grid": [
+                  64,
+                  1,
+                  1
+                ]
+              },
+              "r59": {
+                "d2h_us": {
+                  "max": 1.376,
+                  "median": 1.375,
+                  "min": 1.345,
+                  "p95": 1.376
+                },
+                "h2d_us": {
+                  "max": 3.456,
+                  "median": 3.424,
+                  "min": 3.393,
+                  "p95": 3.456
+                },
+                "kernel_us": {
+                  "max": 5.824,
+                  "median": 5.824,
+                  "min": 5.791,
+                  "p95": 5.824
+                },
+                "physical_block": [
+                  128,
+                  1,
+                  1
+                ],
+                "physical_grid": [
+                  32,
+                  1,
+                  1
+                ]
+              }
+            },
+            "complete": true,
+            "matched_pairs": 4,
+            "r1_over_r59_kernel": {
+              "max": 0.8131868131868132,
+              "median": 0.6914310003586467,
+              "min": 0.6868131868131868,
+              "p95": 0.8131868131868132
+            },
+            "windows": 8
+          },
+          "r59_win_counts": {
+            "earlier": 0,
+            "later": 9
+          },
+          "reference_2x_round_counts": {
+            "r1": 1,
+            "r59": 0
+          },
+          "rounds": [
+            {
+              "complete_us": {
+                "r1": 74.7805,
+                "r59": 85.7595,
+                "reference": 157.895
+              },
+              "reference_over_arm": {
+                "r1": 2.1114461657785117,
+                "r59": 1.8411371334954145
+              },
+              "round": 1
+            },
+            {
+              "complete_us": {
+                "r1": 76.889,
+                "r59": 80.6315,
+                "reference": 146.668
+              },
+              "reference_over_arm": {
+                "r1": 1.9075290353626657,
+                "r59": 1.8189913371325102
+              },
+              "round": 2
+            },
+            {
+              "complete_us": {
+                "r1": 81.813,
+                "r59": 79.5455,
+                "reference": 154.084
+              },
+              "reference_over_arm": {
+                "r1": 1.8833681688729176,
+                "r59": 1.9370548931114897
+              },
+              "round": 3
+            }
+          ]
+        }
+      },
+      "workload": {
+        "B": 1,
+        "Cin": 32,
+        "Cout": 16,
+        "H": 16,
+        "W": 128,
+        "family": "conv",
+        "kernel": 3
+      }
+    },
+    "square": {
+      "metadata": {
+        "r1": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "constants": [
+            32,
+            8,
+            64,
+            64,
+            3,
+            16,
+            32,
+            32
+          ],
+          "cubin_sha256": "bbd6c92f4fd87429941710cca153059da84d408dda1aba55a2ffca0dbc24f8c5",
+          "grid": [
+            128,
+            1,
+            1
+          ],
+          "num_stages": 3,
+          "registers_per_thread": 40,
+          "shared_bytes": 4096,
+          "spills": 0,
+          "ttgir_layout_sha256": "4ba491968609558402373d4f3d52fcd918efa4c118989cf96d727f6f13bdb1a3",
+          "warps": 4
+        },
+        "r59": {
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "constants": [
+            32,
+            8,
+            64,
+            64,
+            3,
+            16,
+            64,
+            32
+          ],
+          "cubin_sha256": "43dfe4287a4d6353a803844888dd360ab2d1419c319f9a6738a6a5dbd49636a0",
+          "grid": [
+            64,
+            1,
+            1
+          ],
+          "num_stages": 3,
+          "registers_per_thread": 56,
+          "shared_bytes": 6144,
+          "spills": 0,
+          "ttgir_layout_sha256": "cdf7fb7ef3e0c200835abfdd8784f4c2a12105b726bc13c89f13b32f126adb35",
+          "warps": 4
+        }
+      },
+      "state_checks": [
+        {
+          "bitwise_across_arms": true,
+          "new_at_same_address": false,
+          "stream": "default",
+          "valid": true
+        },
+        {
+          "bitwise_across_arms": true,
+          "new_at_same_address": true,
+          "stream": "alternate",
+          "valid": true
+        }
+      ],
+      "streams": {
+        "alternate": {
+          "calls": 18,
+          "e2e_us": {
+            "r1": {
+              "max": 132.375,
+              "median": 94.20400000000001,
+              "min": 71.781,
+              "p95": 132.375
+            },
+            "r59": {
+              "max": 115.01,
+              "median": 94.1065,
+              "min": 69.066,
+              "p95": 115.01
+            },
+            "reference": {
+              "max": 188.159,
+              "median": 163.207,
+              "min": 147.71,
+              "p95": 188.159
+            }
+          },
+          "paired_r1_over_r59_e2e": {
+            "max": 1.6793363299841353,
+            "median": 1.0835776478477244,
+            "min": 0.6420050430397357,
+            "p95": 1.6793363299841353
+          },
+          "profile": {
+            "arms": {
+              "r1": {
+                "d2h_us": {
+                  "max": 1.505,
+                  "median": 1.4245,
+                  "min": 1.345,
+                  "p95": 1.505
+                },
+                "h2d_us": {
+                  "max": 5.824,
+                  "median": 5.7605,
+                  "min": 5.696,
+                  "p95": 5.824
+                },
+                "kernel_us": {
+                  "max": 3.68,
+                  "median": 3.6635,
+                  "min": 3.648,
+                  "p95": 3.68
+                },
+                "physical_block": [
+                  128,
+                  1,
+                  1
+                ],
+                "physical_grid": [
+                  128,
+                  1,
+                  1
+                ]
+              },
+              "r59": {
+                "d2h_us": {
+                  "max": 1.536,
+                  "median": 1.5354999999999999,
+                  "min": 1.472,
+                  "p95": 1.536
+                },
+                "h2d_us": {
+                  "max": 5.76,
+                  "median": 5.7595,
+                  "min": 5.727,
+                  "p95": 5.76
+                },
+                "kernel_us": {
+                  "max": 5.536,
+                  "median": 4.7044999999999995,
+                  "min": 4.672,
+                  "p95": 5.536
+                },
+                "physical_block": [
+                  128,
+                  1,
+                  1
+                ],
+                "physical_grid": [
+                  64,
+                  1,
+                  1
+                ]
+              }
+            },
+            "complete": true,
+            "matched_pairs": 4,
+            "r1_over_r59_kernel": {
+              "max": 0.7823129251700681,
+              "median": 0.7813780152271702,
+              "min": 0.6589595375722545,
+              "p95": 0.7823129251700681
+            },
+            "windows": 8
+          },
+          "r59_win_counts": {
+            "earlier": 0,
+            "later": 9
+          },
+          "reference_2x_round_counts": {
+            "r1": 0,
+            "r59": 0
+          },
+          "rounds": [
+            {
+              "complete_us": {
+                "r1": 94.384,
+                "r59": 92.186,
+                "reference": 160.823
+              },
+              "reference_over_arm": {
+                "r1": 1.7039222749618579,
+                "r59": 1.7445490638491745
+              },
+              "round": 1
+            },
+            {
+              "complete_us": {
+                "r1": 94.204,
+                "r59": 92.909,
+                "reference": 163.207
+              },
+              "reference_over_arm": {
+                "r1": 1.7324848201774872,
+                "r59": 1.7566328342787028
+              },
+              "round": 2
+            },
+            {
+              "complete_us": {
+                "r1": 94.086,
+                "r59": 94.1065,
+                "reference": 168.6855
+              },
+              "reference_over_arm": {
+                "r1": 1.7928862955168676,
+                "r59": 1.792495736213758
+              },
+              "round": 3
+            }
+          ]
+        },
+        "default": {
+          "calls": 18,
+          "e2e_us": {
+            "r1": {
+              "max": 124.763,
+              "median": 91.7345,
+              "min": 69.386,
+              "p95": 124.763
+            },
+            "r59": {
+              "max": 133.058,
+              "median": 98.531,
+              "min": 70.589,
+              "p95": 133.058
+            },
+            "reference": {
+              "max": 192.762,
+              "median": 168.5975,
+              "min": 143.544,
+              "p95": 192.762
+            }
+          },
+          "paired_r1_over_r59_e2e": {
+            "max": 1.6883525119281504,
+            "median": 0.9944333733694843,
+            "min": 0.5739679038575379,
+            "p95": 1.6883525119281504
+          },
+          "profile": {
+            "arms": {
+              "r1": {
+                "d2h_us": {
+                  "max": 1.504,
+                  "median": 1.504,
+                  "min": 1.503,
+                  "p95": 1.504
+                },
+                "h2d_us": {
+                  "max": 5.792,
+                  "median": 5.76,
+                  "min": 5.696,
+                  "p95": 5.792
+                },
+                "kernel_us": {
+                  "max": 4.32,
+                  "median": 3.68,
+                  "min": 3.68,
+                  "p95": 4.32
+                },
+                "physical_block": [
+                  128,
+                  1,
+                  1
+                ],
+                "physical_grid": [
+                  128,
+                  1,
+                  1
+                ]
+              },
+              "r59": {
+                "d2h_us": {
+                  "max": 1.536,
+                  "median": 1.504,
+                  "min": 1.472,
+                  "p95": 1.536
+                },
+                "h2d_us": {
+                  "max": 5.792,
+                  "median": 5.744,
+                  "min": 5.728,
+                  "p95": 5.792
+                },
+                "kernel_us": {
+                  "max": 4.736,
+                  "median": 4.704,
+                  "min": 4.672,
+                  "p95": 4.736
+                },
+                "physical_block": [
+                  128,
+                  1,
+                  1
+                ],
+                "physical_grid": [
+                  64,
+                  1,
+                  1
+                ]
+              }
+            },
+            "complete": true,
+            "matched_pairs": 4,
+            "r1_over_r59_kernel": {
+              "max": 0.9121621621621623,
+              "median": 0.7849920790233902,
+              "min": 0.7823129251700681,
+              "p95": 0.9121621621621623
+            },
+            "windows": 8
+          },
+          "r59_win_counts": {
+            "earlier": 0,
+            "later": 9
+          },
+          "reference_2x_round_counts": {
+            "r1": 0,
+            "r59": 0
+          },
+          "rounds": [
+            {
+              "complete_us": {
+                "r1": 90.801,
+                "r59": 110.2105,
+                "reference": 173.6865
+              },
+              "reference_over_arm": {
+                "r1": 1.9128258499355735,
+                "r59": 1.575952382032565
+              },
+              "round": 1
+            },
+            {
+              "complete_us": {
+                "r1": 96.9175,
+                "r59": 96.1025,
+                "reference": 168.5975
+              },
+              "reference_over_arm": {
+                "r1": 1.7395981117961152,
+                "r59": 1.7543508233396634
+              },
+              "round": 2
+            },
+            {
+              "complete_us": {
+                "r1": 93.3245,
+                "r59": 88.3385,
+                "reference": 159.459
+              },
+              "reference_over_arm": {
+                "r1": 1.7086509973265327,
+                "r59": 1.8050906456414813
+              },
+              "round": 3
+            }
+          ]
+        }
+      },
+      "workload": {
+        "B": 1,
+        "Cin": 32,
+        "Cout": 8,
+        "H": 64,
+        "W": 64,
+        "family": "conv",
+        "kernel": 3
+      }
+    }
+  },
+  "experiment": "R59 R1 spatial tile comparison",
+  "official_score": false,
+  "physical_gpu": "one RTX 5090",
+  "platform_state": "SUCCEEDED",
+  "profiles_complete": true,
+  "public_checks": {
+    "r1": 9,
+    "r59": 9
+  },
+  "resources": {
+    "r1": {
+      "rectangle": {
+        "device_peak_bytes": 197088,
+        "host_pinned_peak_bytes": 0,
+        "valid": true
+      },
+      "square": {
+        "device_peak_bytes": 328176,
+        "host_pinned_peak_bytes": 0,
+        "valid": true
+      }
+    },
+    "r59": {
+      "rectangle": {
+        "device_peak_bytes": 197088,
+        "host_pinned_peak_bytes": 0,
+        "valid": true
+      },
+      "square": {
+        "device_peak_bytes": 328176,
+        "host_pinned_peak_bytes": 0,
+        "valid": true
+      }
+    }
+  }
+}
