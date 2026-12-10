@@ -1,0 +1,369 @@
+{
+  "study": "Independent LayerNorm transport and thread control",
+  "official_score": false,
+  "same_frozen_source_cohort_and_task_gpu_spec": true,
+  "separate_task_allocations": true,
+  "platform_elapsed_seconds": {
+    "64": {
+      "start_to_complete": 92,
+      "create_to_complete": 98
+    },
+    "4": {
+      "start_to_complete": 52,
+      "create_to_complete": 66
+    }
+  },
+  "validated_state_resource_arm_cases": 16,
+  "cupti_valid_windows": 112,
+  "resource_peak_bytes": {
+    "gpu_workspace": 3418112,
+    "pinned_host_pool": 67108864
+  },
+  "cgroup_measurement": {
+    "cgroup_cpu_max": {
+      "period_us": 100000,
+      "quota_us": 1400000
+    },
+    "cgroup_cpu_stat_delta": {
+      "nr_periods": 46,
+      "nr_throttled": 0,
+      "throttled_usec": 0,
+      "usage_usec": 7249386
+    },
+    "counter_scope": "whole_task_child",
+    "requested_omp_threads": 4,
+    "torch_intraop_threads": 4
+  },
+  "baseline_cgroup_counter_available": false,
+  "groups": [
+    {
+      "label": "D128-anchor",
+      "width": 128,
+      "warm": {
+        "64": {
+          "median_us": {
+            "reference": 16041.829,
+            "staged": 194.17,
+            "pageable": 228.649
+          },
+          "reference_max_over_min": 12.7447,
+          "strict_2x_rounds": {
+            "staged": 2,
+            "pageable": 2
+          },
+          "pageable_faster_rounds": 2,
+          "staged_minus_pageable_us_by_round": [
+            16900.296,
+            -14790.287,
+            77.264
+          ],
+          "reference_speedup_by_round": {
+            "staged": [
+              0.15716,
+              111.62541,
+              176.69715
+            ],
+            "pageable": [
+              11.77377,
+              1.07418,
+              293.47725
+            ]
+          }
+        },
+        "4": {
+          "median_us": {
+            "reference": 132.962,
+            "staged": 83.777,
+            "pageable": 85.127
+          },
+          "reference_max_over_min": 1.0987,
+          "strict_2x_rounds": {
+            "staged": 0,
+            "pageable": 0
+          },
+          "pageable_faster_rounds": 1,
+          "staged_minus_pageable_us_by_round": [
+            -5.659,
+            787.196,
+            -1.351
+          ],
+          "reference_speedup_by_round": {
+            "staged": [
+              1.72253,
+              0.15259,
+              1.53709
+            ],
+            "pageable": [
+              1.6115,
+              1.57954,
+              1.5127
+            ]
+          }
+        }
+      },
+      "omp4_profile_median_us": {
+        "staged": {
+          "h2d_us": 11.488,
+          "kernels_us": 1.824,
+          "d2h_us": 4.96,
+          "host_copy_us": 25.445,
+          "wrapper_cpu_scope_us": 131.434
+        },
+        "pageable": {
+          "h2d_us": 5.888,
+          "kernels_us": 1.824,
+          "d2h_us": 5.152,
+          "host_copy_us": 0,
+          "wrapper_cpu_scope_us": 125.885
+        }
+      }
+    },
+    {
+      "label": "D512-anchor",
+      "width": 512,
+      "warm": {
+        "64": {
+          "median_us": {
+            "reference": 37165.906,
+            "staged": 19855.015,
+            "pageable": 538.676
+          },
+          "reference_max_over_min": 1.9183,
+          "strict_2x_rounds": {
+            "staged": 2,
+            "pageable": 3
+          },
+          "pageable_faster_rounds": 2,
+          "staged_minus_pageable_us_by_round": [
+            23520.979,
+            -2477.589,
+            19316.339
+          ],
+          "reference_speedup_by_round": {
+            "staged": [
+              0.89753,
+              154.6369,
+              2.07598
+            ],
+            "pageable": [
+              51.24577,
+              13.67433,
+              76.51822
+            ]
+          }
+        },
+        "4": {
+          "median_us": {
+            "reference": 493.322,
+            "staged": 210.33,
+            "pageable": 385.336
+          },
+          "reference_max_over_min": 1.0642,
+          "strict_2x_rounds": {
+            "staged": 3,
+            "pageable": 0
+          },
+          "pageable_faster_rounds": 0,
+          "staged_minus_pageable_us_by_round": [
+            -189.21,
+            -175.663,
+            -173.758
+          ],
+          "reference_speedup_by_round": {
+            "staged": [
+              2.33158,
+              2.44982,
+              2.29476
+            ],
+            "pageable": [
+              1.23087,
+              1.33302,
+              1.25663
+            ]
+          }
+        }
+      },
+      "omp4_profile_median_us": {
+        "staged": {
+          "h2d_us": 52.192,
+          "kernels_us": 2.176,
+          "d2h_us": 35.04,
+          "host_copy_us": 75.114,
+          "wrapper_cpu_scope_us": 244.647
+        },
+        "pageable": {
+          "h2d_us": 73.439,
+          "kernels_us": 2.176,
+          "d2h_us": 30.432,
+          "host_copy_us": 0,
+          "wrapper_cpu_scope_us": 446.539
+        }
+      }
+    },
+    {
+      "label": "D128-repeat",
+      "width": 128,
+      "warm": {
+        "64": {
+          "median_us": {
+            "reference": 2654.564,
+            "staged": 36954.326,
+            "pageable": 152.674
+          },
+          "reference_max_over_min": 111.5043,
+          "strict_2x_rounds": {
+            "staged": 0,
+            "pageable": 2
+          },
+          "pageable_faster_rounds": 3,
+          "staged_minus_pageable_us_by_round": [
+            156.529,
+            40548.146,
+            36722.662
+          ],
+          "reference_speedup_by_round": {
+            "staged": [
+              0.70288,
+              0.06522,
+              0.64592
+            ],
+            "pageable": [
+              1.4461,
+              17.3871,
+              103.03465
+            ]
+          }
+        },
+        "4": {
+          "median_us": {
+            "reference": 190.341,
+            "staged": 92.633,
+            "pageable": 129.136
+          },
+          "reference_max_over_min": 1.0217,
+          "strict_2x_rounds": {
+            "staged": 3,
+            "pageable": 0
+          },
+          "pageable_faster_rounds": 0,
+          "staged_minus_pageable_us_by_round": [
+            -36.504,
+            -37.291,
+            -37.517
+          ],
+          "reference_speedup_by_round": {
+            "staged": [
+              2.03772,
+              2.0318,
+              2.15825
+            ],
+            "pageable": [
+              1.4617,
+              1.45329,
+              1.52005
+            ]
+          }
+        }
+      },
+      "omp4_profile_median_us": {
+        "staged": {
+          "h2d_us": 14.336,
+          "kernels_us": 2.048,
+          "d2h_us": 8.416,
+          "host_copy_us": 25.978,
+          "wrapper_cpu_scope_us": 133.921
+        },
+        "pageable": {
+          "h2d_us": 8.256,
+          "kernels_us": 2.017,
+          "d2h_us": 7.552,
+          "host_copy_us": 0,
+          "wrapper_cpu_scope_us": 154.849
+        }
+      }
+    },
+    {
+      "label": "D512-repeat",
+      "width": 512,
+      "warm": {
+        "64": {
+          "median_us": {
+            "reference": 20087.817,
+            "staged": 19193.164,
+            "pageable": 756.1
+          },
+          "reference_max_over_min": 2.3837,
+          "strict_2x_rounds": {
+            "staged": 1,
+            "pageable": 3
+          },
+          "pageable_faster_rounds": 2,
+          "staged_minus_pageable_us_by_round": [
+            -461.108,
+            18770.245,
+            4654.305
+          ],
+          "reference_speedup_by_round": {
+            "staged": [
+              52.67925,
+              1.04661,
+              1.81771
+            ],
+            "pageable": [
+              20.55276,
+              47.49805,
+              2.35575
+            ]
+          }
+        },
+        "4": {
+          "median_us": {
+            "reference": 386.098,
+            "staged": 168.201,
+            "pageable": 316.091
+          },
+          "reference_max_over_min": 1.0061,
+          "strict_2x_rounds": {
+            "staged": 3,
+            "pageable": 0
+          },
+          "pageable_faster_rounds": 0,
+          "staged_minus_pageable_us_by_round": [
+            -154.051,
+            -145.691,
+            -147.89
+          ],
+          "reference_speedup_by_round": {
+            "staged": [
+              2.32871,
+              2.2948,
+              2.29546
+            ],
+            "pageable": [
+              1.20633,
+              1.23251,
+              1.22148
+            ]
+          }
+        }
+      },
+      "omp4_profile_median_us": {
+        "staged": {
+          "h2d_us": 39.201,
+          "kernels_us": 2.048,
+          "d2h_us": 27.04,
+          "host_copy_us": 58.304,
+          "wrapper_cpu_scope_us": 215.824
+        },
+        "pageable": {
+          "h2d_us": 31.776,
+          "kernels_us": 2.016,
+          "d2h_us": 22.912,
+          "host_copy_us": 0,
+          "wrapper_cpu_scope_us": 367.151
+        }
+      }
+    }
+  ],
+  "recommendation": "Keep staged, no new production OMP or Qwen routing default"
+}
