@@ -1,0 +1,159 @@
+{
+  "accepted_read_only_receipt_sha256": "8d85719f20d6cfd4b2ba7c103ec0cf0fe2c8ab18aa609b05413607c6acb0932a",
+  "course_submission": false,
+  "official_score": false,
+  "scope": "public agent timing and attempt status",
+  "versions": {
+    "v263": {
+      "application_complete": true,
+      "development": {
+        "all_but_longest_seconds": 168.384,
+        "completed": 27,
+        "count": 27,
+        "explicit_timeouts": 0,
+        "max_seconds": 16.544,
+        "median_seconds": 6.477,
+        "total_seconds": 184.928
+      },
+      "longest_development_call": {
+        "agent_seconds": 16.544,
+        "caller": "opt-2",
+        "completed": true,
+        "ordinal": 6,
+        "phase": "development",
+        "validation_status": "validation_recorded"
+      },
+      "opt2": {
+        "archive_decision_status": "not_recorded",
+        "attempted": true,
+        "budget_expired": false,
+        "budget_present": true,
+        "generated_saved": true,
+        "generation_rejected": false,
+        "validation_recorded": true
+      },
+      "phase_sums": {
+        "development": {
+          "calls": 27,
+          "seconds": 184.928
+        },
+        "focus-screen": {
+          "calls": 12,
+          "seconds": 58.763
+        },
+        "inventory": {
+          "calls": 1,
+          "seconds": 0.362
+        },
+        "model": {
+          "calls": 16,
+          "seconds": 324.773
+        },
+        "probe": {
+          "calls": 31,
+          "seconds": 110.374
+        },
+        "public": {
+          "calls": 29,
+          "seconds": 109.617
+        }
+      },
+      "platform_state": "SUCCEEDED",
+      "public_agent_seconds": 890.133084,
+      "public_probes": [
+        {
+          "attempt": 1,
+          "format_status": "other_rejection",
+          "generated_saved": true,
+          "reference_calibration_valid": false,
+          "rejected": true
+        },
+        {
+          "attempt": 2,
+          "format_status": "accepted",
+          "generated_saved": true,
+          "reference_calibration_valid": true,
+          "rejected": false
+        }
+      ],
+      "route_capture_status": "missing",
+      "second_longest_development_seconds": 6.722,
+      "terminal_probe_error": false
+    },
+    "v264": {
+      "application_complete": true,
+      "development": {
+        "all_but_longest_seconds": 70.498,
+        "completed": 12,
+        "count": 12,
+        "explicit_timeouts": 0,
+        "max_seconds": 489.618,
+        "median_seconds": 6.413,
+        "total_seconds": 560.116
+      },
+      "longest_development_call": {
+        "agent_seconds": 489.618,
+        "caller": "opt-1",
+        "completed": true,
+        "ordinal": 5,
+        "phase": "development",
+        "validation_status": "validation_recorded"
+      },
+      "opt2": {
+        "archive_decision_status": "not_recorded",
+        "attempted": true,
+        "budget_present": false,
+        "generated_saved": false,
+        "generation_rejected": true,
+        "validation_recorded": false
+      },
+      "phase_sums": {
+        "development": {
+          "calls": 12,
+          "seconds": 560.116
+        },
+        "focus-screen": {
+          "calls": 4,
+          "seconds": 13.941
+        },
+        "inventory": {
+          "calls": 1,
+          "seconds": 0.371
+        },
+        "model": {
+          "calls": 9,
+          "seconds": 234.441
+        },
+        "probe": {
+          "calls": 14,
+          "seconds": 43.19
+        },
+        "public": {
+          "calls": 12,
+          "seconds": 43.469
+        }
+      },
+      "platform_state": "SUCCEEDED",
+      "public_agent_seconds": 1000.250985,
+      "public_probes": [
+        {
+          "attempt": 1,
+          "format_status": "other_rejection",
+          "generated_saved": true,
+          "reference_calibration_valid": false,
+          "rejected": true
+        },
+        {
+          "attempt": 2,
+          "format_status": "accepted",
+          "generated_saved": true,
+          "reference_calibration_valid": true,
+          "rejected": false
+        }
+      ],
+      "route_capture_status": "missing",
+      "second_longest_development_seconds": 6.592,
+      "terminal_probe_error": false
+    }
+  }
+}
