@@ -1,0 +1,682 @@
+{
+  "candidate_dense_sha256": "8601601bd2ca7ad53acdc5e637a768b8717204850db70bd0ec990e41bb7c9c9a",
+  "candidate_entry_sha256": "a2947d09ddbc1f77f8f065333388d598c4f2036664b7f2151ff47259e02bb177",
+  "cells": {
+    "anchor": {
+      "d": 128,
+      "live_state": {
+        "changed_x_weight_bias_same_storage": true,
+        "complete_fp32_tolerance": true,
+        "prior_cpu_output_preserved": true,
+        "stock_leaf_hits_each": 1,
+        "stock_vs_common_bitwise": true,
+        "streams": [
+          "default",
+          "alternate"
+        ]
+      },
+      "m": 1049,
+      "streams": {
+        "alternate": {
+          "phases": {
+            "calls": {
+              "r1": {
+                "kernel_counts": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "other_gpu_counts": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "phase_median_us": {
+                  "caller_cuda_api_union_us": 58.286500000000004,
+                  "caller_no_device_activity_us": 122.034,
+                  "caller_wrapper_us": 137.52949999999998,
+                  "d2h_sum_us": 5.4079999999999995,
+                  "gpu_internal_gap_us": 58.272499999999994,
+                  "h2d_sum_us": 5.968,
+                  "kernels_sum_us": 1.408,
+                  "math_host_enqueue_us": 49.1685,
+                  "other_gpu_sum_us": 0.0
+                }
+              },
+              "v265": {
+                "kernel_counts": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "other_gpu_counts": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "phase_median_us": {
+                  "caller_cuda_api_union_us": 57.7545,
+                  "caller_no_device_activity_us": 138.8645,
+                  "caller_wrapper_us": 151.857,
+                  "d2h_sum_us": 5.136,
+                  "gpu_internal_gap_us": 67.6485,
+                  "h2d_sum_us": 5.9205000000000005,
+                  "kernels_sum_us": 1.856,
+                  "math_host_enqueue_us": 58.5565,
+                  "other_gpu_sum_us": 0.0
+                }
+              }
+            },
+            "complete": true,
+            "kernel_pair_delta_us": [
+              0.28800000000000003,
+              0.512
+            ],
+            "kernel_pairs": 4,
+            "r1_kernel_faster_pairs": 4,
+            "samples_per_arm": 4
+          },
+          "timing": {
+            "median_us": {
+              "r1": 110.7375,
+              "reference": 165.8155,
+              "v265": 115.8465
+            },
+            "round_reference_over_arm": {
+              "r1": [
+                1.523860972012391,
+                1.5155300957285507,
+                1.5067550000928522
+              ],
+              "v265": [
+                1.3972196760125122,
+                1.3945266546963035,
+                1.433039262438404
+              ]
+            },
+            "samples_per_arm": 18,
+            "strict_above_2x": {
+              "r1": 0,
+              "v265": 0
+            },
+            "v265_us_minus_r1_us_by_order": {
+              "r1": -15.895,
+              "v265": 26.016
+            }
+          }
+        },
+        "default": {
+          "phases": {
+            "calls": {
+              "r1": {
+                "kernel_counts": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "other_gpu_counts": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "phase_median_us": {
+                  "caller_cuda_api_union_us": 65.5185,
+                  "caller_no_device_activity_us": 138.46800000000002,
+                  "caller_wrapper_us": 151.04500000000002,
+                  "d2h_sum_us": 5.1845,
+                  "gpu_internal_gap_us": 62.8155,
+                  "h2d_sum_us": 5.968,
+                  "kernels_sum_us": 1.3765,
+                  "math_host_enqueue_us": 52.3305,
+                  "other_gpu_sum_us": 0.0
+                }
+              },
+              "v265": {
+                "kernel_counts": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "other_gpu_counts": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "phase_median_us": {
+                  "caller_cuda_api_union_us": 57.3695,
+                  "caller_no_device_activity_us": 133.836,
+                  "caller_wrapper_us": 147.037,
+                  "d2h_sum_us": 5.28,
+                  "gpu_internal_gap_us": 67.4075,
+                  "h2d_sum_us": 5.952500000000001,
+                  "kernels_sum_us": 1.8405,
+                  "math_host_enqueue_us": 58.623000000000005,
+                  "other_gpu_sum_us": 0.0
+                }
+              }
+            },
+            "complete": true,
+            "kernel_pair_delta_us": [
+              0.4480000000000002,
+              0.7690000000000001
+            ],
+            "kernel_pairs": 4,
+            "r1_kernel_faster_pairs": 4,
+            "samples_per_arm": 4
+          },
+          "timing": {
+            "median_us": {
+              "r1": 109.2325,
+              "reference": 172.024,
+              "v265": 115.946
+            },
+            "round_reference_over_arm": {
+              "r1": [
+                1.5776670412467992,
+                1.6193446026347549,
+                1.560076209783384
+              ],
+              "v265": [
+                1.4942335206057857,
+                1.4990820240783131,
+                1.4910500042608348
+              ]
+            },
+            "samples_per_arm": 18,
+            "strict_above_2x": {
+              "r1": 0,
+              "v265": 0
+            },
+            "v265_us_minus_r1_us_by_order": {
+              "r1": -10.337,
+              "v265": 26.723
+            }
+          }
+        }
+      }
+    },
+    "new_d128": {
+      "d": 128,
+      "live_state": {
+        "changed_x_weight_bias_same_storage": true,
+        "complete_fp32_tolerance": true,
+        "prior_cpu_output_preserved": true,
+        "stock_leaf_hits_each": 1,
+        "stock_vs_common_bitwise": true,
+        "streams": [
+          "default",
+          "alternate"
+        ]
+      },
+      "m": 1747,
+      "streams": {
+        "alternate": {
+          "phases": {
+            "calls": {
+              "r1": {
+                "kernel_counts": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "other_gpu_counts": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "phase_median_us": {
+                  "caller_cuda_api_union_us": 81.06049999999999,
+                  "caller_no_device_activity_us": 144.29899999999998,
+                  "caller_wrapper_us": 163.29149999999998,
+                  "d2h_sum_us": 8.3845,
+                  "gpu_internal_gap_us": 55.5685,
+                  "h2d_sum_us": 9.1365,
+                  "kernels_sum_us": 1.488,
+                  "math_host_enqueue_us": 48.862,
+                  "other_gpu_sum_us": 0.0
+                }
+              },
+              "v265": {
+                "kernel_counts": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "other_gpu_counts": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "phase_median_us": {
+                  "caller_cuda_api_union_us": 91.12950000000001,
+                  "caller_no_device_activity_us": 167.5655,
+                  "caller_wrapper_us": 187.357,
+                  "d2h_sum_us": 8.4155,
+                  "gpu_internal_gap_us": 68.465,
+                  "h2d_sum_us": 9.119499999999999,
+                  "kernels_sum_us": 2.176,
+                  "math_host_enqueue_us": 60.733999999999995,
+                  "other_gpu_sum_us": 0.0
+                }
+              }
+            },
+            "complete": true,
+            "kernel_pair_delta_us": [
+              0.4480000000000002,
+              0.7040000000000002
+            ],
+            "kernel_pairs": 4,
+            "r1_kernel_faster_pairs": 4,
+            "samples_per_arm": 4
+          },
+          "timing": {
+            "median_us": {
+              "r1": 144.0375,
+              "reference": 218.1745,
+              "v265": 155.5855
+            },
+            "round_reference_over_arm": {
+              "r1": [
+                1.4584153432265903,
+                1.4626986282315382,
+                1.6477285202994971
+              ],
+              "v265": [
+                1.2843861966078483,
+                1.4878337179336016,
+                1.484353880540922
+              ]
+            },
+            "samples_per_arm": 18,
+            "strict_above_2x": {
+              "r1": 0,
+              "v265": 0
+            },
+            "v265_us_minus_r1_us_by_order": {
+              "r1": -4.702,
+              "v265": 21.987
+            }
+          }
+        },
+        "default": {
+          "phases": {
+            "calls": {
+              "r1": {
+                "kernel_counts": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "other_gpu_counts": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "phase_median_us": {
+                  "caller_cuda_api_union_us": 89.84450000000001,
+                  "caller_no_device_activity_us": 170.70600000000002,
+                  "caller_wrapper_us": 189.5865,
+                  "d2h_sum_us": 8.3045,
+                  "gpu_internal_gap_us": 68.2235,
+                  "h2d_sum_us": 9.119499999999999,
+                  "kernels_sum_us": 1.472,
+                  "math_host_enqueue_us": 58.421,
+                  "other_gpu_sum_us": 0.0
+                }
+              },
+              "v265": {
+                "kernel_counts": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "other_gpu_counts": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "phase_median_us": {
+                  "caller_cuda_api_union_us": 85.962,
+                  "caller_no_device_activity_us": 157.2535,
+                  "caller_wrapper_us": 176.77300000000002,
+                  "d2h_sum_us": 8.256,
+                  "gpu_internal_gap_us": 69.04,
+                  "h2d_sum_us": 9.1035,
+                  "kernels_sum_us": 2.16,
+                  "math_host_enqueue_us": 61.7515,
+                  "other_gpu_sum_us": 0.0
+                }
+              }
+            },
+            "complete": true,
+            "kernel_pair_delta_us": [
+              0.671,
+              1.024
+            ],
+            "kernel_pairs": 4,
+            "r1_kernel_faster_pairs": 4,
+            "samples_per_arm": 4
+          },
+          "timing": {
+            "median_us": {
+              "r1": 146.405,
+              "reference": 218.2075,
+              "v265": 152.213
+            },
+            "round_reference_over_arm": {
+              "r1": [
+                1.466509130938661,
+                1.4633013680257512,
+                1.4919897428985887
+              ],
+              "v265": [
+                1.5110949968566116,
+                1.465483082378541,
+                1.311783562634868
+              ]
+            },
+            "samples_per_arm": 18,
+            "strict_above_2x": {
+              "r1": 0,
+              "v265": 0
+            },
+            "v265_us_minus_r1_us_by_order": {
+              "r1": -10.565,
+              "v265": 18.617
+            }
+          }
+        }
+      }
+    },
+    "new_d256": {
+      "d": 256,
+      "live_state": {
+        "changed_x_weight_bias_same_storage": true,
+        "complete_fp32_tolerance": true,
+        "prior_cpu_output_preserved": true,
+        "stock_leaf_hits_each": 1,
+        "stock_vs_common_bitwise": true,
+        "streams": [
+          "default",
+          "alternate"
+        ]
+      },
+      "m": 1037,
+      "streams": {
+        "alternate": {
+          "phases": {
+            "calls": {
+              "r1": {
+                "kernel_counts": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "other_gpu_counts": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "phase_median_us": {
+                  "caller_cuda_api_union_us": 100.98849999999999,
+                  "caller_no_device_activity_us": 173.89249999999998,
+                  "caller_wrapper_us": 195.828,
+                  "d2h_sum_us": 9.7605,
+                  "gpu_internal_gap_us": 65.825,
+                  "h2d_sum_us": 10.6395,
+                  "kernels_sum_us": 1.552,
+                  "math_host_enqueue_us": 57.789500000000004,
+                  "other_gpu_sum_us": 0.0
+                }
+              },
+              "v265": {
+                "kernel_counts": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "other_gpu_counts": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "phase_median_us": {
+                  "caller_cuda_api_union_us": 108.5115,
+                  "caller_no_device_activity_us": 190.88150000000002,
+                  "caller_wrapper_us": 213.122,
+                  "d2h_sum_us": 9.711500000000001,
+                  "gpu_internal_gap_us": 75.536,
+                  "h2d_sum_us": 10.624,
+                  "kernels_sum_us": 1.888,
+                  "math_host_enqueue_us": 66.622,
+                  "other_gpu_sum_us": 0.0
+                }
+              }
+            },
+            "complete": true,
+            "kernel_pair_delta_us": [
+              0.09600000000000009,
+              0.353
+            ],
+            "kernel_pairs": 4,
+            "r1_kernel_faster_pairs": 4,
+            "samples_per_arm": 4
+          },
+          "timing": {
+            "median_us": {
+              "r1": 165.2615,
+              "reference": 237.855,
+              "v265": 169.8235
+            },
+            "round_reference_over_arm": {
+              "r1": [
+                1.553032040987994,
+                1.345234027008555,
+                1.4548792551997038
+              ],
+              "v265": [
+                1.4418288202476528,
+                1.3367554544629554,
+                1.440242484686996
+              ]
+            },
+            "samples_per_arm": 18,
+            "strict_above_2x": {
+              "r1": 0,
+              "v265": 0
+            },
+            "v265_us_minus_r1_us_by_order": {
+              "r1": -9.078,
+              "v265": 29.01
+            }
+          }
+        },
+        "default": {
+          "phases": {
+            "calls": {
+              "r1": {
+                "kernel_counts": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "other_gpu_counts": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "phase_median_us": {
+                  "caller_cuda_api_union_us": 108.6325,
+                  "caller_no_device_activity_us": 188.46,
+                  "caller_wrapper_us": 210.33249999999998,
+                  "d2h_sum_us": 9.7275,
+                  "gpu_internal_gap_us": 67.008,
+                  "h2d_sum_us": 10.64,
+                  "kernels_sum_us": 1.52,
+                  "math_host_enqueue_us": 58.518,
+                  "other_gpu_sum_us": 0.0
+                }
+              },
+              "v265": {
+                "kernel_counts": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "other_gpu_counts": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "phase_median_us": {
+                  "caller_cuda_api_union_us": 99.08449999999999,
+                  "caller_no_device_activity_us": 172.1845,
+                  "caller_wrapper_us": 194.392,
+                  "d2h_sum_us": 9.7595,
+                  "gpu_internal_gap_us": 67.6485,
+                  "h2d_sum_us": 10.5915,
+                  "kernels_sum_us": 1.8725,
+                  "math_host_enqueue_us": 61.292500000000004,
+                  "other_gpu_sum_us": 0.0
+                }
+              }
+            },
+            "complete": true,
+            "kernel_pair_delta_us": [
+              0.32000000000000006,
+              0.6400000000000001
+            ],
+            "kernel_pairs": 4,
+            "r1_kernel_faster_pairs": 4,
+            "samples_per_arm": 4
+          },
+          "timing": {
+            "median_us": {
+              "r1": 155.2575,
+              "reference": 250.83,
+              "v265": 163.648
+            },
+            "round_reference_over_arm": {
+              "r1": [
+                1.5963217188977419,
+                1.6394400471073547,
+                1.7368723979816971
+              ],
+              "v265": [
+                1.4791047453876744,
+                1.5656312718641456,
+                1.6466618769155215
+              ]
+            },
+            "samples_per_arm": 18,
+            "strict_above_2x": {
+              "r1": 0,
+              "v265": 0
+            },
+            "v265_us_minus_r1_us_by_order": {
+              "r1": -13.957,
+              "v265": 24.476
+            }
+          }
+        }
+      }
+    }
+  },
+  "official_score": false,
+  "official_submission": false,
+  "physical_5090": true,
+  "profiles_complete": true,
+  "public": {
+    "r1": 9,
+    "v265": 9
+  },
+  "qwen_generated_sha256": "94f6aefa954a7a70099b5376d1f789662b52f41d71bade513378ba8bb477e032",
+  "resources_pytorch_allocator": {
+    "r1": {
+      "common": {
+        "anchor": {
+          "device_peak_bytes": 538112,
+          "torch_pinned_peak_bytes": 0
+        },
+        "new_d128": {
+          "device_peak_bytes": 895488,
+          "torch_pinned_peak_bytes": 0
+        },
+        "new_d256": {
+          "device_peak_bytes": 1061888,
+          "torch_pinned_peak_bytes": 0
+        }
+      },
+      "stock": {
+        "anchor": {
+          "device_peak_bytes": 538112,
+          "torch_pinned_peak_bytes": 0
+        },
+        "new_d128": {
+          "device_peak_bytes": 895488,
+          "torch_pinned_peak_bytes": 0
+        },
+        "new_d256": {
+          "device_peak_bytes": 1061888,
+          "torch_pinned_peak_bytes": 0
+        }
+      }
+    },
+    "v265": {
+      "common": {
+        "anchor": {
+          "device_peak_bytes": 538112,
+          "torch_pinned_peak_bytes": 0
+        },
+        "new_d128": {
+          "device_peak_bytes": 895488,
+          "torch_pinned_peak_bytes": 0
+        },
+        "new_d256": {
+          "device_peak_bytes": 1061888,
+          "torch_pinned_peak_bytes": 0
+        }
+      },
+      "stock": {
+        "anchor": {
+          "device_peak_bytes": 538112,
+          "torch_pinned_peak_bytes": 33554432
+        },
+        "new_d128": {
+          "device_peak_bytes": 895488,
+          "torch_pinned_peak_bytes": 33554432
+        },
+        "new_d256": {
+          "device_peak_bytes": 1061888,
+          "torch_pinned_peak_bytes": 33554432
+        }
+      }
+    }
+  },
+  "source_result_sha256": "2e26acf804df5eebf1a8e6b7232fd2397ed1d214e1961b0fa4c320220efb39f5",
+  "torch_intraop": 4
+}
