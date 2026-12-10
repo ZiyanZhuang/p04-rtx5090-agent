@@ -1,0 +1,3891 @@
+{
+  "analysis": {
+    "comparisons": [
+      {
+        "id": "narrow64-anchor",
+        "profile_first_kernel_gap": {
+          "reference": {
+            "first_kernel_after_h2d_us": [
+              64.83300000000011,
+              18.944999999999993,
+              15.039999999999997
+            ],
+            "median_first_kernel_after_h2d_us": 18.944999999999993
+          },
+          "v255": {
+            "first_kernel_after_h2d_us": [
+              64.8000000000002,
+              22.176000000000002,
+              12.063999999999997
+            ],
+            "median_first_kernel_after_h2d_us": 22.176000000000002
+          },
+          "v258": {
+            "first_kernel_after_h2d_us": [
+              64.83100000000007,
+              42.977,
+              16.096000000000004
+            ],
+            "median_first_kernel_after_h2d_us": 42.977
+          }
+        },
+        "same_name_grid_block_sequence": true,
+        "v258_wins": 1,
+        "warm_rounds": [
+          {
+            "mean_call_us": {
+              "reference": 158.6442,
+              "v255": 85.4586,
+              "v258": 100.4932
+            },
+            "reference_speedup": {
+              "v255": 1.8563866012314736,
+              "v258": 1.578656068271286
+            }
+          },
+          {
+            "mean_call_us": {
+              "reference": 131.2728,
+              "v255": 88.8632,
+              "v258": 105.9944
+            },
+            "reference_speedup": {
+              "v255": 1.4772459240720568,
+              "v258": 1.2384880710679054
+            }
+          },
+          {
+            "mean_call_us": {
+              "reference": 116.0948,
+              "v255": 88.3346,
+              "v258": 85.104
+            },
+            "reference_speedup": {
+              "v255": 1.3142619086971583,
+              "v258": 1.3641520962586953
+            }
+          }
+        ]
+      },
+      {
+        "id": "narrow128x32-new",
+        "profile_first_kernel_gap": {
+          "reference": {
+            "first_kernel_after_h2d_us": [
+              42.271000000000015,
+              15.487000000000002,
+              18.175000000000004
+            ],
+            "median_first_kernel_after_h2d_us": 18.175000000000004
+          },
+          "v255": {
+            "first_kernel_after_h2d_us": [
+              60.416,
+              23.84,
+              18.144000000000002
+            ],
+            "median_first_kernel_after_h2d_us": 23.84
+          },
+          "v258": {
+            "first_kernel_after_h2d_us": [
+              58.303999999999974,
+              44.16,
+              18.368
+            ],
+            "median_first_kernel_after_h2d_us": 44.16
+          }
+        },
+        "same_name_grid_block_sequence": true,
+        "v258_wins": 2,
+        "warm_rounds": [
+          {
+            "mean_call_us": {
+              "reference": 122.6046,
+              "v255": 64.021,
+              "v258": 62.8502
+            },
+            "reference_speedup": {
+              "v255": 1.915068493150685,
+              "v258": 1.9507431957257098
+            }
+          },
+          {
+            "mean_call_us": {
+              "reference": 105.993,
+              "v255": 87.052,
+              "v258": 57.0948
+            },
+            "reference_speedup": {
+              "v255": 1.217582594311446,
+              "v258": 1.856438765001366
+            }
+          },
+          {
+            "mean_call_us": {
+              "reference": 103.86,
+              "v255": 60.5838,
+              "v258": 84.0868
+            },
+            "reference_speedup": {
+              "v255": 1.7143196696146494,
+              "v258": 1.2351522474395507
+            }
+          }
+        ]
+      }
+    ],
+    "profile_windows": 18,
+    "scope": "authentic selected pipelines and physical activities only",
+    "warm_blocks_without_cgroup_throttling_delta": 18
+  },
+  "report": {
+    "binding": {
+      "candidates": {
+        "v255": {
+          "files": {
+            "dense.py": "371ce2aa966775ad8f14793760feb5024833d928e7804b68287ac64baf40c70f",
+            "submission.py": "03c13595de0bfa2b6731bca701aaac4d1f807919ad91b09b758d09c4583d54a6"
+          },
+          "route": "bounded-1"
+        },
+        "v258": {
+          "files": {
+            "dense.py": "eed4fd61d4846abec35a7a0360f611e83e54ab0bdf0f9d9cca1a6b9a22f6abe3",
+            "submission.py": "a0a24b60e3b7f65d020e20dfb3c5d4e2b7a78e02d88272c9cb438edf9cd08fa3"
+          },
+          "route": "bounded-1"
+        }
+      },
+      "opt2_evidence": "validation_recorded_tree_unavailable",
+      "public_files_sha256": {
+        "cases.json": "0c5382046b2d4eb9b0c8739bd22715c05e9d1b0d1b97469e568b28cdb3bf315d",
+        "check.py": "f69f9feba1cd7ae343b328dd51818b330df9c4f0745b2b7d9f98c07669ddde44",
+        "reference.py": "605f7461892d3b67081f91685ae2fd48095f61b33a23ca5bbcfc6676f7f28b4e"
+      },
+      "v255_decision_sha256": "8f9b49a53a7279ce43367b655f787836b3ba350c802d03bdb751b3967d849244",
+      "v258_decision_sha256": "f893292768b620d8087693c5c3ab8bf0aea84e7bee927034063f8b64a883e332",
+      "v258_terminal_sha256": "346cb6b513e4c7c93001b4b4d4cce650ca04b6de4d6e413de34273f9adacf0d1"
+    },
+    "complete": true,
+    "hardware": {
+      "assigned_physical_gpu_verified": true,
+      "capability": [
+        12,
+        0
+      ],
+      "cuda_runtime": "12.9",
+      "name": "NVIDIA GeForce RTX 5090",
+      "tf32_cudnn": false,
+      "tf32_matmul": false,
+      "torch": "2.8.0a0+5228986c39.nv25.06",
+      "torch_interop_threads": 64,
+      "torch_threads": 4,
+      "uid": 65534,
+      "visible": 1
+    },
+    "official_score": false,
+    "primary": {
+      "affinity_cpus": 128,
+      "cases": [
+        {
+          "id": "narrow64-anchor",
+          "rounds": [
+            {
+              "arms": {
+                "reference": {
+                  "calls_ns": [
+                    [
+                      1133,
+                      179108,
+                      1737,
+                      169535
+                    ],
+                    [
+                      182241,
+                      354052,
+                      173350,
+                      344174
+                    ],
+                    [
+                      355682,
+                      481500,
+                      346817,
+                      471817
+                    ],
+                    [
+                      482255,
+                      634777,
+                      473414,
+                      625085
+                    ],
+                    [
+                      635520,
+                      751498,
+                      626584,
+                      742094
+                    ]
+                  ],
+                  "cgroup_after": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 13916360
+                  },
+                  "cgroup_before": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 13911748
+                  },
+                  "fence_ns": 40667,
+                  "output_correct": true,
+                  "process_cpu_ns": 3797012,
+                  "thread_cpu_ns": 784444,
+                  "wall_ns": 793221
+                },
+                "v255": {
+                  "calls_ns": [
+                    [
+                      707,
+                      102789,
+                      1173,
+                      102831
+                    ],
+                    [
+                      104132,
+                      185152,
+                      104682,
+                      184924
+                    ],
+                    [
+                      185666,
+                      261733,
+                      186138,
+                      261813
+                    ],
+                    [
+                      262133,
+                      335279,
+                      262626,
+                      335219
+                    ],
+                    [
+                      335630,
+                      406215,
+                      336087,
+                      406370
+                    ]
+                  ],
+                  "cgroup_after": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 13924572
+                  },
+                  "cgroup_before": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 13923689
+                  },
+                  "fence_ns": 20301,
+                  "output_correct": true,
+                  "process_cpu_ns": 440978,
+                  "thread_cpu_ns": 427917,
+                  "wall_ns": 427293
+                },
+                "v258": {
+                  "calls_ns": [
+                    [
+                      551,
+                      126548,
+                      1052,
+                      125191
+                    ],
+                    [
+                      127812,
+                      218730,
+                      128401,
+                      218815
+                    ],
+                    [
+                      219321,
+                      304014,
+                      219855,
+                      304108
+                    ],
+                    [
+                      304544,
+                      382721,
+                      305055,
+                      382795
+                    ],
+                    [
+                      383127,
+                      475871,
+                      383640,
+                      475848
+                    ]
+                  ],
+                  "cgroup_after": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 13932469
+                  },
+                  "cgroup_before": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 13931655
+                  },
+                  "fence_ns": 25736,
+                  "output_correct": true,
+                  "process_cpu_ns": 512658,
+                  "thread_cpu_ns": 503145,
+                  "wall_ns": 502466
+                }
+              },
+              "order": [
+                "reference",
+                "v255",
+                "v258"
+              ]
+            },
+            {
+              "arms": {
+                "reference": {
+                  "calls_ns": [
+                    [
+                      557,
+                      139128,
+                      1105,
+                      139152
+                    ],
+                    [
+                      140505,
+                      275318,
+                      141154,
+                      275258
+                    ],
+                    [
+                      276108,
+                      392636,
+                      276759,
+                      392620
+                    ],
+                    [
+                      393186,
+                      505236,
+                      393764,
+                      505403
+                    ],
+                    [
+                      505835,
+                      629513,
+                      506365,
+                      629466
+                    ]
+                  ],
+                  "cgroup_after": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 13956464
+                  },
+                  "cgroup_before": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 13955543
+                  },
+                  "fence_ns": 25963,
+                  "output_correct": true,
+                  "process_cpu_ns": 666249,
+                  "thread_cpu_ns": 657052,
+                  "wall_ns": 656364
+                },
+                "v255": {
+                  "calls_ns": [
+                    [
+                      459,
+                      97914,
+                      936,
+                      97868
+                    ],
+                    [
+                      99064,
+                      183915,
+                      99600,
+                      183830
+                    ],
+                    [
+                      184463,
+                      260911,
+                      184963,
+                      261031
+                    ],
+                    [
+                      261308,
+                      349410,
+                      261801,
+                      349505
+                    ],
+                    [
+                      349862,
+                      422579,
+                      350332,
+                      422718
+                    ]
+                  ],
+                  "cgroup_after": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 13943598
+                  },
+                  "cgroup_before": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 13939613
+                  },
+                  "fence_ns": 20926,
+                  "output_correct": true,
+                  "process_cpu_ns": 454036,
+                  "thread_cpu_ns": 444905,
+                  "wall_ns": 444316
+                },
+                "v258": {
+                  "calls_ns": [
+                    [
+                      588,
+                      158835,
+                      1118,
+                      158777
+                    ],
+                    [
+                      160010,
+                      254117,
+                      160763,
+                      254255
+                    ],
+                    [
+                      254672,
+                      332531,
+                      255210,
+                      332713
+                    ],
+                    [
+                      332951,
+                      406693,
+                      333482,
+                      406851
+                    ],
+                    [
+                      407137,
+                      495468,
+                      407643,
+                      495319
+                    ]
+                  ],
+                  "cgroup_after": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 13948397
+                  },
+                  "cgroup_before": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 13947586
+                  },
+                  "fence_ns": 33285,
+                  "output_correct": true,
+                  "process_cpu_ns": 539592,
+                  "thread_cpu_ns": 531183,
+                  "wall_ns": 529972
+                }
+              },
+              "order": [
+                "v255",
+                "v258",
+                "reference"
+              ]
+            },
+            {
+              "arms": {
+                "reference": {
+                  "calls_ns": [
+                    [
+                      458,
+                      125106,
+                      984,
+                      125203
+                    ],
+                    [
+                      126179,
+                      235310,
+                      126727,
+                      235383
+                    ],
+                    [
+                      235944,
+                      342603,
+                      236432,
+                      342673
+                    ],
+                    [
+                      343036,
+                      449236,
+                      343510,
+                      449349
+                    ],
+                    [
+                      449589,
+                      558051,
+                      450100,
+                      558176
+                    ]
+                  ],
+                  "cgroup_after": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 13972313
+                  },
+                  "cgroup_before": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 13971445
+                  },
+                  "fence_ns": 21715,
+                  "output_correct": true,
+                  "process_cpu_ns": 589241,
+                  "thread_cpu_ns": 581129,
+                  "wall_ns": 580474
+                },
+                "v255": {
+                  "calls_ns": [
+                    [
+                      483,
+                      108322,
+                      942,
+                      108103
+                    ],
+                    [
+                      109547,
+                      192672,
+                      110088,
+                      192660
+                    ],
+                    [
+                      193231,
+                      278217,
+                      193722,
+                      278206
+                    ],
+                    [
+                      278602,
+                      351654,
+                      279059,
+                      351807
+                    ],
+                    [
+                      352013,
+                      421697,
+                      352473,
+                      421788
+                    ]
+                  ],
+                  "cgroup_after": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 13979885
+                  },
+                  "cgroup_before": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 13976388
+                  },
+                  "fence_ns": 19349,
+                  "output_correct": true,
+                  "process_cpu_ns": 449834,
+                  "thread_cpu_ns": 442266,
+                  "wall_ns": 441673
+                },
+                "v258": {
+                  "calls_ns": [
+                    [
+                      439,
+                      104867,
+                      877,
+                      104903
+                    ],
+                    [
+                      105869,
+                      186632,
+                      106361,
+                      186771
+                    ],
+                    [
+                      187239,
+                      264287,
+                      187703,
+                      264439
+                    ],
+                    [
+                      264668,
+                      336839,
+                      265116,
+                      336961
+                    ],
+                    [
+                      337148,
+                      407071,
+                      337597,
+                      407171
+                    ]
+                  ],
+                  "cgroup_after": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 13964250
+                  },
+                  "cgroup_before": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 13963518
+                  },
+                  "fence_ns": 17752,
+                  "output_correct": true,
+                  "process_cpu_ns": 433789,
+                  "thread_cpu_ns": 426050,
+                  "wall_ns": 425520
+                }
+              },
+              "order": [
+                "v258",
+                "reference",
+                "v255"
+              ]
+            }
+          ],
+          "workload": {
+            "B": 1,
+            "Cin": 32,
+            "Cout": 8,
+            "H": 64,
+            "W": 64,
+            "family": "conv",
+            "kernel": 3
+          }
+        },
+        {
+          "id": "narrow128x32-new",
+          "rounds": [
+            {
+              "arms": {
+                "reference": {
+                  "calls_ns": [
+                    [
+                      618,
+                      149365,
+                      1322,
+                      149259
+                    ],
+                    [
+                      150780,
+                      270670,
+                      151422,
+                      263422
+                    ],
+                    [
+                      271601,
+                      388916,
+                      265034,
+                      381789
+                    ],
+                    [
+                      389725,
+                      495077,
+                      383178,
+                      488120
+                    ],
+                    [
+                      495448,
+                      587964,
+                      488847,
+                      581066
+                    ]
+                  ],
+                  "cgroup_after": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 14035515
+                  },
+                  "cgroup_before": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 14031187
+                  },
+                  "fence_ns": 24298,
+                  "output_correct": true,
+                  "process_cpu_ns": 3599087,
+                  "thread_cpu_ns": 606528,
+                  "wall_ns": 613023
+                },
+                "v255": {
+                  "calls_ns": [
+                    [
+                      437,
+                      77035,
+                      963,
+                      77090
+                    ],
+                    [
+                      78310,
+                      136353,
+                      78918,
+                      136484
+                    ],
+                    [
+                      137071,
+                      194446,
+                      137757,
+                      194601
+                    ],
+                    [
+                      194830,
+                      249741,
+                      195539,
+                      249720
+                    ],
+                    [
+                      250197,
+                      300918,
+                      250731,
+                      301024
+                    ]
+                  ],
+                  "cgroup_after": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 14020120
+                  },
+                  "cgroup_before": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 14019233
+                  },
+                  "fence_ns": 18557,
+                  "output_correct": true,
+                  "process_cpu_ns": 329831,
+                  "thread_cpu_ns": 320787,
+                  "wall_ns": 320105
+                },
+                "v258": {
+                  "calls_ns": [
+                    [
+                      484,
+                      78997,
+                      1014,
+                      78970
+                    ],
+                    [
+                      80230,
+                      137240,
+                      80792,
+                      137271
+                    ],
+                    [
+                      137930,
+                      192886,
+                      138453,
+                      192977
+                    ],
+                    [
+                      193221,
+                      240086,
+                      193741,
+                      239995
+                    ],
+                    [
+                      240524,
+                      293377,
+                      241176,
+                      293481
+                    ]
+                  ],
+                  "cgroup_after": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 14027539
+                  },
+                  "cgroup_before": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 14023217
+                  },
+                  "fence_ns": 20096,
+                  "output_correct": true,
+                  "process_cpu_ns": 322516,
+                  "thread_cpu_ns": 314810,
+                  "wall_ns": 314251
+                }
+              },
+              "order": [
+                "v255",
+                "v258",
+                "reference"
+              ]
+            },
+            {
+              "arms": {
+                "reference": {
+                  "calls_ns": [
+                    [
+                      393,
+                      108200,
+                      817,
+                      108195
+                    ],
+                    [
+                      109176,
+                      206921,
+                      109722,
+                      206950
+                    ],
+                    [
+                      211803,
+                      302671,
+                      212246,
+                      302709
+                    ],
+                    [
+                      303041,
+                      406160,
+                      303437,
+                      406039
+                    ],
+                    [
+                      406576,
+                      506479,
+                      407040,
+                      506493
+                    ]
+                  ],
+                  "cgroup_after": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 14047842
+                  },
+                  "cgroup_before": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 14046988
+                  },
+                  "fence_ns": 22675,
+                  "output_correct": true,
+                  "process_cpu_ns": 538664,
+                  "thread_cpu_ns": 530546,
+                  "wall_ns": 529965
+                },
+                "v255": {
+                  "calls_ns": [
+                    [
+                      485,
+                      67639,
+                      914,
+                      67759
+                    ],
+                    [
+                      68667,
+                      126443,
+                      69145,
+                      126533
+                    ],
+                    [
+                      126954,
+                      259233,
+                      127415,
+                      185145
+                    ],
+                    [
+                      259738,
+                      342004,
+                      186297,
+                      267776
+                    ],
+                    [
+                      342657,
+                      408371,
+                      269277,
+                      334567
+                    ]
+                  ],
+                  "cgroup_after": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 14055308
+                  },
+                  "cgroup_before": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 14051992
+                  },
+                  "fence_ns": 26033,
+                  "output_correct": true,
+                  "process_cpu_ns": 369672,
+                  "thread_cpu_ns": 361948,
+                  "wall_ns": 435260
+                },
+                "v258": {
+                  "calls_ns": [
+                    [
+                      459,
+                      71538,
+                      930,
+                      71670
+                    ],
+                    [
+                      72698,
+                      122955,
+                      73198,
+                      123042
+                    ],
+                    [
+                      123468,
+                      170009,
+                      123937,
+                      170145
+                    ],
+                    [
+                      170264,
+                      216721,
+                      170703,
+                      216887
+                    ],
+                    [
+                      217001,
+                      264513,
+                      217447,
+                      264684
+                    ]
+                  ],
+                  "cgroup_after": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 14040032
+                  },
+                  "cgroup_before": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 14039144
+                  },
+                  "fence_ns": 20382,
+                  "output_correct": true,
+                  "process_cpu_ns": 293973,
+                  "thread_cpu_ns": 286112,
+                  "wall_ns": 285474
+                }
+              },
+              "order": [
+                "v258",
+                "reference",
+                "v255"
+              ]
+            },
+            {
+              "arms": {
+                "reference": {
+                  "calls_ns": [
+                    [
+                      581,
+                      114898,
+                      1090,
+                      114903
+                    ],
+                    [
+                      115998,
+                      222866,
+                      116602,
+                      222821
+                    ],
+                    [
+                      223575,
+                      316631,
+                      224093,
+                      316658
+                    ],
+                    [
+                      317007,
+                      404467,
+                      317514,
+                      404614
+                    ],
+                    [
+                      404769,
+                      496099,
+                      405275,
+                      496238
+                    ]
+                  ],
+                  "cgroup_after": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 14063378
+                  },
+                  "cgroup_before": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 14062786
+                  },
+                  "fence_ns": 22578,
+                  "output_correct": true,
+                  "process_cpu_ns": 528000,
+                  "thread_cpu_ns": 519902,
+                  "wall_ns": 519300
+                },
+                "v255": {
+                  "calls_ns": [
+                    [
+                      458,
+                      65335,
+                      872,
+                      65412
+                    ],
+                    [
+                      66469,
+                      119673,
+                      67005,
+                      119714
+                    ],
+                    [
+                      120174,
+                      177979,
+                      120628,
+                      177806
+                    ],
+                    [
+                      178569,
+                      233473,
+                      178994,
+                      233534
+                    ],
+                    [
+                      233729,
+                      281496,
+                      234158,
+                      281623
+                    ]
+                  ],
+                  "cgroup_after": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 14069712
+                  },
+                  "cgroup_before": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 14066780
+                  },
+                  "fence_ns": 20859,
+                  "output_correct": true,
+                  "process_cpu_ns": 311480,
+                  "thread_cpu_ns": 303491,
+                  "wall_ns": 302919
+                },
+                "v258": {
+                  "calls_ns": [
+                    [
+                      612,
+                      106209,
+                      1158,
+                      106185
+                    ],
+                    [
+                      107653,
+                      194097,
+                      108351,
+                      194007
+                    ],
+                    [
+                      195033,
+                      272926,
+                      195648,
+                      273071
+                    ],
+                    [
+                      273364,
+                      338510,
+                      273900,
+                      333303
+                    ],
+                    [
+                      338930,
+                      392007,
+                      334179,
+                      386859
+                    ]
+                  ],
+                  "cgroup_after": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 14078815
+                  },
+                  "cgroup_before": {
+                    "nr_periods": 102,
+                    "nr_throttled": 1,
+                    "throttled_usec": 4222919,
+                    "usage_usec": 14074746
+                  },
+                  "fence_ns": 27653,
+                  "output_correct": true,
+                  "process_cpu_ns": 3412693,
+                  "thread_cpu_ns": 415810,
+                  "wall_ns": 420434
+                }
+              },
+              "order": [
+                "reference",
+                "v255",
+                "v258"
+              ]
+            }
+          ],
+          "workload": {
+            "B": 1,
+            "Cin": 16,
+            "Cout": 8,
+            "H": 128,
+            "W": 32,
+            "family": "conv",
+            "kernel": 3
+          }
+        }
+      ],
+      "cgroup_scope": "self-v2",
+      "quota": {
+        "period_us": 100000,
+        "quota_us": 1400000
+      }
+    },
+    "profiles": [
+      {
+        "arm": "reference",
+        "device_complete": true,
+        "index": 0,
+        "medians": {
+          "caller_cuda_api_count": 11,
+          "caller_cuda_api_union_us": 95.846,
+          "caller_no_device_activity_us": 213.497,
+          "caller_outside_observed_api_us": 149.138,
+          "caller_wrapper_us": 244.984,
+          "d2h_count": 1,
+          "d2h_sum_us": 1.472,
+          "device_lanes": 1,
+          "explicit_fence_us": 27.415,
+          "gpu_active_union_us": 31.487,
+          "gpu_internal_gap_us": 111.169,
+          "gpu_span_us": 142.656,
+          "h2d_count": 1,
+          "h2d_sum_us": 5.888,
+          "kernels_count": 7,
+          "kernels_sum_us": 24.128,
+          "other_gpu_count": 0,
+          "other_gpu_sum_us": 0.0
+        },
+        "observed": [
+          {
+            "activities": [
+              {
+                "bytes": 262144,
+                "correlation": 10,
+                "duration_us": 5.951,
+                "kind": "h2d",
+                "name_sha256": "416d0f981151a0650dbb812f66a9343e0bcbcca6ef373bb6338863b05c3b7dcd",
+                "ts_us": 1371.05
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 23,
+                "duration_us": 4.159,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "2d8babd0e76d52413f7076b1bf3941f2b7d1a11808194010e5a013fe4315e526",
+                "ts_us": 1441.834
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 37,
+                "duration_us": 2.656,
+                "grid": [
+                  3,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "2d8babd0e76d52413f7076b1bf3941f2b7d1a11808194010e5a013fe4315e526",
+                "ts_us": 1464.618
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 51,
+                "duration_us": 1.152,
+                "grid": [
+                  1,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "2d8babd0e76d52413f7076b1bf3941f2b7d1a11808194010e5a013fe4315e526",
+                "ts_us": 1475.594
+              },
+              {
+                "block": [
+                  8,
+                  8,
+                  1
+                ],
+                "correlation": 66,
+                "duration_us": 14.304,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "b75118e31744ea8078e0be226c2f5cbf437b8302b2003a3b3a22072889451add",
+                "ts_us": 1550.922
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 74,
+                "duration_us": 1.216,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "c2a4521e8908313ba3b1e46266a572dbf1e0719aac8101078dc3e4241eb83f50",
+                "ts_us": 1585.834
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 85,
+                "duration_us": 0.928,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "73ab154e0e0018ffb898b8b91c5e53005dfb904b58cc1c58959bf7b14b4b678a",
+                "ts_us": 1631.786
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 100,
+                "duration_us": 0.864,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "bf105eef8c61ade7d33f3f8721e1691f1f22c87d6d891e2419bfb3be851ea136",
+                "ts_us": 1662.219
+              },
+              {
+                "bytes": 65536,
+                "correlation": 107,
+                "duration_us": 1.472,
+                "kind": "d2h",
+                "name_sha256": "b6c8890d272b093a34442e52e55019f3769c5de9381509e84720f1e89d67b9eb",
+                "ts_us": 1688.171
+              }
+            ],
+            "counts": {
+              "d2h": 1,
+              "h2d": 1,
+              "kernels": 7,
+              "other_gpu": 0
+            },
+            "window": 0
+          },
+          {
+            "activities": [
+              {
+                "bytes": 262144,
+                "correlation": 124,
+                "duration_us": 5.887,
+                "kind": "h2d",
+                "name_sha256": "416d0f981151a0650dbb812f66a9343e0bcbcca6ef373bb6338863b05c3b7dcd",
+                "ts_us": 79.557
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 137,
+                "duration_us": 3.072,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "2d8babd0e76d52413f7076b1bf3941f2b7d1a11808194010e5a013fe4315e526",
+                "ts_us": 104.389
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 151,
+                "duration_us": 2.688,
+                "grid": [
+                  3,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "2d8babd0e76d52413f7076b1bf3941f2b7d1a11808194010e5a013fe4315e526",
+                "ts_us": 116.261
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 165,
+                "duration_us": 1.152,
+                "grid": [
+                  1,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "2d8babd0e76d52413f7076b1bf3941f2b7d1a11808194010e5a013fe4315e526",
+                "ts_us": 126.021
+              },
+              {
+                "block": [
+                  8,
+                  8,
+                  1
+                ],
+                "correlation": 180,
+                "duration_us": 14.304,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "b75118e31744ea8078e0be226c2f5cbf437b8302b2003a3b3a22072889451add",
+                "ts_us": 157.829
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 188,
+                "duration_us": 1.12,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "c2a4521e8908313ba3b1e46266a572dbf1e0719aac8101078dc3e4241eb83f50",
+                "ts_us": 176.261
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 199,
+                "duration_us": 0.896,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "73ab154e0e0018ffb898b8b91c5e53005dfb904b58cc1c58959bf7b14b4b678a",
+                "ts_us": 192.005
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 214,
+                "duration_us": 0.896,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "bf105eef8c61ade7d33f3f8721e1691f1f22c87d6d891e2419bfb3be851ea136",
+                "ts_us": 208.389
+              },
+              {
+                "bytes": 65536,
+                "correlation": 221,
+                "duration_us": 1.472,
+                "kind": "d2h",
+                "name_sha256": "b6c8890d272b093a34442e52e55019f3769c5de9381509e84720f1e89d67b9eb",
+                "ts_us": 220.741
+              }
+            ],
+            "counts": {
+              "d2h": 1,
+              "h2d": 1,
+              "kernels": 7,
+              "other_gpu": 0
+            },
+            "window": 1
+          },
+          {
+            "activities": [
+              {
+                "bytes": 262144,
+                "correlation": 238,
+                "duration_us": 5.888,
+                "kind": "h2d",
+                "name_sha256": "416d0f981151a0650dbb812f66a9343e0bcbcca6ef373bb6338863b05c3b7dcd",
+                "ts_us": 62.211
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 251,
+                "duration_us": 3.072,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "2d8babd0e76d52413f7076b1bf3941f2b7d1a11808194010e5a013fe4315e526",
+                "ts_us": 83.139
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 265,
+                "duration_us": 2.688,
+                "grid": [
+                  3,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "2d8babd0e76d52413f7076b1bf3941f2b7d1a11808194010e5a013fe4315e526",
+                "ts_us": 93.059
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 279,
+                "duration_us": 1.12,
+                "grid": [
+                  1,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "2d8babd0e76d52413f7076b1bf3941f2b7d1a11808194010e5a013fe4315e526",
+                "ts_us": 101.795
+              },
+              {
+                "block": [
+                  8,
+                  8,
+                  1
+                ],
+                "correlation": 294,
+                "duration_us": 14.24,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "b75118e31744ea8078e0be226c2f5cbf437b8302b2003a3b3a22072889451add",
+                "ts_us": 123.043
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 302,
+                "duration_us": 1.152,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "c2a4521e8908313ba3b1e46266a572dbf1e0719aac8101078dc3e4241eb83f50",
+                "ts_us": 138.019
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 313,
+                "duration_us": 0.896,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "73ab154e0e0018ffb898b8b91c5e53005dfb904b58cc1c58959bf7b14b4b678a",
+                "ts_us": 146.531
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 328,
+                "duration_us": 0.896,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "bf105eef8c61ade7d33f3f8721e1691f1f22c87d6d891e2419bfb3be851ea136",
+                "ts_us": 160.323
+              },
+              {
+                "bytes": 65536,
+                "correlation": 335,
+                "duration_us": 1.44,
+                "kind": "d2h",
+                "name_sha256": "b6c8890d272b093a34442e52e55019f3769c5de9381509e84720f1e89d67b9eb",
+                "ts_us": 169.667
+              }
+            ],
+            "counts": {
+              "d2h": 1,
+              "h2d": 1,
+              "kernels": 7,
+              "other_gpu": 0
+            },
+            "window": 2
+          }
+        ],
+        "observed_caller_api_windows": 3,
+        "raw_trace_sha256": "257f4efb775d80f08d086bbda58415287a807bc6e6016e239cdd5b314ebd8115",
+        "windows": [
+          {
+            "caller_cuda_api_count": 11,
+            "caller_cuda_api_union_us": 148.689,
+            "caller_no_device_activity_us": 1878.879,
+            "caller_outside_observed_api_us": 1762.892,
+            "caller_wrapper_us": 1911.581,
+            "d2h_count": 1,
+            "d2h_sum_us": 1.472,
+            "device_lanes": 1,
+            "explicit_fence_us": 59.047,
+            "gpu_active_union_us": 32.702,
+            "gpu_internal_gap_us": 285.891,
+            "gpu_span_us": 318.593,
+            "h2d_count": 1,
+            "h2d_sum_us": 5.951,
+            "kernels_count": 7,
+            "kernels_sum_us": 25.279,
+            "other_gpu_count": 0,
+            "other_gpu_sum_us": 0.0,
+            "window": 0
+          },
+          {
+            "caller_cuda_api_count": 11,
+            "caller_cuda_api_union_us": 95.846,
+            "caller_no_device_activity_us": 213.497,
+            "caller_outside_observed_api_us": 149.138,
+            "caller_wrapper_us": 244.984,
+            "d2h_count": 1,
+            "d2h_sum_us": 1.472,
+            "device_lanes": 1,
+            "explicit_fence_us": 27.415,
+            "gpu_active_union_us": 31.487,
+            "gpu_internal_gap_us": 111.169,
+            "gpu_span_us": 142.656,
+            "h2d_count": 1,
+            "h2d_sum_us": 5.887,
+            "kernels_count": 7,
+            "kernels_sum_us": 24.128,
+            "other_gpu_count": 0,
+            "other_gpu_sum_us": 0.0,
+            "window": 1
+          },
+          {
+            "caller_cuda_api_count": 11,
+            "caller_cuda_api_union_us": 81.375,
+            "caller_no_device_activity_us": 161.699,
+            "caller_outside_observed_api_us": 111.716,
+            "caller_wrapper_us": 193.091,
+            "d2h_count": 1,
+            "d2h_sum_us": 1.44,
+            "device_lanes": 1,
+            "explicit_fence_us": 24.89,
+            "gpu_active_union_us": 31.392,
+            "gpu_internal_gap_us": 77.504,
+            "gpu_span_us": 108.896,
+            "h2d_count": 1,
+            "h2d_sum_us": 5.888,
+            "kernels_count": 7,
+            "kernels_sum_us": 24.064,
+            "other_gpu_count": 0,
+            "other_gpu_sum_us": 0.0,
+            "window": 2
+          }
+        ]
+      },
+      {
+        "arm": "v255",
+        "device_complete": true,
+        "index": 0,
+        "medians": {
+          "caller_cuda_api_count": 11,
+          "caller_cuda_api_union_us": 43.231,
+          "caller_no_device_activity_us": 186.41,
+          "caller_outside_observed_api_us": 166.731,
+          "caller_wrapper_us": 209.962,
+          "d2h_count": 1,
+          "d2h_sum_us": 1.376,
+          "device_lanes": 1,
+          "explicit_fence_us": 28.99,
+          "gpu_active_union_us": 23.393,
+          "gpu_internal_gap_us": 74.272,
+          "gpu_span_us": 97.824,
+          "h2d_count": 1,
+          "h2d_sum_us": 11.648,
+          "kernels_count": 6,
+          "kernels_sum_us": 10.432,
+          "other_gpu_count": 0,
+          "other_gpu_sum_us": 0.0
+        },
+        "observed": [
+          {
+            "activities": [
+              {
+                "bytes": 262144,
+                "correlation": 571,
+                "duration_us": 8.48,
+                "kind": "h2d",
+                "name_sha256": "b0b8e1afb46d62c5f2bc98f0b0f0652c69cc4b33c7ed972f34fa39f0208e5b18",
+                "ts_us": 1224.822
+              },
+              {
+                "block": [
+                  256,
+                  1,
+                  1
+                ],
+                "correlation": 585,
+                "duration_us": 1.696,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "048b6a461b2d6114a8c2f668a4e57b3bcfb2976a5223b05b3930f1d3ee763f73",
+                "ts_us": 1298.102
+              },
+              {
+                "block": [
+                  256,
+                  1,
+                  1
+                ],
+                "correlation": 587,
+                "duration_us": 1.76,
+                "grid": [
+                  1,
+                  1,
+                  8
+                ],
+                "kind": "kernels",
+                "name_sha256": "048b6a461b2d6114a8c2f668a4e57b3bcfb2976a5223b05b3930f1d3ee763f73",
+                "ts_us": 1305.846
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 590,
+                "duration_us": 4.224,
+                "grid": [
+                  1,
+                  32,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "3ccd8d3b659841bb2ec3be7c138b137abc0c8516f55e2fa165de0095329c51a3",
+                "ts_us": 1321.974
+              },
+              {
+                "block": [
+                  256,
+                  1,
+                  1
+                ],
+                "correlation": 593,
+                "duration_us": 1.568,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "ce2f72788b8a3ebee72953b20113335fcb418d2e62eb5a5538e7767712c42e7e",
+                "ts_us": 1331.542
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 601,
+                "duration_us": 1.504,
+                "grid": [
+                  64,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "905e361a4f789630825c4ca1acf369033035ce19f1e2da4e1b7c156e1445c243",
+                "ts_us": 1356.374
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 612,
+                "duration_us": 0.864,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "9d67074323b7cce4af7d35b6c7f166a0554882738bba717bfe1e86e04890a6b7",
+                "ts_us": 1376.47
+              },
+              {
+                "bytes": 65536,
+                "correlation": 620,
+                "duration_us": 1.344,
+                "kind": "d2h",
+                "name_sha256": "f604abcbcf5f2b5a8e6c34417ffafbbf5aad45956490ce606945836b25539a79",
+                "ts_us": 1394.87
+              }
+            ],
+            "counts": {
+              "d2h": 1,
+              "h2d": 1,
+              "kernels": 6,
+              "other_gpu": 0
+            },
+            "window": 0
+          },
+          {
+            "activities": [
+              {
+                "bytes": 262144,
+                "correlation": 641,
+                "duration_us": 11.744,
+                "kind": "h2d",
+                "name_sha256": "b0b8e1afb46d62c5f2bc98f0b0f0652c69cc4b33c7ed972f34fa39f0208e5b18",
+                "ts_us": 88.064
+              },
+              {
+                "block": [
+                  256,
+                  1,
+                  1
+                ],
+                "correlation": 655,
+                "duration_us": 1.44,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "048b6a461b2d6114a8c2f668a4e57b3bcfb2976a5223b05b3930f1d3ee763f73",
+                "ts_us": 121.984
+              },
+              {
+                "block": [
+                  256,
+                  1,
+                  1
+                ],
+                "correlation": 657,
+                "duration_us": 1.504,
+                "grid": [
+                  1,
+                  1,
+                  8
+                ],
+                "kind": "kernels",
+                "name_sha256": "048b6a461b2d6114a8c2f668a4e57b3bcfb2976a5223b05b3930f1d3ee763f73",
+                "ts_us": 128.384
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 660,
+                "duration_us": 3.584,
+                "grid": [
+                  1,
+                  32,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "3ccd8d3b659841bb2ec3be7c138b137abc0c8516f55e2fa165de0095329c51a3",
+                "ts_us": 139.136
+              },
+              {
+                "block": [
+                  256,
+                  1,
+                  1
+                ],
+                "correlation": 663,
+                "duration_us": 1.472,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "ce2f72788b8a3ebee72953b20113335fcb418d2e62eb5a5538e7767712c42e7e",
+                "ts_us": 144.896
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 671,
+                "duration_us": 1.504,
+                "grid": [
+                  64,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "905e361a4f789630825c4ca1acf369033035ce19f1e2da4e1b7c156e1445c243",
+                "ts_us": 160.8
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 682,
+                "duration_us": 0.928,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "9d67074323b7cce4af7d35b6c7f166a0554882738bba717bfe1e86e04890a6b7",
+                "ts_us": 174.432
+              },
+              {
+                "bytes": 65536,
+                "correlation": 690,
+                "duration_us": 1.376,
+                "kind": "d2h",
+                "name_sha256": "f604abcbcf5f2b5a8e6c34417ffafbbf5aad45956490ce606945836b25539a79",
+                "ts_us": 184.512
+              }
+            ],
+            "counts": {
+              "d2h": 1,
+              "h2d": 1,
+              "kernels": 6,
+              "other_gpu": 0
+            },
+            "window": 1
+          },
+          {
+            "activities": [
+              {
+                "bytes": 262144,
+                "correlation": 711,
+                "duration_us": 11.648,
+                "kind": "h2d",
+                "name_sha256": "b0b8e1afb46d62c5f2bc98f0b0f0652c69cc4b33c7ed972f34fa39f0208e5b18",
+                "ts_us": 62.514
+              },
+              {
+                "block": [
+                  256,
+                  1,
+                  1
+                ],
+                "correlation": 725,
+                "duration_us": 1.44,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "048b6a461b2d6114a8c2f668a4e57b3bcfb2976a5223b05b3930f1d3ee763f73",
+                "ts_us": 86.226
+              },
+              {
+                "block": [
+                  256,
+                  1,
+                  1
+                ],
+                "correlation": 727,
+                "duration_us": 1.408,
+                "grid": [
+                  1,
+                  1,
+                  8
+                ],
+                "kind": "kernels",
+                "name_sha256": "048b6a461b2d6114a8c2f668a4e57b3bcfb2976a5223b05b3930f1d3ee763f73",
+                "ts_us": 90.962
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 730,
+                "duration_us": 3.616,
+                "grid": [
+                  1,
+                  32,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "3ccd8d3b659841bb2ec3be7c138b137abc0c8516f55e2fa165de0095329c51a3",
+                "ts_us": 98.93
+              },
+              {
+                "block": [
+                  256,
+                  1,
+                  1
+                ],
+                "correlation": 733,
+                "duration_us": 1.439,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "ce2f72788b8a3ebee72953b20113335fcb418d2e62eb5a5538e7767712c42e7e",
+                "ts_us": 103.699
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 741,
+                "duration_us": 1.537,
+                "grid": [
+                  64,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "905e361a4f789630825c4ca1acf369033035ce19f1e2da4e1b7c156e1445c243",
+                "ts_us": 116.082
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 752,
+                "duration_us": 0.928,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "9d67074323b7cce4af7d35b6c7f166a0554882738bba717bfe1e86e04890a6b7",
+                "ts_us": 128.946
+              },
+              {
+                "bytes": 65536,
+                "correlation": 760,
+                "duration_us": 1.377,
+                "kind": "d2h",
+                "name_sha256": "f604abcbcf5f2b5a8e6c34417ffafbbf5aad45956490ce606945836b25539a79",
+                "ts_us": 144.37
+              }
+            ],
+            "counts": {
+              "d2h": 1,
+              "h2d": 1,
+              "kernels": 6,
+              "other_gpu": 0
+            },
+            "window": 2
+          }
+        ],
+        "observed_caller_api_windows": 3,
+        "raw_trace_sha256": "dad7ff3e21a30f8c46249cd84c893480ddeb1e4778bf6f953229df900f29d41e",
+        "windows": [
+          {
+            "caller_cuda_api_count": 11,
+            "caller_cuda_api_union_us": 75.215,
+            "caller_no_device_activity_us": 1424.172,
+            "caller_outside_observed_api_us": 1370.397,
+            "caller_wrapper_us": 1445.612,
+            "d2h_count": 1,
+            "d2h_sum_us": 1.344,
+            "device_lanes": 1,
+            "explicit_fence_us": 46.905,
+            "gpu_active_union_us": 21.44,
+            "gpu_internal_gap_us": 149.952,
+            "gpu_span_us": 171.392,
+            "h2d_count": 1,
+            "h2d_sum_us": 8.48,
+            "kernels_count": 6,
+            "kernels_sum_us": 11.616,
+            "other_gpu_count": 0,
+            "other_gpu_sum_us": 0.0,
+            "window": 0
+          },
+          {
+            "caller_cuda_api_count": 11,
+            "caller_cuda_api_union_us": 43.231,
+            "caller_no_device_activity_us": 186.41,
+            "caller_outside_observed_api_us": 166.731,
+            "caller_wrapper_us": 209.962,
+            "d2h_count": 1,
+            "d2h_sum_us": 1.376,
+            "device_lanes": 1,
+            "explicit_fence_us": 28.99,
+            "gpu_active_union_us": 23.552,
+            "gpu_internal_gap_us": 74.272,
+            "gpu_span_us": 97.824,
+            "h2d_count": 1,
+            "h2d_sum_us": 11.744,
+            "kernels_count": 6,
+            "kernels_sum_us": 10.432,
+            "other_gpu_count": 0,
+            "other_gpu_sum_us": 0.0,
+            "window": 1
+          },
+          {
+            "caller_cuda_api_count": 11,
+            "caller_cuda_api_union_us": 39.552,
+            "caller_no_device_activity_us": 146.764,
+            "caller_outside_observed_api_us": 130.605,
+            "caller_wrapper_us": 170.157,
+            "d2h_count": 1,
+            "d2h_sum_us": 1.377,
+            "device_lanes": 1,
+            "explicit_fence_us": 26.315,
+            "gpu_active_union_us": 23.393,
+            "gpu_internal_gap_us": 59.84,
+            "gpu_span_us": 83.233,
+            "h2d_count": 1,
+            "h2d_sum_us": 11.648,
+            "kernels_count": 6,
+            "kernels_sum_us": 10.368,
+            "other_gpu_count": 0,
+            "other_gpu_sum_us": 0.0,
+            "window": 2
+          }
+        ]
+      },
+      {
+        "arm": "v258",
+        "device_complete": true,
+        "index": 0,
+        "medians": {
+          "caller_cuda_api_count": 11,
+          "caller_cuda_api_union_us": 59.656,
+          "caller_no_device_activity_us": 215.783,
+          "caller_outside_observed_api_us": 178.43,
+          "caller_wrapper_us": 238.086,
+          "d2h_count": 1,
+          "d2h_sum_us": 1.344,
+          "device_lanes": 1,
+          "explicit_fence_us": 26.095,
+          "gpu_active_union_us": 22.238,
+          "gpu_internal_gap_us": 102.593,
+          "gpu_span_us": 124.896,
+          "h2d_count": 1,
+          "h2d_sum_us": 10.56,
+          "kernels_count": 6,
+          "kernels_sum_us": 10.336,
+          "other_gpu_count": 0,
+          "other_gpu_sum_us": 0.0
+        },
+        "observed": [
+          {
+            "activities": [
+              {
+                "bytes": 262144,
+                "correlation": 991,
+                "duration_us": 9.089,
+                "kind": "h2d",
+                "name_sha256": "b0b8e1afb46d62c5f2bc98f0b0f0652c69cc4b33c7ed972f34fa39f0208e5b18",
+                "ts_us": 1120.783
+              },
+              {
+                "block": [
+                  256,
+                  1,
+                  1
+                ],
+                "correlation": 1005,
+                "duration_us": 1.697,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "048b6a461b2d6114a8c2f668a4e57b3bcfb2976a5223b05b3930f1d3ee763f73",
+                "ts_us": 1194.703
+              },
+              {
+                "block": [
+                  256,
+                  1,
+                  1
+                ],
+                "correlation": 1007,
+                "duration_us": 1.728,
+                "grid": [
+                  1,
+                  1,
+                  8
+                ],
+                "kind": "kernels",
+                "name_sha256": "048b6a461b2d6114a8c2f668a4e57b3bcfb2976a5223b05b3930f1d3ee763f73",
+                "ts_us": 1202.192
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1010,
+                "duration_us": 3.616,
+                "grid": [
+                  1,
+                  32,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "3ccd8d3b659841bb2ec3be7c138b137abc0c8516f55e2fa165de0095329c51a3",
+                "ts_us": 1240.559
+              },
+              {
+                "block": [
+                  256,
+                  1,
+                  1
+                ],
+                "correlation": 1013,
+                "duration_us": 1.472,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "ce2f72788b8a3ebee72953b20113335fcb418d2e62eb5a5538e7767712c42e7e",
+                "ts_us": 1283.664
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1021,
+                "duration_us": 1.536,
+                "grid": [
+                  64,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "905e361a4f789630825c4ca1acf369033035ce19f1e2da4e1b7c156e1445c243",
+                "ts_us": 1308.432
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1028,
+                "duration_us": 0.928,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "9d67074323b7cce4af7d35b6c7f166a0554882738bba717bfe1e86e04890a6b7",
+                "ts_us": 1327.568
+              },
+              {
+                "bytes": 65536,
+                "correlation": 1036,
+                "duration_us": 1.344,
+                "kind": "d2h",
+                "name_sha256": "f604abcbcf5f2b5a8e6c34417ffafbbf5aad45956490ce606945836b25539a79",
+                "ts_us": 1362.544
+              }
+            ],
+            "counts": {
+              "d2h": 1,
+              "h2d": 1,
+              "kernels": 6,
+              "other_gpu": 0
+            },
+            "window": 0
+          },
+          {
+            "activities": [
+              {
+                "bytes": 262144,
+                "correlation": 1057,
+                "duration_us": 10.623,
+                "kind": "h2d",
+                "name_sha256": "b0b8e1afb46d62c5f2bc98f0b0f0652c69cc4b33c7ed972f34fa39f0208e5b18",
+                "ts_us": 87.191
+              },
+              {
+                "block": [
+                  256,
+                  1,
+                  1
+                ],
+                "correlation": 1071,
+                "duration_us": 1.44,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "048b6a461b2d6114a8c2f668a4e57b3bcfb2976a5223b05b3930f1d3ee763f73",
+                "ts_us": 140.791
+              },
+              {
+                "block": [
+                  256,
+                  1,
+                  1
+                ],
+                "correlation": 1073,
+                "duration_us": 1.472,
+                "grid": [
+                  1,
+                  1,
+                  8
+                ],
+                "kind": "kernels",
+                "name_sha256": "048b6a461b2d6114a8c2f668a4e57b3bcfb2976a5223b05b3930f1d3ee763f73",
+                "ts_us": 146.807
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1076,
+                "duration_us": 3.584,
+                "grid": [
+                  1,
+                  32,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "3ccd8d3b659841bb2ec3be7c138b137abc0c8516f55e2fa165de0095329c51a3",
+                "ts_us": 160.631
+              },
+              {
+                "block": [
+                  256,
+                  1,
+                  1
+                ],
+                "correlation": 1079,
+                "duration_us": 1.44,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "ce2f72788b8a3ebee72953b20113335fcb418d2e62eb5a5538e7767712c42e7e",
+                "ts_us": 167.063
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1087,
+                "duration_us": 1.504,
+                "grid": [
+                  64,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "905e361a4f789630825c4ca1acf369033035ce19f1e2da4e1b7c156e1445c243",
+                "ts_us": 185.047
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1094,
+                "duration_us": 0.896,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "9d67074323b7cce4af7d35b6c7f166a0554882738bba717bfe1e86e04890a6b7",
+                "ts_us": 198.775
+              },
+              {
+                "bytes": 65536,
+                "correlation": 1102,
+                "duration_us": 1.344,
+                "kind": "d2h",
+                "name_sha256": "f604abcbcf5f2b5a8e6c34417ffafbbf5aad45956490ce606945836b25539a79",
+                "ts_us": 210.743
+              }
+            ],
+            "counts": {
+              "d2h": 1,
+              "h2d": 1,
+              "kernels": 6,
+              "other_gpu": 0
+            },
+            "window": 1
+          },
+          {
+            "activities": [
+              {
+                "bytes": 262144,
+                "correlation": 1123,
+                "duration_us": 10.56,
+                "kind": "h2d",
+                "name_sha256": "b0b8e1afb46d62c5f2bc98f0b0f0652c69cc4b33c7ed972f34fa39f0208e5b18",
+                "ts_us": 69.841
+              },
+              {
+                "block": [
+                  256,
+                  1,
+                  1
+                ],
+                "correlation": 1137,
+                "duration_us": 1.44,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "048b6a461b2d6114a8c2f668a4e57b3bcfb2976a5223b05b3930f1d3ee763f73",
+                "ts_us": 96.497
+              },
+              {
+                "block": [
+                  256,
+                  1,
+                  1
+                ],
+                "correlation": 1139,
+                "duration_us": 1.408,
+                "grid": [
+                  1,
+                  1,
+                  8
+                ],
+                "kind": "kernels",
+                "name_sha256": "048b6a461b2d6114a8c2f668a4e57b3bcfb2976a5223b05b3930f1d3ee763f73",
+                "ts_us": 101.041
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1142,
+                "duration_us": 3.616,
+                "grid": [
+                  1,
+                  32,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "3ccd8d3b659841bb2ec3be7c138b137abc0c8516f55e2fa165de0095329c51a3",
+                "ts_us": 109.489
+              },
+              {
+                "block": [
+                  256,
+                  1,
+                  1
+                ],
+                "correlation": 1145,
+                "duration_us": 1.471,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "ce2f72788b8a3ebee72953b20113335fcb418d2e62eb5a5538e7767712c42e7e",
+                "ts_us": 113.842
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1153,
+                "duration_us": 1.504,
+                "grid": [
+                  64,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "905e361a4f789630825c4ca1acf369033035ce19f1e2da4e1b7c156e1445c243",
+                "ts_us": 125.681
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1160,
+                "duration_us": 0.896,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "9d67074323b7cce4af7d35b6c7f166a0554882738bba717bfe1e86e04890a6b7",
+                "ts_us": 135.121
+              },
+              {
+                "bytes": 65536,
+                "correlation": 1168,
+                "duration_us": 1.343,
+                "kind": "d2h",
+                "name_sha256": "f604abcbcf5f2b5a8e6c34417ffafbbf5aad45956490ce606945836b25539a79",
+                "ts_us": 143.442
+              }
+            ],
+            "counts": {
+              "d2h": 1,
+              "h2d": 1,
+              "kernels": 6,
+              "other_gpu": 0
+            },
+            "window": 2
+          }
+        ],
+        "observed_caller_api_windows": 3,
+        "raw_trace_sha256": "1e57e02ae07eb12eaa44370bf1285f766b86b8ce3734af3f22ddd910fcfb3e8e",
+        "windows": [
+          {
+            "caller_cuda_api_count": 11,
+            "caller_cuda_api_union_us": 112.545,
+            "caller_no_device_activity_us": 1434.505,
+            "caller_outside_observed_api_us": 1343.37,
+            "caller_wrapper_us": 1455.915,
+            "d2h_count": 1,
+            "d2h_sum_us": 1.344,
+            "device_lanes": 1,
+            "explicit_fence_us": 48.309,
+            "gpu_active_union_us": 21.41,
+            "gpu_internal_gap_us": 221.695,
+            "gpu_span_us": 243.105,
+            "h2d_count": 1,
+            "h2d_sum_us": 9.089,
+            "kernels_count": 6,
+            "kernels_sum_us": 10.977,
+            "other_gpu_count": 0,
+            "other_gpu_sum_us": 0.0,
+            "window": 0
+          },
+          {
+            "caller_cuda_api_count": 11,
+            "caller_cuda_api_union_us": 59.656,
+            "caller_no_device_activity_us": 215.783,
+            "caller_outside_observed_api_us": 178.43,
+            "caller_wrapper_us": 238.086,
+            "d2h_count": 1,
+            "d2h_sum_us": 1.344,
+            "device_lanes": 1,
+            "explicit_fence_us": 26.095,
+            "gpu_active_union_us": 22.303,
+            "gpu_internal_gap_us": 102.593,
+            "gpu_span_us": 124.896,
+            "h2d_count": 1,
+            "h2d_sum_us": 10.623,
+            "kernels_count": 6,
+            "kernels_sum_us": 10.336,
+            "other_gpu_count": 0,
+            "other_gpu_sum_us": 0.0,
+            "window": 1
+          },
+          {
+            "caller_cuda_api_count": 11,
+            "caller_cuda_api_union_us": 35.883,
+            "caller_no_device_activity_us": 140.842,
+            "caller_outside_observed_api_us": 127.197,
+            "caller_wrapper_us": 163.08,
+            "d2h_count": 1,
+            "d2h_sum_us": 1.343,
+            "device_lanes": 1,
+            "explicit_fence_us": 23.359,
+            "gpu_active_union_us": 22.238,
+            "gpu_internal_gap_us": 52.706,
+            "gpu_span_us": 74.944,
+            "h2d_count": 1,
+            "h2d_sum_us": 10.56,
+            "kernels_count": 6,
+            "kernels_sum_us": 10.335,
+            "other_gpu_count": 0,
+            "other_gpu_sum_us": 0.0,
+            "window": 2
+          }
+        ]
+      },
+      {
+        "arm": "reference",
+        "device_complete": true,
+        "index": 1,
+        "medians": {
+          "caller_cuda_api_count": 11,
+          "caller_cuda_api_union_us": 66.948,
+          "caller_no_device_activity_us": 192.322,
+          "caller_outside_observed_api_us": 148.675,
+          "caller_wrapper_us": 213.699,
+          "d2h_count": 1,
+          "d2h_sum_us": 1.344,
+          "device_lanes": 1,
+          "explicit_fence_us": 37.866,
+          "gpu_active_union_us": 21.377,
+          "gpu_internal_gap_us": 116.605,
+          "gpu_span_us": 137.982,
+          "h2d_count": 1,
+          "h2d_sum_us": 3.424,
+          "kernels_count": 7,
+          "kernels_sum_us": 16.609,
+          "other_gpu_count": 0,
+          "other_gpu_sum_us": 0.0
+        },
+        "observed": [
+          {
+            "activities": [
+              {
+                "bytes": 131072,
+                "correlation": 1470,
+                "duration_us": 3.488,
+                "kind": "h2d",
+                "name_sha256": "416d0f981151a0650dbb812f66a9343e0bcbcca6ef373bb6338863b05c3b7dcd",
+                "ts_us": 1251.605
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1483,
+                "duration_us": 3.648,
+                "grid": [
+                  64,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "2d8babd0e76d52413f7076b1bf3941f2b7d1a11808194010e5a013fe4315e526",
+                "ts_us": 1297.364
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1497,
+                "duration_us": 2.912,
+                "grid": [
+                  2,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "2d8babd0e76d52413f7076b1bf3941f2b7d1a11808194010e5a013fe4315e526",
+                "ts_us": 1313.46
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1511,
+                "duration_us": 1.152,
+                "grid": [
+                  1,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "2d8babd0e76d52413f7076b1bf3941f2b7d1a11808194010e5a013fe4315e526",
+                "ts_us": 1323.38
+              },
+              {
+                "block": [
+                  8,
+                  8,
+                  1
+                ],
+                "correlation": 1526,
+                "duration_us": 6.816,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "d8e25a1e83a6268d6934e6fd4dbe1a8b214a45a83d8a6334c1ca3393695612c3",
+                "ts_us": 1359.091
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1534,
+                "duration_us": 1.152,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "c2a4521e8908313ba3b1e46266a572dbf1e0719aac8101078dc3e4241eb83f50",
+                "ts_us": 1376.883
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1545,
+                "duration_us": 0.896,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "73ab154e0e0018ffb898b8b91c5e53005dfb904b58cc1c58959bf7b14b4b678a",
+                "ts_us": 1394.803
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1560,
+                "duration_us": 0.864,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "bf105eef8c61ade7d33f3f8721e1691f1f22c87d6d891e2419bfb3be851ea136",
+                "ts_us": 1413.49
+              },
+              {
+                "bytes": 65536,
+                "correlation": 1567,
+                "duration_us": 1.344,
+                "kind": "d2h",
+                "name_sha256": "b6c8890d272b093a34442e52e55019f3769c5de9381509e84720f1e89d67b9eb",
+                "ts_us": 1428.946
+              }
+            ],
+            "counts": {
+              "d2h": 1,
+              "h2d": 1,
+              "kernels": 7,
+              "other_gpu": 0
+            },
+            "window": 0
+          },
+          {
+            "activities": [
+              {
+                "bytes": 131072,
+                "correlation": 1584,
+                "duration_us": 3.424,
+                "kind": "h2d",
+                "name_sha256": "416d0f981151a0650dbb812f66a9343e0bcbcca6ef373bb6338863b05c3b7dcd",
+                "ts_us": 47.563
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1597,
+                "duration_us": 3.072,
+                "grid": [
+                  64,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "2d8babd0e76d52413f7076b1bf3941f2b7d1a11808194010e5a013fe4315e526",
+                "ts_us": 66.474
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1611,
+                "duration_us": 2.656,
+                "grid": [
+                  2,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "2d8babd0e76d52413f7076b1bf3941f2b7d1a11808194010e5a013fe4315e526",
+                "ts_us": 77.162
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1625,
+                "duration_us": 1.12,
+                "grid": [
+                  1,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "2d8babd0e76d52413f7076b1bf3941f2b7d1a11808194010e5a013fe4315e526",
+                "ts_us": 86.378
+              },
+              {
+                "block": [
+                  8,
+                  8,
+                  1
+                ],
+                "correlation": 1640,
+                "duration_us": 6.816,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "d8e25a1e83a6268d6934e6fd4dbe1a8b214a45a83d8a6334c1ca3393695612c3",
+                "ts_us": 108.842
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1648,
+                "duration_us": 1.184,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "c2a4521e8908313ba3b1e46266a572dbf1e0719aac8101078dc3e4241eb83f50",
+                "ts_us": 121.226
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1659,
+                "duration_us": 0.865,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "73ab154e0e0018ffb898b8b91c5e53005dfb904b58cc1c58959bf7b14b4b678a",
+                "ts_us": 133.129
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1674,
+                "duration_us": 0.896,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "bf105eef8c61ade7d33f3f8721e1691f1f22c87d6d891e2419bfb3be851ea136",
+                "ts_us": 173.161
+              },
+              {
+                "bytes": 65536,
+                "correlation": 1681,
+                "duration_us": 1.344,
+                "kind": "d2h",
+                "name_sha256": "b6c8890d272b093a34442e52e55019f3769c5de9381509e84720f1e89d67b9eb",
+                "ts_us": 184.201
+              }
+            ],
+            "counts": {
+              "d2h": 1,
+              "h2d": 1,
+              "kernels": 7,
+              "other_gpu": 0
+            },
+            "window": 1
+          },
+          {
+            "activities": [
+              {
+                "bytes": 131072,
+                "correlation": 1698,
+                "duration_us": 3.424,
+                "kind": "h2d",
+                "name_sha256": "416d0f981151a0650dbb812f66a9343e0bcbcca6ef373bb6338863b05c3b7dcd",
+                "ts_us": 53.038
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1711,
+                "duration_us": 3.104,
+                "grid": [
+                  64,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "2d8babd0e76d52413f7076b1bf3941f2b7d1a11808194010e5a013fe4315e526",
+                "ts_us": 74.637
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1725,
+                "duration_us": 2.624,
+                "grid": [
+                  2,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "2d8babd0e76d52413f7076b1bf3941f2b7d1a11808194010e5a013fe4315e526",
+                "ts_us": 85.933
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1739,
+                "duration_us": 1.12,
+                "grid": [
+                  1,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "2d8babd0e76d52413f7076b1bf3941f2b7d1a11808194010e5a013fe4315e526",
+                "ts_us": 95.565
+              },
+              {
+                "block": [
+                  8,
+                  8,
+                  1
+                ],
+                "correlation": 1754,
+                "duration_us": 6.784,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "d8e25a1e83a6268d6934e6fd4dbe1a8b214a45a83d8a6334c1ca3393695612c3",
+                "ts_us": 122.188
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1762,
+                "duration_us": 1.184,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "c2a4521e8908313ba3b1e46266a572dbf1e0719aac8101078dc3e4241eb83f50",
+                "ts_us": 136.012
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1773,
+                "duration_us": 0.864,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "73ab154e0e0018ffb898b8b91c5e53005dfb904b58cc1c58959bf7b14b4b678a",
+                "ts_us": 149.132
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 1788,
+                "duration_us": 0.895,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "bf105eef8c61ade7d33f3f8721e1691f1f22c87d6d891e2419bfb3be851ea136",
+                "ts_us": 163.148
+              },
+              {
+                "bytes": 65536,
+                "correlation": 1795,
+                "duration_us": 1.344,
+                "kind": "d2h",
+                "name_sha256": "b6c8890d272b093a34442e52e55019f3769c5de9381509e84720f1e89d67b9eb",
+                "ts_us": 172.78
+              }
+            ],
+            "counts": {
+              "d2h": 1,
+              "h2d": 1,
+              "kernels": 7,
+              "other_gpu": 0
+            },
+            "window": 2
+          }
+        ],
+        "observed_caller_api_windows": 3,
+        "raw_trace_sha256": "17b274260bd7710709bf7a16e9094f5722644f5119a1fa5be3d9e88a0137a9c5",
+        "windows": [
+          {
+            "caller_cuda_api_count": 11,
+            "caller_cuda_api_union_us": 294.723,
+            "caller_no_device_activity_us": 1441.87,
+            "caller_outside_observed_api_us": 1169.419,
+            "caller_wrapper_us": 1464.142,
+            "d2h_count": 1,
+            "d2h_sum_us": 1.344,
+            "device_lanes": 1,
+            "explicit_fence_us": 43.121,
+            "gpu_active_union_us": 22.272,
+            "gpu_internal_gap_us": 156.413,
+            "gpu_span_us": 178.685,
+            "h2d_count": 1,
+            "h2d_sum_us": 3.488,
+            "kernels_count": 7,
+            "kernels_sum_us": 17.44,
+            "other_gpu_count": 0,
+            "other_gpu_sum_us": 0.0,
+            "window": 0
+          },
+          {
+            "caller_cuda_api_count": 11,
+            "caller_cuda_api_union_us": 65.024,
+            "caller_no_device_activity_us": 192.322,
+            "caller_outside_observed_api_us": 148.675,
+            "caller_wrapper_us": 213.699,
+            "d2h_count": 1,
+            "d2h_sum_us": 1.344,
+            "device_lanes": 1,
+            "explicit_fence_us": 37.866,
+            "gpu_active_union_us": 21.377,
+            "gpu_internal_gap_us": 116.605,
+            "gpu_span_us": 137.982,
+            "h2d_count": 1,
+            "h2d_sum_us": 3.424,
+            "kernels_count": 7,
+            "kernels_sum_us": 16.609,
+            "other_gpu_count": 0,
+            "other_gpu_sum_us": 0.0,
+            "window": 1
+          },
+          {
+            "caller_cuda_api_count": 11,
+            "caller_cuda_api_union_us": 66.948,
+            "caller_no_device_activity_us": 172.49,
+            "caller_outside_observed_api_us": 126.885,
+            "caller_wrapper_us": 193.833,
+            "d2h_count": 1,
+            "d2h_sum_us": 1.344,
+            "device_lanes": 1,
+            "explicit_fence_us": 23.241,
+            "gpu_active_union_us": 21.343,
+            "gpu_internal_gap_us": 99.743,
+            "gpu_span_us": 121.086,
+            "h2d_count": 1,
+            "h2d_sum_us": 3.424,
+            "kernels_count": 7,
+            "kernels_sum_us": 16.575,
+            "other_gpu_count": 0,
+            "other_gpu_sum_us": 0.0,
+            "window": 2
+          }
+        ]
+      },
+      {
+        "arm": "v255",
+        "device_complete": true,
+        "index": 1,
+        "medians": {
+          "caller_cuda_api_count": 6,
+          "caller_cuda_api_union_us": 42.843,
+          "caller_no_device_activity_us": 103.963,
+          "caller_outside_observed_api_us": 77.472,
+          "caller_wrapper_us": 120.315,
+          "d2h_count": 1,
+          "d2h_sum_us": 1.376,
+          "device_lanes": 1,
+          "explicit_fence_us": 32.813,
+          "gpu_active_union_us": 16.352,
+          "gpu_internal_gap_us": 51.2,
+          "gpu_span_us": 67.552,
+          "h2d_count": 1,
+          "h2d_sum_us": 3.52,
+          "kernels_count": 3,
+          "kernels_sum_us": 11.456,
+          "other_gpu_count": 0,
+          "other_gpu_sum_us": 0.0
+        },
+        "observed": [
+          {
+            "activities": [
+              {
+                "bytes": 131072,
+                "correlation": 2006,
+                "duration_us": 3.488,
+                "kind": "h2d",
+                "name_sha256": "416d0f981151a0650dbb812f66a9343e0bcbcca6ef373bb6338863b05c3b7dcd",
+                "ts_us": 570.338
+              },
+              {
+                "block": [
+                  8,
+                  8,
+                  1
+                ],
+                "correlation": 2020,
+                "duration_us": 10.848,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "d883a2311a877d11c174f0e7a94b646bae8a354c3c67f49d079bb47981277a4b",
+                "ts_us": 634.242
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 2028,
+                "duration_us": 1.696,
+                "grid": [
+                  64,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "905e361a4f789630825c4ca1acf369033035ce19f1e2da4e1b7c156e1445c243",
+                "ts_us": 658.562
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 2039,
+                "duration_us": 0.928,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "9d67074323b7cce4af7d35b6c7f166a0554882738bba717bfe1e86e04890a6b7",
+                "ts_us": 677.858
+              },
+              {
+                "bytes": 65536,
+                "correlation": 2047,
+                "duration_us": 1.376,
+                "kind": "d2h",
+                "name_sha256": "b6c8890d272b093a34442e52e55019f3769c5de9381509e84720f1e89d67b9eb",
+                "ts_us": 702.594
+              }
+            ],
+            "counts": {
+              "d2h": 1,
+              "h2d": 1,
+              "kernels": 3,
+              "other_gpu": 0
+            },
+            "window": 0
+          },
+          {
+            "activities": [
+              {
+                "bytes": 131072,
+                "correlation": 2064,
+                "duration_us": 3.712,
+                "kind": "h2d",
+                "name_sha256": "416d0f981151a0650dbb812f66a9343e0bcbcca6ef373bb6338863b05c3b7dcd",
+                "ts_us": 44.034
+              },
+              {
+                "block": [
+                  8,
+                  8,
+                  1
+                ],
+                "correlation": 2078,
+                "duration_us": 8.896,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "d883a2311a877d11c174f0e7a94b646bae8a354c3c67f49d079bb47981277a4b",
+                "ts_us": 71.586
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 2086,
+                "duration_us": 1.504,
+                "grid": [
+                  64,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "905e361a4f789630825c4ca1acf369033035ce19f1e2da4e1b7c156e1445c243",
+                "ts_us": 85.314
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 2097,
+                "duration_us": 0.896,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "9d67074323b7cce4af7d35b6c7f166a0554882738bba717bfe1e86e04890a6b7",
+                "ts_us": 97.826
+              },
+              {
+                "bytes": 65536,
+                "correlation": 2105,
+                "duration_us": 1.344,
+                "kind": "d2h",
+                "name_sha256": "b6c8890d272b093a34442e52e55019f3769c5de9381509e84720f1e89d67b9eb",
+                "ts_us": 110.242
+              }
+            ],
+            "counts": {
+              "d2h": 1,
+              "h2d": 1,
+              "kernels": 3,
+              "other_gpu": 0
+            },
+            "window": 1
+          },
+          {
+            "activities": [
+              {
+                "bytes": 131072,
+                "correlation": 2122,
+                "duration_us": 3.52,
+                "kind": "h2d",
+                "name_sha256": "416d0f981151a0650dbb812f66a9343e0bcbcca6ef373bb6338863b05c3b7dcd",
+                "ts_us": 32.24
+              },
+              {
+                "block": [
+                  8,
+                  8,
+                  1
+                ],
+                "correlation": 2136,
+                "duration_us": 8.992,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "d883a2311a877d11c174f0e7a94b646bae8a354c3c67f49d079bb47981277a4b",
+                "ts_us": 53.904
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 2144,
+                "duration_us": 1.536,
+                "grid": [
+                  64,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "905e361a4f789630825c4ca1acf369033035ce19f1e2da4e1b7c156e1445c243",
+                "ts_us": 64.912
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 2155,
+                "duration_us": 0.928,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "9d67074323b7cce4af7d35b6c7f166a0554882738bba717bfe1e86e04890a6b7",
+                "ts_us": 75.664
+              },
+              {
+                "bytes": 65536,
+                "correlation": 2163,
+                "duration_us": 1.376,
+                "kind": "d2h",
+                "name_sha256": "b6c8890d272b093a34442e52e55019f3769c5de9381509e84720f1e89d67b9eb",
+                "ts_us": 86.928
+              }
+            ],
+            "counts": {
+              "d2h": 1,
+              "h2d": 1,
+              "kernels": 3,
+              "other_gpu": 0
+            },
+            "window": 2
+          }
+        ],
+        "observed_caller_api_windows": 3,
+        "raw_trace_sha256": "995af60640dca408482ff89fdca88bfe6e69828713af13114e68f18e37df1b0b",
+        "windows": [
+          {
+            "caller_cuda_api_count": 6,
+            "caller_cuda_api_union_us": 241.44,
+            "caller_no_device_activity_us": 712.832,
+            "caller_outside_observed_api_us": 489.728,
+            "caller_wrapper_us": 731.168,
+            "d2h_count": 1,
+            "d2h_sum_us": 1.376,
+            "device_lanes": 1,
+            "explicit_fence_us": 44.69,
+            "gpu_active_union_us": 18.336,
+            "gpu_internal_gap_us": 115.296,
+            "gpu_span_us": 133.632,
+            "h2d_count": 1,
+            "h2d_sum_us": 3.488,
+            "kernels_count": 3,
+            "kernels_sum_us": 13.472,
+            "other_gpu_count": 0,
+            "other_gpu_sum_us": 0.0,
+            "window": 0
+          },
+          {
+            "caller_cuda_api_count": 6,
+            "caller_cuda_api_union_us": 42.843,
+            "caller_no_device_activity_us": 103.963,
+            "caller_outside_observed_api_us": 77.472,
+            "caller_wrapper_us": 120.315,
+            "d2h_count": 1,
+            "d2h_sum_us": 1.344,
+            "device_lanes": 1,
+            "explicit_fence_us": 21.83,
+            "gpu_active_union_us": 16.352,
+            "gpu_internal_gap_us": 51.2,
+            "gpu_span_us": 67.552,
+            "h2d_count": 1,
+            "h2d_sum_us": 3.712,
+            "kernels_count": 3,
+            "kernels_sum_us": 11.296,
+            "other_gpu_count": 0,
+            "other_gpu_sum_us": 0.0,
+            "window": 1
+          },
+          {
+            "caller_cuda_api_count": 6,
+            "caller_cuda_api_union_us": 40.699,
+            "caller_no_device_activity_us": 83.941,
+            "caller_outside_observed_api_us": 59.594,
+            "caller_wrapper_us": 100.293,
+            "d2h_count": 1,
+            "d2h_sum_us": 1.376,
+            "device_lanes": 1,
+            "explicit_fence_us": 32.813,
+            "gpu_active_union_us": 16.352,
+            "gpu_internal_gap_us": 39.712,
+            "gpu_span_us": 56.064,
+            "h2d_count": 1,
+            "h2d_sum_us": 3.52,
+            "kernels_count": 3,
+            "kernels_sum_us": 11.456,
+            "other_gpu_count": 0,
+            "other_gpu_sum_us": 0.0,
+            "window": 2
+          }
+        ]
+      },
+      {
+        "arm": "v258",
+        "device_complete": true,
+        "index": 1,
+        "medians": {
+          "caller_cuda_api_count": 6,
+          "caller_cuda_api_union_us": 85.137,
+          "caller_no_device_activity_us": 167.023,
+          "caller_outside_observed_api_us": 98.014,
+          "caller_wrapper_us": 183.151,
+          "d2h_count": 1,
+          "d2h_sum_us": 1.376,
+          "device_lanes": 1,
+          "explicit_fence_us": 28.246,
+          "gpu_active_union_us": 16.128,
+          "gpu_internal_gap_us": 73.888,
+          "gpu_span_us": 90.016,
+          "h2d_count": 1,
+          "h2d_sum_us": 3.456,
+          "kernels_count": 3,
+          "kernels_sum_us": 11.36,
+          "other_gpu_count": 0,
+          "other_gpu_sum_us": 0.0
+        },
+        "observed": [
+          {
+            "activities": [
+              {
+                "bytes": 131072,
+                "correlation": 2368,
+                "duration_us": 3.553,
+                "kind": "h2d",
+                "name_sha256": "416d0f981151a0650dbb812f66a9343e0bcbcca6ef373bb6338863b05c3b7dcd",
+                "ts_us": 529.634
+              },
+              {
+                "block": [
+                  8,
+                  8,
+                  1
+                ],
+                "correlation": 2382,
+                "duration_us": 10.784,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "d883a2311a877d11c174f0e7a94b646bae8a354c3c67f49d079bb47981277a4b",
+                "ts_us": 591.491
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 2390,
+                "duration_us": 1.696,
+                "grid": [
+                  64,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "905e361a4f789630825c4ca1acf369033035ce19f1e2da4e1b7c156e1445c243",
+                "ts_us": 612.739
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 2397,
+                "duration_us": 0.928,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "9d67074323b7cce4af7d35b6c7f166a0554882738bba717bfe1e86e04890a6b7",
+                "ts_us": 627.107
+              },
+              {
+                "bytes": 65536,
+                "correlation": 2405,
+                "duration_us": 1.344,
+                "kind": "d2h",
+                "name_sha256": "b6c8890d272b093a34442e52e55019f3769c5de9381509e84720f1e89d67b9eb",
+                "ts_us": 648.707
+              }
+            ],
+            "counts": {
+              "d2h": 1,
+              "h2d": 1,
+              "kernels": 3,
+              "other_gpu": 0
+            },
+            "window": 0
+          },
+          {
+            "activities": [
+              {
+                "bytes": 131072,
+                "correlation": 2422,
+                "duration_us": 3.456,
+                "kind": "h2d",
+                "name_sha256": "416d0f981151a0650dbb812f66a9343e0bcbcca6ef373bb6338863b05c3b7dcd",
+                "ts_us": 78.933
+              },
+              {
+                "block": [
+                  8,
+                  8,
+                  1
+                ],
+                "correlation": 2436,
+                "duration_us": 8.928,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "d883a2311a877d11c174f0e7a94b646bae8a354c3c67f49d079bb47981277a4b",
+                "ts_us": 126.549
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 2444,
+                "duration_us": 1.504,
+                "grid": [
+                  64,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "905e361a4f789630825c4ca1acf369033035ce19f1e2da4e1b7c156e1445c243",
+                "ts_us": 142.453
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 2451,
+                "duration_us": 0.864,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "9d67074323b7cce4af7d35b6c7f166a0554882738bba717bfe1e86e04890a6b7",
+                "ts_us": 153.365
+              },
+              {
+                "bytes": 65536,
+                "correlation": 2459,
+                "duration_us": 1.376,
+                "kind": "d2h",
+                "name_sha256": "b6c8890d272b093a34442e52e55019f3769c5de9381509e84720f1e89d67b9eb",
+                "ts_us": 167.573
+              }
+            ],
+            "counts": {
+              "d2h": 1,
+              "h2d": 1,
+              "kernels": 3,
+              "other_gpu": 0
+            },
+            "window": 1
+          },
+          {
+            "activities": [
+              {
+                "bytes": 131072,
+                "correlation": 2476,
+                "duration_us": 3.392,
+                "kind": "h2d",
+                "name_sha256": "416d0f981151a0650dbb812f66a9343e0bcbcca6ef373bb6338863b05c3b7dcd",
+                "ts_us": 30.336
+              },
+              {
+                "block": [
+                  8,
+                  8,
+                  1
+                ],
+                "correlation": 2490,
+                "duration_us": 8.96,
+                "grid": [
+                  128,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "d883a2311a877d11c174f0e7a94b646bae8a354c3c67f49d079bb47981277a4b",
+                "ts_us": 52.096
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 2498,
+                "duration_us": 1.504,
+                "grid": [
+                  64,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "905e361a4f789630825c4ca1acf369033035ce19f1e2da4e1b7c156e1445c243",
+                "ts_us": 63.264
+              },
+              {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "correlation": 2505,
+                "duration_us": 0.896,
+                "grid": [
+                  32,
+                  1,
+                  1
+                ],
+                "kind": "kernels",
+                "name_sha256": "9d67074323b7cce4af7d35b6c7f166a0554882738bba717bfe1e86e04890a6b7",
+                "ts_us": 71.808
+              },
+              {
+                "bytes": 65536,
+                "correlation": 2513,
+                "duration_us": 1.376,
+                "kind": "d2h",
+                "name_sha256": "b6c8890d272b093a34442e52e55019f3769c5de9381509e84720f1e89d67b9eb",
+                "ts_us": 81.184
+              }
+            ],
+            "counts": {
+              "d2h": 1,
+              "h2d": 1,
+              "kernels": 3,
+              "other_gpu": 0
+            },
+            "window": 2
+          }
+        ],
+        "observed_caller_api_windows": 3,
+        "raw_trace_sha256": "1bfef7d1dc2f148ca23ab4636662f06ece8cd86fa95fe010d64ee22c3d5a17d9",
+        "windows": [
+          {
+            "caller_cuda_api_count": 6,
+            "caller_cuda_api_union_us": 253.619,
+            "caller_no_device_activity_us": 716.231,
+            "caller_outside_observed_api_us": 480.917,
+            "caller_wrapper_us": 734.536,
+            "d2h_count": 1,
+            "d2h_sum_us": 1.344,
+            "device_lanes": 1,
+            "explicit_fence_us": 52.553,
+            "gpu_active_union_us": 18.305,
+            "gpu_internal_gap_us": 102.112,
+            "gpu_span_us": 120.417,
+            "h2d_count": 1,
+            "h2d_sum_us": 3.553,
+            "kernels_count": 3,
+            "kernels_sum_us": 13.408,
+            "other_gpu_count": 0,
+            "other_gpu_sum_us": 0.0,
+            "window": 0
+          },
+          {
+            "caller_cuda_api_count": 6,
+            "caller_cuda_api_union_us": 85.137,
+            "caller_no_device_activity_us": 167.023,
+            "caller_outside_observed_api_us": 98.014,
+            "caller_wrapper_us": 183.151,
+            "d2h_count": 1,
+            "d2h_sum_us": 1.376,
+            "device_lanes": 1,
+            "explicit_fence_us": 24.203,
+            "gpu_active_union_us": 16.128,
+            "gpu_internal_gap_us": 73.888,
+            "gpu_span_us": 90.016,
+            "h2d_count": 1,
+            "h2d_sum_us": 3.456,
+            "kernels_count": 3,
+            "kernels_sum_us": 11.296,
+            "other_gpu_count": 0,
+            "other_gpu_sum_us": 0.0,
+            "window": 1
+          },
+          {
+            "caller_cuda_api_count": 6,
+            "caller_cuda_api_union_us": 38.369,
+            "caller_no_device_activity_us": 81.57,
+            "caller_outside_observed_api_us": 59.329,
+            "caller_wrapper_us": 97.698,
+            "d2h_count": 1,
+            "d2h_sum_us": 1.376,
+            "device_lanes": 1,
+            "explicit_fence_us": 28.246,
+            "gpu_active_union_us": 16.128,
+            "gpu_internal_gap_us": 36.096,
+            "gpu_span_us": 52.224,
+            "h2d_count": 1,
+            "h2d_sum_us": 3.392,
+            "kernels_count": 3,
+            "kernels_sum_us": 11.36,
+            "other_gpu_count": 0,
+            "other_gpu_sum_us": 0.0,
+            "window": 2
+          }
+        ]
+      }
+    ],
+    "public_passes": {
+      "v255": 9,
+      "v258": 9
+    },
+    "state": {
+      "narrow128x32-new": true,
+      "narrow64-anchor": true
+    }
+  },
+  "verified_result_sha256": "7150d2c415444af58716441f42280af7f7eeece00662d3aca0cff219ac4cf2b8"
+}

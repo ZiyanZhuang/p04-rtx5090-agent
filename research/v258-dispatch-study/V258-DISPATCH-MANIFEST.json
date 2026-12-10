@@ -1,0 +1,66 @@
+{
+  "aggregate": {
+    "name": "V258-DISPATCH-aggregate.json",
+    "sha256": "5c179a0812c770450fc35254e368efd3bd14116310556efe1c31624dd838c333"
+  },
+  "frozen_evidence_sha256": {
+    "dispatch.live.local.log": "0f8a05284dde84f7c23511f4e928248a415d1c5ffcf5cf70b350debe7fac6a67",
+    "launch.local.json": "d5659213acc881ed6388128596306225775f941ff067b1a0a7009f1f73a20e7e",
+    "plan.local.json": "299d3d6bf201471ebf8ae4d47f22fab4df6465103d252ef616c3a29423f6deac",
+    "results.local.json": "7150d2c415444af58716441f42280af7f7eeece00662d3aca0cff219ac4cf2b8"
+  },
+  "full": {
+    "bytes": 37198,
+    "members": {
+      "PORTABLE.md": "c75ed50cb885ff6088ae7a9ddf50e8906dccf33a8ea792f4802cddfb5b569d63",
+      "RESULTS.md": "11dc4592d57c6d5efd0822dafebe3a60c3767e6cbe21f6fd80c86ae996696a5b",
+      "V258-DISPATCH-aggregate.json": "5c179a0812c770450fc35254e368efd3bd14116310556efe1c31624dd838c333",
+      "activities.py": "8a6eaf6646a969ee2b6c5409c7633dc527dcdddb36b4e5aa12131dc3213efebe",
+      "binding.py": "153dd092df69d60548943a5e90bf6b7aaeadc6e3ffa0b592d90c92a4ba330022",
+      "child.py": "25376f9ce886ff83162e2c073148a8bc02e62c93ecd2621c354cbcba00f18c8b",
+      "focus_child.py": "1c9578fe7b93ca4377c929d7fd2492bfa2cc035fcdf0f4f84e34f77463240173",
+      "followup_clock.py": "1f2dfbd59ff9eb891dc9d18d28ae77e51d4566480480141b7dfdd8009774ab0f",
+      "paired.py": "a152031d8568513e846dc3566fe5d4186abd318c2bb766545451a238936120fc",
+      "protocol.py": "32c77c14c47a33dfc90b68a20580d212e2cb3d02697cb77f83936171b9c96b72",
+      "provenance.py": "f11af74018c7f234b77c54c42019834a96039c6db29cfccc7de38567125fc38f",
+      "replay.py": "039f3110dba94d56433e68e5e3fd632d3d4a46f76dbf8ae8b4f7d27dbf448304",
+      "test_portable.py": "fb6288338bdec52ced38814ed5cf54aeb434f48d1dea305512783d26a4bba9f0",
+      "trace_summary.py": "b9a6a2e89ba41fec100698ae458373c282a7b9f29fd14491b185c68887ec10f5"
+    },
+    "name": "v258-dispatch-full.zip",
+    "sha256": "8c8e3cc1f56965347817a95bfd3bddd148102638c453674164c878396c363154"
+  },
+  "increment": {
+    "bytes": 17926,
+    "members": {
+      "PORTABLE.md": "c75ed50cb885ff6088ae7a9ddf50e8906dccf33a8ea792f4802cddfb5b569d63",
+      "RESULTS.md": "11dc4592d57c6d5efd0822dafebe3a60c3767e6cbe21f6fd80c86ae996696a5b",
+      "V258-DISPATCH-aggregate.json": "5c179a0812c770450fc35254e368efd3bd14116310556efe1c31624dd838c333",
+      "activities.py": "8a6eaf6646a969ee2b6c5409c7633dc527dcdddb36b4e5aa12131dc3213efebe",
+      "binding.py": "153dd092df69d60548943a5e90bf6b7aaeadc6e3ffa0b592d90c92a4ba330022",
+      "child.py": "25376f9ce886ff83162e2c073148a8bc02e62c93ecd2621c354cbcba00f18c8b",
+      "test_portable.py": "fb6288338bdec52ced38814ed5cf54aeb434f48d1dea305512783d26a4bba9f0"
+    },
+    "name": "v258-dispatch-increment.zip",
+    "sha256": "ddc164b8ddd6cfd8fcd36b5596427f726dab784056b96fa72cfec03046b00356"
+  },
+  "public_files_sha256": {
+    "cases.json": "0c5382046b2d4eb9b0c8739bd22715c05e9d1b0d1b97469e568b28cdb3bf315d",
+    "check.py": "f69f9feba1cd7ae343b328dd51818b330df9c4f0745b2b7d9f98c07669ddde44",
+    "reference.py": "605f7461892d3b67081f91685ae2fd48095f61b33a23ca5bbcfc6676f7f28b4e"
+  },
+  "source_sha256": {
+    "activities.py": "8a6eaf6646a969ee2b6c5409c7633dc527dcdddb36b4e5aa12131dc3213efebe",
+    "binding.py": "c8bed3de56fd55c4fcdfd1b7dc9543f1562e010c7e0c34f987ff07639e6b289d",
+    "child.py": "25376f9ce886ff83162e2c073148a8bc02e62c93ecd2621c354cbcba00f18c8b",
+    "entry.py": "3c914203a02a9a6ae9103343f3d7ef03b6cb765ba0c825ee2a306807c1f56dc1",
+    "focus_child.py": "1c9578fe7b93ca4377c929d7fd2492bfa2cc035fcdf0f4f84e34f77463240173",
+    "followup_clock.py": "1f2dfbd59ff9eb891dc9d18d28ae77e51d4566480480141b7dfdd8009774ab0f",
+    "paired.py": "a152031d8568513e846dc3566fe5d4186abd318c2bb766545451a238936120fc",
+    "protocol.py": "32c77c14c47a33dfc90b68a20580d212e2cb3d02697cb77f83936171b9c96b72",
+    "provenance.py": "f11af74018c7f234b77c54c42019834a96039c6db29cfccc7de38567125fc38f",
+    "replay.py": "039f3110dba94d56433e68e5e3fd632d3d4a46f76dbf8ae8b4f7d27dbf448304",
+    "trace_summary.py": "b9a6a2e89ba41fec100698ae458373c282a7b9f29fd14491b185c68887ec10f5",
+    "wire.py": "e121ae8b0086eab785224a9b3e0c75cb80da445b98eed1c48f8f1835f335fec4"
+  }
+}

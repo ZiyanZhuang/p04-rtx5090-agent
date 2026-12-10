@@ -88,3 +88,5 @@
 [R45 窄卷积 CPU 输出分配](independent-r45/report.md) 从 60 条实卡历史计时复算新普通 CPU 输出的分配成本，解释当前为何优先测试其它阶段。
 
 [R43 宽 LayerNorm 输出暂存复验](independent-r43/repeat/RESULTS.md) 新几何换种子复测，记录锁页出站及 D1024 长尾的同卡证据。
+
+[v2.58 与 v2.55 窄卷积同卡分段](v258-dispatch-study/RESULTS.md) 验证两个实际终选的 CUDA 发射数量、同轮完整耗时和设备空档。两版在 64×64 均为 6 次发射。
