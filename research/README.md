@@ -76,3 +76,5 @@
 [R38 窄卷积归约](independent-r38/report.md) 用相同算术和队列做 BK32 与 BK16 的离线编译及数值对照。
 
 [v2.39 单卡线程复测](../releases/v2.39/matrix-threads.md) 保存 48 对计时，对照 64 和 4 条 Torch intra-op 线程对候选及参考尾部的影响。
+
+[R38 归约块实测](independent-r38/RESULTS.md) 比较三个形状的完整调用与 CUDA 阶段，保留 BK32。

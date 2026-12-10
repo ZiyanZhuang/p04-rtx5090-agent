@@ -1,0 +1,21 @@
+{
+  "files": {
+    "PREFLIGHT.json": "3e5bd60730da236962e6d4603a7b90319c0788ff337a1b86f0a44c20211a3f89",
+    "R38-aggregate.json": "4deca384212345270b6b506c7436ada840adf4782eb5d469c85f363e1feebbb9",
+    "RESULTS.md": "51e4c044f95f96245c8211fe92271efbf9d60ba4151cdf7c0023e99658292592",
+    "fallback.py": "5799d3bf25fc65a66e81e1df6cf1332bfbf84d2dabf2c3cb0cee5191207990dc",
+    "test_worker.py": "2f7c3e4640169319f0bc0d55c0e6392fa9137be7e3d8a070851ba329a00d2804",
+    "worker.py": "17f25ec56270515b655ad19464446bb2d4de6ebc718c3d0edd9486ae70952a43"
+  },
+  "frozen_preflight_sha256": "3e5bd60730da236962e6d4603a7b90319c0788ff337a1b86f0a44c20211a3f89",
+  "official_score": false,
+  "offline_archive_sha256": "54928d43fc6240215720d82ac41eb2f3841bc05e7cc4a7049adc849945bcf7bf",
+  "runtime_library_sha256": {
+    "binding": "a9d55dca0bac0c170a4e9c29ca9a67472c8680d19c049e8b8a64bc247c386385",
+    "queue": "60854a07c3bb830e980f898cc0b8c4bf7d8ed3530cd22e5a4910e59a95aa7f0c"
+  },
+  "scope": "Public-safe aggregate and source manifest. Private AFS transport, Worker identifiers and raw fixture tensors are excluded.",
+  "sealed_verified_readback_sha256": "a20ed4109daff45f2663f110304dda7d293ae8ed05a40af8779d5666dfb1af5e",
+  "source_archive_sha256": "cb4bffc047bbef408d8db048d936fbe881f3f953ab5fbf3a1d0390e3b9c8090b",
+  "study": "R38"
+}
