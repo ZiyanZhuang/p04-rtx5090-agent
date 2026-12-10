@@ -1,0 +1,19 @@
+{
+  "full": {
+    "bytes": 52658,
+    "entries": 22,
+    "sha256": "635f1197f20378bb5b170dd6661f50918ffac6f91f435a35d4326fa0e2e870ff"
+  },
+  "increment": {
+    "bytes": 12364,
+    "entries": 4,
+    "sha256": "677620e5709a67bd9939b4b6ad011a4ca9169bee8f145d0ca86b6feecd764b3a"
+  },
+  "prior_full_zip_sha256": "009437120bc7b4e331a53b308aac2d786eb31a2276d6c8b86253e219f71f4657",
+  "public_sources": {
+    "independent-r41/gpu-study/R6-COUNTER-INDEPENDENCE.md": "5512cb0186caab48ac56139d7c4cee472cd28d97f621f38983b67a460c3b4105",
+    "independent-r41/gpu-study/test_gpu_worker.py": "c63fea92837f926e0fc54bd67de4bfed1ffd9923f583a30f6cb9f0c7a9c99fc1",
+    "independent-r41/gpu-study/worker.py": "33a72083a88272d35412aed055cd748811d98248ae6c0c4e40eb2f1be3619f32"
+  },
+  "status": "counter_family_independence_preflight"
+}

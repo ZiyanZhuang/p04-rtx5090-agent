@@ -1,0 +1,19 @@
+{
+  "full": {
+    "bytes": 50718,
+    "entries": 21,
+    "sha256": "009437120bc7b4e331a53b308aac2d786eb31a2276d6c8b86253e219f71f4657"
+  },
+  "increment": {
+    "bytes": 12480,
+    "entries": 4,
+    "sha256": "3a47b5208ea485b443310b6b51caf26d1924953aa19ebf627e37078f51f8bfe4"
+  },
+  "prior_full_zip_sha256": "e130522c6fc3ff645ae21d63a97659bf643c59f7d94fbd7a89479576d9a53f99",
+  "public_sources": {
+    "independent-r41/gpu-study/R4-SCHEMA-FAILURE.md": "1b563716947437a079c6559f28ed8b8a4696ee9b9f146acca91730fb0e135263",
+    "independent-r41/gpu-study/test_gpu_worker.py": "bd654b16561ac7e7ad1205e4805f91e9558feea7f11acee7fb1bb46cc268f183",
+    "independent-r41/gpu-study/worker.py": "74674e04b0c503103b671a5972a69bd529eb54f81559bafc01bf3275dafd6817"
+  },
+  "status": "pin_fields_diagnostic_retry_preflight"
+}
