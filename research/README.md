@@ -102,3 +102,5 @@
 [R49 同一生成算术的窄卷积 H2D](independent-r49/RESULTS.md) 固定 v2.58 实际算术和锁页 D2H，单独将 H2D 的来源改为普通 CPU 输入。六轮完整调用均变慢。
 
 [R50 · 两份现场终选的矩阵分派](independent-r50/RESULTS.md) 从准确源码的 AST 核验相同的矩阵 tile 和核内 GELU，并与 R48 的计算段对照。
+
+[v2.60 宽 LayerNorm 组合验收](../releases/v2.60/wide-selection/v260-report.md) 锁页出站候选通过归一化家族准入并参加整条组合验证，最终仍保留原路线。
