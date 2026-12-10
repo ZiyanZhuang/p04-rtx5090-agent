@@ -1,0 +1,17 @@
+{
+  "status": "cpu_preflight_passed",
+  "experiment": "same_generated_kernel_spatial_tile",
+  "historical_static_evidence_sha256": "662fc4d59fe3d48a579484d3a30fa9295241c25d65e27743672bfd8f3a82127c",
+  "local_plan_sha256": "47296b85bc5cb70c0bcb548c0b272da6ca26aca258ce838e34ed6713ea636fc5",
+  "windows_command_chars": 29848,
+  "windows_cpu_tests_passed": 5,
+  "windows_linux_uid_test_skipped": 1,
+  "wsl_cpu_tests_passed": 6,
+  "wsl_actual_uid_switch_test_passed": true,
+  "prior_gpu_evidence_scope": "R55 baseline",
+  "exact_r57_source_eligibility": "pending_authorized_worker",
+  "r57_gpu_measurements": 0,
+  "cloud_jobs_launched": 0,
+  "official_submission": false,
+  "source_written_to_afs": false
+}
