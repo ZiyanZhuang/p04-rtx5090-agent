@@ -60,3 +60,5 @@
 [Task 进程 CPU 线程对照](task-validation-cpu-threads.md) 复测公开数值检查和开发程序的完整进程耗时，记录实际 Torch 线程与 cgroup 限流。
 
 [1×1 输出通道 tile 对照](pointwise-output-tile/report.md) 在真实 Qwen 候选的冻结广播修复上只改一个发射常量，配对测 kernel 和完整调用，并提供脱敏复现包。
+
+[v2.24 与 v2.32 同卡困难集复测](v224-v232-matched-holdout.md) 比较两个公开严格通过版本的实际生成产物，固定 Torch 线程和新输入。
