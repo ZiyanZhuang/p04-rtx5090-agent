@@ -74,3 +74,5 @@
 [R37 每块归一化行数](independent-r37/RESULTS-R3.md) 保持原生队列和精度合同，对照每 CTA 四行和八行的完整调用。
 
 [R38 窄卷积归约](independent-r38/report.md) 用相同算术和队列做 BK32 与 BK16 的离线编译及数值对照。
+
+[v2.39 单卡线程复测](../releases/v2.39/matrix-threads.md) 保存 48 对计时，对照 64 和 4 条 Torch intra-op 线程对候选及参考尾部的影响。
