@@ -1,0 +1,145 @@
+{
+  "scope": "selected owned public Agent focused attempt receipts, v2.18 through v2.40 inclusive",
+  "run_sha256": {
+    "v2.18": "244d97af037621dd820d34e4fffda7af95d46b94ed97fc0a9cf38ca1917c6cfd",
+    "v2.20": "71f6248b80fb581e429ef665f798d81d02f61cbe87bd5ce4a353b50151ba7a3e",
+    "v2.21": "323e28a5f746cd7080dc945f72614fc34a053f4b5f1a414cdb187100e1500c21",
+    "v2.22": "4e5a6b5e0cc579e53d1b4d5005088ee7e1e43deab483dc5be2fda70b34a173bd",
+    "v2.23": "21709e1a7a5881f83b997eb107246fd7ab39fbd74476e14a86572e20b79a2fd2",
+    "v2.24": "edbdc0956a6a20bb971b91c5a48f90ec31dabc51ef58105f2a7edc15def0a14a",
+    "v2.25": "d6343755dca34f9bd67e4855b6d4988114fdb157beedbcf7c40f0eb268ed888f",
+    "v2.26": "48fb9dcf20e59b632e99b021068828602e13998330e1fee6892d601742e078e9",
+    "v2.27": "d24cac88d5bdc4688e02ed44d070ebdec79610ef5857469d94f83912265420e6",
+    "v2.29": "1d1328945f5c9227e25cf71e97ab73c8fda42963112632eec5456afb8f0554b2",
+    "v2.30": "ce194c295afbebac7d8925b0cce990c76eeed30535a99df091a117b6f6172725",
+    "v2.32": "3a5a19d18e4ea81f1ec57cc538abccaaf138e5723fa302ca77740496da2ac5cd",
+    "v2.33": "781deeb156062e26814edf524150531481e330066ed7156d5964a2abcbd74cd9",
+    "v2.35": "4f0b0cd365d704f9e3ee958b001cb2fd83e5e1cca70135a465db0b56942ad0d2",
+    "v2.36": "d8b4b45f860deb4cda870a7a340591c2341e9d938a1b2b4c5305e932b9b79abe",
+    "v2.37": "4a1677dc4e12b3e62cc7ebe468e0c62c0be77524ef5b8c901e42496f19a9a18f",
+    "v2.38": "a462b221dc7b19a990ae993233909d800c85c9a853bc1421c766a318793cc26b",
+    "v2.39": "852bfa8e3de79678dbfa48dba04ab3f516519238a4e73fd938d3afd8b530bdba",
+    "v2.40": "47892dde996c51a202d8334f59e9011a0aa6b7a3617b9ba590c1f85f37726000"
+  },
+  "outcomes": {
+    "direct-3x3/0": {
+      "numerics": 1,
+      "timed": 9,
+      "compile": 7,
+      "execution": 1,
+      "source-rejected": 1
+    },
+    "direct-3x3/1": {
+      "numerics": 1,
+      "timed": 11,
+      "timeout": 1,
+      "compile": 6
+    },
+    "tensor-3x3/0": {
+      "timed": 18,
+      "compile": 1
+    },
+    "tensor-3x3/1": {
+      "timed": 19
+    },
+    "tensor-3x3/2": {
+      "timed": 17,
+      "numerics": 1,
+      "empty trial list": 1
+    },
+    "row-layernorm/0": {
+      "timed": 16,
+      "compile,numerics": 1,
+      "numerics": 1,
+      "execution,numerics": 1
+    },
+    "row-layernorm/1": {
+      "timed": 19
+    },
+    "pointwise/0": {
+      "timed": 11,
+      "compile": 5,
+      "source-rejected": 2,
+      "execution": 1
+    },
+    "pointwise/1": {
+      "timed": 14,
+      "compile": 2,
+      "execution": 3
+    }
+  },
+  "same_transport_qualified_vs_first": {
+    "direct-3x3/1/pageable": {
+      "pairs": 6,
+      "higher": 3,
+      "ties": 0,
+      "median_delta": -0.01455,
+      "first_median": 1.18187,
+      "later_median": 1.1844
+    },
+    "pointwise/1/pageable": {
+      "pairs": 8,
+      "higher": 6,
+      "ties": 0,
+      "median_delta": 0.03165,
+      "first_median": 1.30967,
+      "later_median": 1.32275
+    },
+    "pointwise/1/small-pinned-input": {
+      "pairs": 7,
+      "higher": 4,
+      "ties": 0,
+      "median_delta": 0.04073,
+      "first_median": 1.1864,
+      "later_median": 1.187
+    },
+    "row-layernorm/1/small-pageable": {
+      "pairs": 16,
+      "higher": 7,
+      "ties": 0,
+      "median_delta": -0.02806,
+      "first_median": 1.59981,
+      "later_median": 1.58997
+    },
+    "row-layernorm/1/small-reuse": {
+      "pairs": 1,
+      "higher": 1,
+      "ties": 0,
+      "median_delta": 0.28801,
+      "first_median": 1.21642,
+      "later_median": 1.50443
+    },
+    "tensor-3x3/1/pageable": {
+      "pairs": 18,
+      "higher": 5,
+      "ties": 0,
+      "median_delta": -0.11052,
+      "first_median": 1.40167,
+      "later_median": 1.26108
+    },
+    "tensor-3x3/1/small-pinned-input": {
+      "pairs": 2,
+      "higher": 0,
+      "ties": 0,
+      "median_delta": -0.06082,
+      "first_median": 1.28407,
+      "later_median": 1.22324
+    },
+    "tensor-3x3/2/pageable": {
+      "pairs": 17,
+      "higher": 4,
+      "ties": 0,
+      "median_delta": -0.11798,
+      "first_median": 1.39865,
+      "later_median": 1.266
+    },
+    "tensor-3x3/2/small-pinned-input": {
+      "pairs": 1,
+      "higher": 0,
+      "ties": 0,
+      "median_delta": -0.23502,
+      "first_median": 1.30364,
+      "later_median": 1.06862
+    }
+  }
+}
