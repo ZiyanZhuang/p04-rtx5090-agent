@@ -1,0 +1,59 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "captured_exception_handler_entries": null,
+      "cpu_historical_ordered_rows_match": true,
+      "cpu_reference_uninstrumented": {
+        "passed": 3,
+        "total": 22
+      },
+      "cuda_false_scalar_categories": {
+        "compare/comparison": 185,
+        "compare/dtype": 57,
+        "compare/shape": 57,
+        "comparison_call/any": 7,
+        "verdict_row/dict_assignment": 19
+      },
+      "cuda_passive_checkpoint_events": 1288,
+      "cuda_passive_output_and_rng_match": true,
+      "cuda_reference_output_metadata_counts": {
+        "cpu/torch.bfloat16/rank2": 2,
+        "cpu/torch.bfloat16/rank4": 1
+      },
+      "cuda_reference_replay": {
+        "passed": 3,
+        "total": 22
+      },
+      "cuda_verified_written_booleans": 22
+    },
+    {
+      "attempt": 2,
+      "captured_exception_handler_entries": null,
+      "cpu_historical_ordered_rows_match": false,
+      "cpu_reference_uninstrumented": {
+        "passed": 16,
+        "total": 16
+      },
+      "cuda_false_scalar_categories": {
+        "verdict_row/dict_assignment": 16
+      },
+      "cuda_passive_checkpoint_events": 272,
+      "cuda_passive_output_and_rng_match": true,
+      "cuda_reference_output_metadata_counts": {
+        "cpu/torch.bfloat16/rank2": 10,
+        "cpu/torch.bfloat16/rank4": 6
+      },
+      "cuda_reference_replay": {
+        "passed": 0,
+        "total": 16
+      },
+      "cuda_verified_written_booleans": 16
+    }
+  ],
+  "hardware": "RTX 5090",
+  "historical_cuda_ordered_rows_required": true,
+  "official_score": false,
+  "study": "historical-public-probe-comparator",
+  "version": "2.37"
+}

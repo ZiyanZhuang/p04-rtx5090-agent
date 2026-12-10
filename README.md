@@ -4,7 +4,7 @@
 
 [`agent/`](agent/) 展示已验证的 **v2.6** 基线源码。[版本归档](#版本归档) 列出后续的发布和实测结果。[阶段测量](measurements.md) 记录 64×64 窄输出卷积、小 LayerNorm 和搬运路径的实测。
 
-截至 v2.48，[v2.38 双卡预演](releases/v2.38/gpu-validation.md) 的完整独立代理均分最高，为 **98.155**。三次公开检查均为 9/9，其中两次每个公开性能形状都逐轮超过 2×。四轮独立压力均为 24/24，无参考变体外测 8/8、自测 13/13。 新面板上的 [三份冻结产物同卡对照](research/v233-v235-v238-matched-full.md) 显示 v2.38 的任务代理比 v2.35 高 0.014/90。
+截至 v2.49，[v2.38 双卡预演](releases/v2.38/gpu-validation.md) 的完整独立代理均分最高，为 **98.155**。三次公开检查均为 9/9，其中两次每个公开性能形状都逐轮超过 2×。四轮独立压力均为 24/24，无参考变体外测 8/8、自测 13/13。 新面板上的 [三份冻结产物同卡对照](research/v233-v235-v238-matched-full.md) 显示 v2.38 的任务代理比 v2.35 高 0.014/90。
 
 [卷积 launch 时间线](research/v233-conv-same-boundary/launch-timeline.md) 和 [小 LayerNorm 四线程复测](research/layernorm-v230-v232-controlled/omp4-validation.md) 记录固定搬运边界的阶段测量和热端到端计时。
 
@@ -70,7 +70,7 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 | [v2.36](releases/v2.36/) | 编译修订区分点积操作数类型与 FP32 累加器，[双卡记录](releases/v2.36/gpu-validation.md) |
 | [v2.37](releases/v2.37/) | 明确 1×1 卷积的权重及像素广播轴，[双卡记录](releases/v2.37/gpu-validation.md) |
 | [v2.38](releases/v2.38/) | 合格慢 1×1 卷积尝试通道分块归约 |
-| [v2.39](releases/v2.39/) | 给可选第二次通用优化设置验证预算 |
+| [v2.39](releases/v2.39/) | 给可选第二次通用优化设置验证预算，[双卡记录](releases/v2.39/gpu-validation.md) |
 | [v2.40](releases/v2.40/) | 小 LayerNorm 生成提示说明 Triton 向上取整函数 |
 | [v2.41](releases/v2.41/) | 公开流水线探针明确独立参考的设备放置 |
 | [v2.42](releases/v2.42/) | 公开参考的混设备异常进入下一轮探针修订 |
@@ -80,5 +80,6 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 | [v2.46](releases/v2.46/) | 无参考探针遇到反射拒绝时列出真实接口调用形式 |
 | [v2.47](releases/v2.47/) | 在合格慢 3×3 修订中减少同一次调用的重复 stride 查询 |
 | [v2.48](releases/v2.48/) | 1×1 初稿和修订核对 Triton 发射实参和输出 stride |
+| [v2.49](releases/v2.49/) | 公开探针的意外异常交由原校验器记录 |
 
 版本报告区分公开正确性、独立压力代理分、资源检查及无参考变体验证。测试面板与正式评测各有自己的结果。原创源码按 [MIT License](LICENSE) 发布。

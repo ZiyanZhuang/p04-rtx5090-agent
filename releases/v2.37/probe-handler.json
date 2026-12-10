@@ -1,0 +1,43 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "captured_verdict_key_count": 22,
+      "exact_ordered_rows_and_rng_preserved": true,
+      "exception_handler_entries_by_category": {
+        "TypeError": 19
+      },
+      "false_returns_from_handlers_by_category": {},
+      "handler_lexically_owned_false_rows_by_category": {
+        "TypeError": 19
+      },
+      "historical_reference_calibration": {
+        "passed": 3,
+        "total": 22
+      },
+      "verified_bool_row_matches": 22
+    },
+    {
+      "attempt": 2,
+      "captured_verdict_key_count": 16,
+      "exact_ordered_rows_and_rng_preserved": true,
+      "exception_handler_entries_by_category": {
+        "RuntimeError": 16
+      },
+      "false_returns_from_handlers_by_category": {},
+      "handler_lexically_owned_false_rows_by_category": {
+        "RuntimeError": 16
+      },
+      "historical_reference_calibration": {
+        "passed": 0,
+        "total": 16
+      },
+      "verified_bool_row_matches": 16
+    }
+  ],
+  "device": "RTX 5090",
+  "official_score": false,
+  "runtime_seconds": 40,
+  "study": "historical-public-probe-handler-witness",
+  "version": "2.37"
+}
