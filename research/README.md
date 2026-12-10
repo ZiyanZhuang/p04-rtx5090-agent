@@ -78,3 +78,7 @@
 [v2.39 单卡线程复测](../releases/v2.39/matrix-threads.md) 保存 48 对计时，对照 64 和 4 条 Torch intra-op 线程对候选及参考尾部的影响。
 
 [R38 归约块实测](independent-r38/RESULTS.md) 比较三个形状的完整调用与 CUDA 阶段，保留 BK32。
+
+[v2.39 逐调用时钟](../releases/v2.39/matrix-clock.md) 对照未插桩计时、分段墙钟和同批 CPU 限流读数。
+
+[R39 小 LayerNorm 映射输入](independent-r39/report.md) 将跨 PCIe 的输入读取从显式 H2D 移入同一 kernel，比较同缓冲区和同算术。
