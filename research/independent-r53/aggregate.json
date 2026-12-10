@@ -1,0 +1,146 @@
+{
+  "application_complete": true,
+  "build_ns": 10759294273,
+  "cases": {
+    "narrow-64": {
+      "arm_e2e_ns": {
+        "nested": {
+          "max": 108207,
+          "median": 76394.5,
+          "p95": 105324
+        },
+        "reference": {
+          "max": 186783,
+          "median": 160568.5,
+          "p95": 181666
+        },
+        "stock": {
+          "max": 104091,
+          "median": 80254.0,
+          "p95": 101422
+        }
+      },
+      "calls": 36,
+      "missed_2x_count": 13,
+      "misses_exceeding_full_boundary_count": 12,
+      "nested_minus_stock_median_ns_by_block": [
+        -20397.5,
+        -11115.0,
+        32634.0
+      ],
+      "paired_speedup": {
+        "max": 2.468204443008795,
+        "median": 2.0872093700170717,
+        "p95": 2.459189782478547
+      },
+      "queue_share_of_inclusive_median": 0.9304161662666737,
+      "remaining_shortfall_after_entire_boundary_median_ns": 11511.5,
+      "same_call_ns": {
+        "boundary_residual_ns": {
+          "max": 6806,
+          "median": 4287.0,
+          "p95": 6734
+        },
+        "inclusive_ns": {
+          "max": 68159,
+          "median": 50174.5,
+          "p95": 67223
+        },
+        "outer_ns": {
+          "max": 74514,
+          "median": 54357.5,
+          "p95": 73957
+        },
+        "queue_call_ns": {
+          "max": 63468,
+          "median": 46909.5,
+          "p95": 61819
+        },
+        "stock_shortfall_to_2x_ns": {
+          "max": 26692.0,
+          "median": -3360.75,
+          "p95": 20013.5
+        }
+      },
+      "strict_2x_by_block": [
+        0,
+        11,
+        12
+      ]
+    },
+    "small-d128": {
+      "arm_e2e_ns": {
+        "nested": {
+          "max": 167742,
+          "median": 105188.0,
+          "p95": 152634
+        },
+        "reference": {
+          "max": 207321,
+          "median": 190651.5,
+          "p95": 206807
+        },
+        "stock": {
+          "max": 143573,
+          "median": 103539.5,
+          "p95": 140240
+        }
+      },
+      "calls": 36,
+      "missed_2x_count": 30,
+      "misses_exceeding_full_boundary_count": 20,
+      "nested_minus_stock_median_ns_by_block": [
+        -35680.5,
+        518.0,
+        51305.5
+      ],
+      "paired_speedup": {
+        "max": 2.2544492334551802,
+        "median": 1.8957619028842478,
+        "p95": 2.139558526113148
+      },
+      "queue_share_of_inclusive_median": 0.9552393481501151,
+      "remaining_shortfall_after_entire_boundary_median_ns": 29745.5,
+      "same_call_ns": {
+        "boundary_residual_ns": {
+          "max": 7711,
+          "median": 4570.0,
+          "p95": 7691
+        },
+        "inclusive_ns": {
+          "max": 122145,
+          "median": 77773.5,
+          "p95": 106932
+        },
+        "outer_ns": {
+          "max": 129162,
+          "median": 82016.0,
+          "p95": 113904
+        },
+        "queue_call_ns": {
+          "max": 116769,
+          "median": 75023.0,
+          "p95": 101693
+        },
+        "stock_shortfall_to_2x_ns": {
+          "max": 53475.5,
+          "median": 5123.5,
+          "p95": 47486.0
+        }
+      },
+      "strict_2x_by_block": [
+        0,
+        0,
+        6
+      ]
+    }
+  },
+  "gpu": "RTX 5090",
+  "public_correctness": {
+    "nested": "9/9",
+    "stock": "9/9"
+  },
+  "scope": "engineering_diagnostic",
+  "torch_intraop": 4,
+  "units": "nanoseconds"
+}

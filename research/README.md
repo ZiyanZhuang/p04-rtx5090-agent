@@ -108,3 +108,7 @@
 [R52 · 真实矩阵编译物和设备时间](independent-r52/RESULTS.md) 将实际 Triton 缓存对象与 CUDA 活动绑定。K1024 的计算仍有明显回归，实际 tile、寄存器、共享内存和网格一致。
 
 [R51 · 独立矩阵 BK32 和 BK64](independent-r51/R3-RESULTS.md) 固定算术与搬运，仅改归约块。BK64 三个目标的 GPU 计算都更慢，保留 BK32。
+
+[R52 r3 · 矩阵实际编译物的 PTX](independent-r52/ptx-r3/RESULTS.md) 十二个活动窗均通过编译物和 ABI 校验。两个版本的静态 MMA 位置数为 64 与 128，动态执行次数和具体因果仍待隔离。
+
+[R53 · 窄卷积和小 LayerNorm 的 Torch 调用边界](independent-r53/report.md) 同一调用的 Torch 外层减 C++ 时间，中位分别为 4.287 和 4.570 微秒。大部分低于 2× 的调用离门槛仍比这整段残差更远。
