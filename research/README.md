@@ -116,3 +116,11 @@
 [v2.61 · 窄卷积单核实际回放](v261-dispatch-study/RESULTS.md) 入选窄卷积在两个合法形状均为 1 次发射，两个形状全部六轮端到端仍慢于 v2.58。
 
 [R55 · 同搬运的 Qwen 融合卷积与独立 R1](independent-r55/report.md) 相同输入和传输下，64×64 计算段约 11.328→3.616 µs，完整调用仍有顺序混杂。
+
+[R55 r2 · 同流换序](independent-r55/crossover-r2/report.md) 按流和种子抵消顺序后，独立核的完整调用领先 3–9 µs，GPU 计算快约 3 倍。
+
+[R56 · v2.41 和 v2.55](independent-r56/report.md) 与 [R58 · v2.41 和 v2.63](independent-r58/report.md) 使用同一困难面板的原四块分别核验算子族。两次匹配各自保留同轮参考。
+
+[R57 · 卷积作用域](independent-r57/scope-readback/REPORT.md) 原始生成入口的专用作用域无法完成严格证明，保留真实早停记录。
+
+[R59 · 独立 R1 的空间 tile](independent-r59/gpu-validation.md) 单项增加 BP32→64 后，16/16 个配对 kernel 都更慢，保留 BP32。

@@ -4,7 +4,7 @@
 
 [`agent/`](agent/) 展示已验证的 **v2.6** 基线源码。[版本归档](#版本归档) 列出后续的发布和实测结果。[阶段测量](measurements.md) 记录 64×64 窄输出卷积、小 LayerNorm 和搬运路径的实测。
 
-截至 v2.55，[v2.38 双卡预演](releases/v2.38/gpu-validation.md) 的完整独立代理均分最高，为 **98.155**。三次公开检查均为 9/9，其中两次每个公开性能形状都逐轮超过 2×。四轮独立压力均为 24/24，无参考变体外测 8/8、自测 13/13。 新面板上的 [三份冻结产物同卡对照](research/v233-v235-v238-matched-full.md) 显示 v2.38 的任务代理比 v2.35 高 0.014/90。
+v2.58 在本版四个独立压力块上均分 **99.549**。v2.55 两次现场生成的八块均分 **99.048**，其中六块超过 99。更难的固定 R47 同卡复验中，v2.55 和 v2.58 的任务分分别为 88.518/90 和 88.464/90。两类结果都保留，独立困难集的稳定 99 分门槛仍待验证。 [v2.58 双卡预演](releases/v2.58/gpu-validation.md) · [v2.55 换种子](releases/v2.55/independent-repeat.md) · [R47](research/independent-r47/report.md) · [复测分数上限](research/r47-paired-headroom/report.md)
 
 [卷积 launch 时间线](research/v233-conv-same-boundary/launch-timeline.md) 和 [小 LayerNorm 四线程复测](research/layernorm-v230-v232-controlled/omp4-validation.md) 记录固定搬运边界的阶段测量和热端到端计时。
 
@@ -91,6 +91,16 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 | [v2.57](releases/v2.57/) | 根据实测为现场生成的宽 LayerNorm 配对直传与锁页输入 |
 | [v2.58](releases/v2.58/) | 第二次整流水线优化明确窄 3×3 的实际单核分派 |
 | [v2.59](releases/v2.59/) | 固定通过配对的宽归一化输入与算术，对照输出锁页暂存 |
+| [v2.60](releases/v2.60/) | 允许合格的宽归一化搬运候选进入分族组合验证，[双卡实测](releases/v2.60/gpu-validation.md) |
+| [v2.61](releases/v2.61/) | 保存完整合格的第二次整流水线修订供回放，[核级实测](research/v261-dispatch-study/RESULTS.md) |
+| [v2.62](releases/v2.62/) | 将窄卷积单次融合指引提前至首轮整流水线修订，[双卡实测](releases/v2.62/gpu-validation.md) |
+| [v2.63](releases/v2.63/) | 开启定向矩阵现场生成和同次候选配对，[双卡实测](releases/v2.63/gpu-validation.md) |
+| [v2.64](releases/v2.64/) | 明确公开探针的 Python 输出格式，[双卡实测](releases/v2.64/gpu-validation.md) |
+| [v2.65](releases/v2.65/) | 宽归一化专用搬运限制到归一化组件排序，[双卡实测](releases/v2.65/gpu-validation.md) |
+| [v2.66](releases/v2.66/) | 给合格但较慢的矩阵候选选择一个实际用例作单设置修订 |
+| [v2.67](releases/v2.67/) | 已有完整候选时，为首个可选开发验证设置 90 秒预算 |
+| [v2.68](releases/v2.68/) | 公开探针独立参考计算使用各个操作数的 CPU 副本 |
+| [v2.69](releases/v2.69/) | 窄 3×3 TensorCore 首稿建议空间 tile32 |
 
 版本报告区分公开正确性、独立压力代理分、资源检查及无参考变体验证。测试面板与正式评测各有自己的结果。原创源码按 [MIT License](LICENSE) 发布。
 
