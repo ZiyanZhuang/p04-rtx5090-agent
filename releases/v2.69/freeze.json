@@ -1,0 +1,16 @@
+{
+  "base_agent_sha256": "9b05c4fe3b704db2198033caabf5e9238a7a927d0b2647027daefe3457f042cc",
+  "base_package_manifest_sha256": "ad2609120f6abfd224982ebdad35dd79cdd5d3c0c83d5b60ad97ca7e9d8c515e",
+  "base_source_zip_sha256": "3962062812314eea66cdaafda2e56f968072718edd42921fb101ec4a0baa7bf7",
+  "changed_members": [
+    "SHA256SUMS",
+    "agent.py"
+  ],
+  "code_sha256": {
+    "agent.py": "7fd970148297640762b704fa71bc3169683bc14e9e8284597ec453c6ae1180fb"
+  },
+  "delta_sha256": "7b671412e6bb567b0625417197025404118397812c46f15f4964e0683716156e",
+  "members": 11,
+  "package_manifest_sha256": "c52189eb5cf421f449bd548cfa65d25bd0fbcc4ffa6c8fd4231f70195bd80509",
+  "source_zip_sha256": "6fbc9f44fe934928db85218b603bbb1249c59276d21890236ae15428b11ed374"
+}
