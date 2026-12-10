@@ -112,3 +112,5 @@
 [R52 r3 · 矩阵实际编译物的 PTX](independent-r52/ptx-r3/RESULTS.md) 十二个活动窗均通过编译物和 ABI 校验。两个版本的静态 MMA 位置数为 64 与 128，动态执行次数和具体因果仍待隔离。
 
 [R53 · 窄卷积和小 LayerNorm 的 Torch 调用边界](independent-r53/report.md) 同一调用的 Torch 外层减 C++ 时间，中位分别为 4.287 和 4.570 微秒。大部分低于 2× 的调用离门槛仍比这整段残差更远。
+
+[v2.61 · 窄卷积单核实际回放](v261-dispatch-study/RESULTS.md) 入选窄卷积在两个合法形状均为 1 次发射，两个形状全部六轮端到端仍慢于 v2.58。
