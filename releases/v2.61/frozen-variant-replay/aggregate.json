@@ -1,0 +1,50 @@
+{
+  "course_submission": false,
+  "official_score": false,
+  "original": {
+    "agent_generated_probe": {
+      "passed": 16,
+      "total": 16
+    },
+    "agent_variant_elapsed_seconds": 168.351407,
+    "application_complete": false,
+    "model_elapsed_seconds_included_in_agent": 74.589,
+    "model_responses": 2,
+    "platform_state": "FAILED"
+  },
+  "provenance": {
+    "accepted_private_receipt_sha256": "57a8c26e1e856869e7753e5c7fd9068c927530ba504431b4a1cc5ac3092392cd",
+    "candidate_component_and_response_ledger_verified": true,
+    "observed_decision_file_hashed": true,
+    "original_terminal_has_decision_file_sha256": false
+  },
+  "replay": {
+    "application_complete": true,
+    "course_public_compatibility": {
+      "passed": 9,
+      "seconds": 2.205244,
+      "total": 9
+    },
+    "gpu": "RTX 5090",
+    "platform_execution_seconds": 33.0,
+    "platform_state": "SUCCEEDED",
+    "regenerated": false,
+    "stdout_tail_seconds_included_in_platform": 24,
+    "synthetic": {
+      "entry_counts": {
+        "forward_variant": [
+          4,
+          4
+        ],
+        "run_pipeline": [
+          4,
+          4
+        ]
+      },
+      "passed": 8,
+      "seconds": 1.965288,
+      "total": 8
+    }
+  },
+  "study": "v2.61 no-reference frozen variant replay"
+}
