@@ -1,0 +1,18 @@
+{
+  "accepted_run_identity_sha256": "93721ce180f97ea37d83564bad76e9b446af79412f4d4c3e2cfc6414099c3df1",
+  "application_complete": false,
+  "candidate_receipt_present": false,
+  "exact_rejection_enum": null,
+  "failure": {
+    "kind": "Rejected",
+    "stage": "inputs"
+  },
+  "gpu_child_receipt_present": false,
+  "historical_archive_evidence_sha256": "9b8180fc2dd8c3331dd6a91273563606ba6eb2f14db4eb145ef5ddbbe18ae75b",
+  "official_score": false,
+  "official_submission": false,
+  "state": "FAILED",
+  "verified_public_checks": null,
+  "verified_timing_cells": 0,
+  "worker_wall_seconds": 28.0
+}
