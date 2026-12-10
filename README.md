@@ -4,7 +4,7 @@
 
 [`agent/`](agent/) 展示已验证的 **v2.6** 基线源码。[版本归档](#版本归档) 列出后续的发布和实测结果。[阶段测量](measurements.md) 记录 64×64 窄输出卷积、小 LayerNorm 和搬运路径的实测。
 
-截至 v2.46，[v2.33 双卡预演](releases/v2.33/gpu-validation.md) 的完整独立代理均分最高，为 **97.952**。三次公开检查均为 9/9，四轮独立压力均为 24/24，无参考变体外测 8/8、自测 15/15。
+截至 v2.47，[v2.33 双卡预演](releases/v2.33/gpu-validation.md) 的完整独立代理均分最高，为 **97.952**。三次公开检查均为 9/9，四轮独立压力均为 24/24，无参考变体外测 8/8、自测 15/15。
 
 [卷积 launch 时间线](research/v233-conv-same-boundary/launch-timeline.md) 和 [小 LayerNorm 四线程复测](research/layernorm-v230-v232-controlled/omp4-validation.md) 记录固定搬运边界的阶段测量和热端到端计时。
 
@@ -78,5 +78,6 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 | [v2.44](releases/v2.44/) | 直接 3×3 编译修订接收精简的 Triton 底层诊断 |
 | [v2.45](releases/v2.45/) | 直接 3×3 语法修订说明 constexpr 声明位置 |
 | [v2.46](releases/v2.46/) | 无参考探针遇到反射拒绝时列出真实接口调用形式 |
+| [v2.47](releases/v2.47/) | 在合格慢 3×3 修订中减少同一次调用的重复 stride 查询 |
 
 版本报告区分公开正确性、独立压力代理分、资源检查及无参考变体验证。测试面板与正式评测各有自己的结果。原创源码按 [MIT License](LICENSE) 发布。
