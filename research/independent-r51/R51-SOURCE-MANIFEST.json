@@ -1,0 +1,24 @@
+{
+  "baseline_sha256": "efaf246f58e1e6863aeff48ae637d98411b10c6fce4897409f596b87f8923fcf",
+  "bytes": 35745,
+  "counterfactual_sha256": "014c825cf579fd710570e0dec9b623c499def0802ec73b347033ccb056501b04",
+  "members": {
+    "independent-r51/PLAN.md": "75d431e2fc978dd0def3c99080e85709c3af31fd651ebc0d618a65ad30a91b26",
+    "independent-r51/R51-OFFLINE.json": "856aa62f64b4ab6798f06b648ffdf20378405d1e4cdf9f727a28a53e98d4dee2",
+    "independent-r51/activities.py": "8a6eaf6646a969ee2b6c5409c7633dc527dcdddb36b4e5aa12131dc3213efebe",
+    "independent-r51/audit.py": "9f9d150f52ae8a518a9cb232dfef9530735addba43abd4c64196bf578b297d0d",
+    "independent-r51/experiment.py": "63ec9e807d517e7bb38e755498de6faad9571cbed0f5201a60f2adcf211c8c41",
+    "independent-r51/focus_child.py": "1c9578fe7b93ca4377c929d7fd2492bfa2cc035fcdf0f4f84e34f77463240173",
+    "independent-r51/followup_clock.py": "1f2dfbd59ff9eb891dc9d18d28ae77e51d4566480480141b7dfdd8009774ab0f",
+    "independent-r51/paired.py": "a152031d8568513e846dc3566fe5d4186abd318c2bb766545451a238936120fc",
+    "independent-r51/protocol.py": "32c77c14c47a33dfc90b68a20580d212e2cb3d02697cb77f83936171b9c96b72",
+    "independent-r51/provenance.py": "f11af74018c7f234b77c54c42019834a96039c6db29cfccc7de38567125fc38f",
+    "independent-r51/replay.py": "039f3110dba94d56433e68e5e3fd632d3d4a46f76dbf8ae8b4f7d27dbf448304",
+    "independent-r51/trace_summary.py": "b9a6a2e89ba41fec100698ae458373c282a7b9f29fd14491b185c68887ec10f5",
+    "independent-r51/worker.py": "241f7798d477105bdc28ec9dc1972a44eae7492283907ec83867e95591220f13",
+    "independent/submission.py": "efaf246f58e1e6863aeff48ae637d98411b10c6fce4897409f596b87f8923fcf"
+  },
+  "name": "R51-evaluator-source.zip",
+  "offline_sha256": "856aa62f64b4ab6798f06b648ffdf20378405d1e4cdf9f727a28a53e98d4dee2",
+  "sha256": "df60d6b0d6c4aa7a7e8162ecd31f054d93c021618abf405b37affd63c2a13005"
+}

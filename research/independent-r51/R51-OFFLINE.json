@@ -1,0 +1,522 @@
+{
+  "baseline_sha256": "efaf246f58e1e6863aeff48ae637d98411b10c6fce4897409f596b87f8923fcf",
+  "counterfactual_sha256": "014c825cf579fd710570e0dec9b623c499def0802ec73b347033ccb056501b04",
+  "cpu_oracle": {
+    "cuda_initialized": false,
+    "records": [
+      {
+        "arms": {
+          "A": {
+            "max_abs": 0.0078125,
+            "relative_l2": 1.441827043890953e-05,
+            "within_tolerance": true
+          },
+          "B": {
+            "max_abs": 0.0078125,
+            "relative_l2": 1.441670065105427e-05,
+            "within_tolerance": true
+          }
+        },
+        "cross_arm_bf16_bitwise": false,
+        "id": "low-n-k128",
+        "index": 0,
+        "same_live_storage": false
+      },
+      {
+        "arms": {
+          "A": {
+            "max_abs": 0.001953125,
+            "relative_l2": 4.51424148195656e-06,
+            "within_tolerance": true
+          },
+          "B": {
+            "max_abs": 0.001953125,
+            "relative_l2": 5.728955329686869e-06,
+            "within_tolerance": true
+          }
+        },
+        "cross_arm_bf16_bitwise": false,
+        "id": "low-n-k128",
+        "index": 1,
+        "same_live_storage": true
+      },
+      {
+        "arms": {
+          "A": {
+            "max_abs": 0.0078125,
+            "relative_l2": 2.043377753579989e-05,
+            "within_tolerance": true
+          },
+          "B": {
+            "max_abs": 0.0078125,
+            "relative_l2": 2.4206743546528742e-05,
+            "within_tolerance": true
+          }
+        },
+        "cross_arm_bf16_bitwise": false,
+        "id": "low-n-k256",
+        "index": 0,
+        "same_live_storage": false
+      },
+      {
+        "arms": {
+          "A": {
+            "max_abs": 0.015625,
+            "relative_l2": 3.05550784105435e-05,
+            "within_tolerance": true
+          },
+          "B": {
+            "max_abs": 0.015625,
+            "relative_l2": 2.9657307095476426e-05,
+            "within_tolerance": true
+          }
+        },
+        "cross_arm_bf16_bitwise": false,
+        "id": "low-n-k256",
+        "index": 1,
+        "same_live_storage": true
+      },
+      {
+        "arms": {
+          "A": {
+            "max_abs": 0.001953125,
+            "relative_l2": 6.290559667831985e-06,
+            "within_tolerance": true
+          },
+          "B": {
+            "max_abs": 0.0078125,
+            "relative_l2": 1.5677724150009453e-05,
+            "within_tolerance": true
+          }
+        },
+        "cross_arm_bf16_bitwise": false,
+        "id": "low-n-k1024",
+        "index": 0,
+        "same_live_storage": false
+      },
+      {
+        "arms": {
+          "A": {
+            "max_abs": 0.001953125,
+            "relative_l2": 6.456822575273691e-06,
+            "within_tolerance": true
+          },
+          "B": {
+            "max_abs": 0.00390625,
+            "relative_l2": 9.473782483837567e-06,
+            "within_tolerance": true
+          }
+        },
+        "cross_arm_bf16_bitwise": false,
+        "id": "low-n-k1024",
+        "index": 1,
+        "same_live_storage": true
+      },
+      {
+        "arms": {
+          "A": {
+            "max_abs": 0.015625,
+            "relative_l2": 3.4824297472368926e-05,
+            "within_tolerance": true
+          },
+          "B": {
+            "max_abs": 0.015625,
+            "relative_l2": 3.4824297472368926e-05,
+            "within_tolerance": true
+          }
+        },
+        "cross_arm_bf16_bitwise": true,
+        "id": "outside-n512-k1024",
+        "index": 0,
+        "same_live_storage": false
+      },
+      {
+        "arms": {
+          "A": {
+            "max_abs": 0.015625,
+            "relative_l2": 2.6517031074035913e-05,
+            "within_tolerance": true
+          },
+          "B": {
+            "max_abs": 0.015625,
+            "relative_l2": 2.6517031074035913e-05,
+            "within_tolerance": true
+          }
+        },
+        "cross_arm_bf16_bitwise": true,
+        "id": "outside-n512-k1024",
+        "index": 1,
+        "same_live_storage": true
+      }
+    ],
+    "torch": "2.9.1+cpu"
+  },
+  "disjoint_panel_sha256": {
+    "course_public": "0c5382046b2d4eb9b0c8739bd22715c05e9d1b0d1b97469e568b28cdb3bf315d",
+    "r47": "8f0494da1811833c5d6ae849de85e795d869a8c40cf6352bf3443980c79ff59c",
+    "r48": "e4ecdf30c0067c98ffebc2ebebbce33034bcc75f0db5cdc55158a2345d44469b"
+  },
+  "gpu_performance_measured": false,
+  "official_score": false,
+  "offline": {
+    "cases": {
+      "low-n-k1024": {
+        "A": {
+          "cluster": [
+            1,
+            1,
+            1
+          ],
+          "compiled": true,
+          "cubin_sha256": "ea003800667c820c542080e2a6344d21e213e8711dfdaac145f2a112da64ba49",
+          "geometry": {
+            "constants": {
+              "BK": 32,
+              "BM": 32,
+              "BN": 64,
+              "K": 1024,
+              "M": 1363,
+              "N": 256
+            },
+            "grid": [
+              43,
+              4,
+              1
+            ],
+            "input_bytes": 2791424,
+            "output_bytes": 697856,
+            "reduction_blocks": 32
+          },
+          "mma_instructions": [
+            "mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32"
+          ],
+          "num_stages": 3,
+          "num_warps": 4,
+          "ptx_pointer_parameter_count": 6,
+          "ptx_sha256": "8c7ee9d258e58564c37e3ecb1333d18dedaf3b9f096ea719ffb1b7fb416350a9",
+          "resources": {
+            "dynamic_shared_bytes": 12288,
+            "local_bytes": 0,
+            "registers_per_thread": 48,
+            "spill_load_bytes": 0,
+            "spill_store_bytes": 0,
+            "stack_bytes": 0,
+            "static_shared_bytes": 1024
+          }
+        },
+        "B": {
+          "cluster": [
+            1,
+            1,
+            1
+          ],
+          "compiled": true,
+          "cubin_sha256": "f80880bcf3751c20230ec8e1c9bdf0fc5fee93e12272514b9cffd05aeb23bbd7",
+          "geometry": {
+            "constants": {
+              "BK": 64,
+              "BM": 32,
+              "BN": 64,
+              "K": 1024,
+              "M": 1363,
+              "N": 256
+            },
+            "grid": [
+              43,
+              4,
+              1
+            ],
+            "input_bytes": 2791424,
+            "output_bytes": 697856,
+            "reduction_blocks": 16
+          },
+          "mma_instructions": [
+            "mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32"
+          ],
+          "num_stages": 3,
+          "num_warps": 4,
+          "ptx_pointer_parameter_count": 6,
+          "ptx_sha256": "a7162d2fe0c376a71b38744c152338e824be33613a3728a3360ecd0c1d783b69",
+          "resources": {
+            "dynamic_shared_bytes": 24576,
+            "local_bytes": 0,
+            "registers_per_thread": 62,
+            "spill_load_bytes": 0,
+            "spill_store_bytes": 0,
+            "stack_bytes": 0,
+            "static_shared_bytes": 1024
+          }
+        }
+      },
+      "low-n-k128": {
+        "A": {
+          "cluster": [
+            1,
+            1,
+            1
+          ],
+          "compiled": true,
+          "cubin_sha256": "f60833223faf3dd12e9e2985f46bb5754ef06cf120b0e04dde8463fadf9ba4d1",
+          "geometry": {
+            "constants": {
+              "BK": 32,
+              "BM": 32,
+              "BN": 64,
+              "K": 128,
+              "M": 1363,
+              "N": 256
+            },
+            "grid": [
+              43,
+              4,
+              1
+            ],
+            "input_bytes": 348928,
+            "output_bytes": 697856,
+            "reduction_blocks": 4
+          },
+          "mma_instructions": [
+            "mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32"
+          ],
+          "num_stages": 3,
+          "num_warps": 4,
+          "ptx_pointer_parameter_count": 6,
+          "ptx_sha256": "11481656cd7524f0295c988db7a304a2eee98c29af334a142bc0c39fb9cb36bc",
+          "resources": {
+            "dynamic_shared_bytes": 12288,
+            "local_bytes": 0,
+            "registers_per_thread": 56,
+            "spill_load_bytes": 0,
+            "spill_store_bytes": 0,
+            "stack_bytes": 0,
+            "static_shared_bytes": 1024
+          }
+        },
+        "B": {
+          "cluster": [
+            1,
+            1,
+            1
+          ],
+          "compiled": true,
+          "cubin_sha256": "a49e97bf44004f7694426cb032e08bb5bb35930b8c5d9f504b8791a9f6210dae",
+          "geometry": {
+            "constants": {
+              "BK": 64,
+              "BM": 32,
+              "BN": 64,
+              "K": 128,
+              "M": 1363,
+              "N": 256
+            },
+            "grid": [
+              43,
+              4,
+              1
+            ],
+            "input_bytes": 348928,
+            "output_bytes": 697856,
+            "reduction_blocks": 2
+          },
+          "mma_instructions": [
+            "mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32"
+          ],
+          "num_stages": 3,
+          "num_warps": 4,
+          "ptx_pointer_parameter_count": 6,
+          "ptx_sha256": "66f08c02c215c231964151556980cd20b07a5a2196aa7888778966bcc053b08c",
+          "resources": {
+            "dynamic_shared_bytes": 24576,
+            "local_bytes": 0,
+            "registers_per_thread": 62,
+            "spill_load_bytes": 0,
+            "spill_store_bytes": 0,
+            "stack_bytes": 0,
+            "static_shared_bytes": 1024
+          }
+        }
+      },
+      "low-n-k256": {
+        "A": {
+          "cluster": [
+            1,
+            1,
+            1
+          ],
+          "compiled": true,
+          "cubin_sha256": "2582c64752080c2d3883067e4c927e91a3776527b3d606493279b5ebdcf9691b",
+          "geometry": {
+            "constants": {
+              "BK": 32,
+              "BM": 32,
+              "BN": 64,
+              "K": 256,
+              "M": 1363,
+              "N": 256
+            },
+            "grid": [
+              43,
+              4,
+              1
+            ],
+            "input_bytes": 697856,
+            "output_bytes": 697856,
+            "reduction_blocks": 8
+          },
+          "mma_instructions": [
+            "mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32"
+          ],
+          "num_stages": 3,
+          "num_warps": 4,
+          "ptx_pointer_parameter_count": 6,
+          "ptx_sha256": "b7935658b172417a80d073464e9353220980690bd6be971427217b118bfac014",
+          "resources": {
+            "dynamic_shared_bytes": 12288,
+            "local_bytes": 0,
+            "registers_per_thread": 56,
+            "spill_load_bytes": 0,
+            "spill_store_bytes": 0,
+            "stack_bytes": 0,
+            "static_shared_bytes": 1024
+          }
+        },
+        "B": {
+          "cluster": [
+            1,
+            1,
+            1
+          ],
+          "compiled": true,
+          "cubin_sha256": "4d13098e8fa5185666199a4979c9ad0b2c93b170ff63ee10f58c8c9aadb6e5b2",
+          "geometry": {
+            "constants": {
+              "BK": 64,
+              "BM": 32,
+              "BN": 64,
+              "K": 256,
+              "M": 1363,
+              "N": 256
+            },
+            "grid": [
+              43,
+              4,
+              1
+            ],
+            "input_bytes": 697856,
+            "output_bytes": 697856,
+            "reduction_blocks": 4
+          },
+          "mma_instructions": [
+            "mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32"
+          ],
+          "num_stages": 3,
+          "num_warps": 4,
+          "ptx_pointer_parameter_count": 6,
+          "ptx_sha256": "e785feae61321673037dddcc4748593ca66d421663df26f964c46c4a6f521790",
+          "resources": {
+            "dynamic_shared_bytes": 24576,
+            "local_bytes": 0,
+            "registers_per_thread": 64,
+            "spill_load_bytes": 0,
+            "spill_store_bytes": 0,
+            "stack_bytes": 0,
+            "static_shared_bytes": 1024
+          }
+        }
+      },
+      "outside-n512-k1024": {
+        "A": {
+          "cluster": [
+            1,
+            1,
+            1
+          ],
+          "compiled": true,
+          "cubin_sha256": "709f551fa1fcd2cf05cb93861f4d6ef1d833dc0a416205fda5e050b0b0bbabb0",
+          "geometry": {
+            "constants": {
+              "BK": 32,
+              "BM": 32,
+              "BN": 64,
+              "K": 1024,
+              "M": 1363,
+              "N": 512
+            },
+            "grid": [
+              43,
+              8,
+              1
+            ],
+            "input_bytes": 2791424,
+            "output_bytes": 1395712,
+            "reduction_blocks": 32
+          },
+          "mma_instructions": [
+            "mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32"
+          ],
+          "num_stages": 3,
+          "num_warps": 4,
+          "ptx_pointer_parameter_count": 6,
+          "ptx_sha256": "0bd873907923394a9301223f1909937108d49cf1e3c76ef054620abf32d0ef97",
+          "resources": {
+            "dynamic_shared_bytes": 12288,
+            "local_bytes": 0,
+            "registers_per_thread": 48,
+            "spill_load_bytes": 0,
+            "spill_store_bytes": 0,
+            "stack_bytes": 0,
+            "static_shared_bytes": 1024
+          }
+        },
+        "B": {
+          "cluster": [
+            1,
+            1,
+            1
+          ],
+          "compiled": true,
+          "cubin_sha256": "709f551fa1fcd2cf05cb93861f4d6ef1d833dc0a416205fda5e050b0b0bbabb0",
+          "geometry": {
+            "constants": {
+              "BK": 32,
+              "BM": 32,
+              "BN": 64,
+              "K": 1024,
+              "M": 1363,
+              "N": 512
+            },
+            "grid": [
+              43,
+              8,
+              1
+            ],
+            "input_bytes": 2791424,
+            "output_bytes": 1395712,
+            "reduction_blocks": 32
+          },
+          "mma_instructions": [
+            "mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32"
+          ],
+          "num_stages": 3,
+          "num_warps": 4,
+          "ptx_pointer_parameter_count": 6,
+          "ptx_sha256": "0bd873907923394a9301223f1909937108d49cf1e3c76ef054620abf32d0ef97",
+          "resources": {
+            "dynamic_shared_bytes": 12288,
+            "local_bytes": 0,
+            "registers_per_thread": 48,
+            "spill_load_bytes": 0,
+            "spill_store_bytes": 0,
+            "stack_bytes": 0,
+            "static_shared_bytes": 1024
+          },
+          "same_launch_reuses_A_compile": true
+        }
+      }
+    },
+    "cuda_initialized": false,
+    "target": "sm120",
+    "torch": "2.9.1+cpu",
+    "triton": "3.5.1"
+  }
+}

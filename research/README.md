@@ -106,3 +106,5 @@
 [v2.60 宽 LayerNorm 组合验收](../releases/v2.60/wide-selection/v260-report.md) 锁页出站候选通过归一化家族准入并参加整条组合验证，最终仍保留原路线。
 
 [R52 · 真实矩阵编译物和设备时间](independent-r52/RESULTS.md) 将实际 Triton 缓存对象与 CUDA 活动绑定。K1024 的计算仍有明显回归，实际 tile、寄存器、共享内存和网格一致。
+
+[R51 · 独立矩阵 BK32 和 BK64](independent-r51/R3-RESULTS.md) 固定算术与搬运，仅改归约块。BK64 三个目标的 GPU 计算都更慢，保留 BK32。

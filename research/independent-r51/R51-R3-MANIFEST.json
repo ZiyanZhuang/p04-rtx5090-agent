@@ -1,0 +1,55 @@
+{
+  "authenticated_runtime_sources": {
+    "independent-r51/activities.py": "8a6eaf6646a969ee2b6c5409c7633dc527dcdddb36b4e5aa12131dc3213efebe",
+    "independent-r51/allocator_r3.py": "9c49948c707c523e71b9fbeefcf11f0683161587f3e4daa45fbe72cf0f919878",
+    "independent-r51/diagnose_r51.py": "c893e2f1b0b0be8e2175660fd96f2bf1cdd86e053a27f50427247e599ddb6f34",
+    "independent-r51/experiment.py": "63ec9e807d517e7bb38e755498de6faad9571cbed0f5201a60f2adcf211c8c41",
+    "independent-r51/focus_child.py": "1c9578fe7b93ca4377c929d7fd2492bfa2cc035fcdf0f4f84e34f77463240173",
+    "independent-r51/followup_clock.py": "1f2dfbd59ff9eb891dc9d18d28ae77e51d4566480480141b7dfdd8009774ab0f",
+    "independent-r51/protocol.py": "32c77c14c47a33dfc90b68a20580d212e2cb3d02697cb77f83936171b9c96b72",
+    "independent-r51/provenance.py": "f11af74018c7f234b77c54c42019834a96039c6db29cfccc7de38567125fc38f",
+    "independent-r51/replay.py": "bd4c87187c20b1de255d84eeba895d009813a6d23589c6df4fb4357cb446a145",
+    "independent-r51/trace_summary.py": "b9a6a2e89ba41fec100698ae458373c282a7b9f29fd14491b185c68887ec10f5",
+    "independent-r51/worker.py": "409863b57df5e10f4c36ecfb601263f3c23218706709d1f52b433626447d0e8b",
+    "independent/submission.py": "efaf246f58e1e6863aeff48ae637d98411b10c6fce4897409f596b87f8923fcf",
+    "root/entry.py": "018c612251e71d7394491a465d683a8ce9f7cbcf12710eb04436834ecb91a4c7",
+    "root/launch_helpers.py": "5807472aae9676aebee364b70669ae1c45b365294fc91fbcff1d99cda97bc14b",
+    "root/wire.py": "e121ae8b0086eab785224a9b3e0c75cb80da445b98eed1c48f8f1835f335fec4"
+  },
+  "base": {
+    "R51-evaluator-source.zip": "df60d6b0d6c4aa7a7e8162ecd31f054d93c021618abf405b37affd63c2a13005"
+  },
+  "evidence_sha256": {
+    "R51-INITIAL-aggregate.json": "bbd0c9b6654429d89995460ddea65a281d118a95dca139845bbdaa6f3f74df66",
+    "R51-R2-PARTIAL-aggregate.json": "6d2723990aa1148f70aeb611f082679b100402fc96f959c26330c19a5f195f93",
+    "launch-plan-r3.local.json": "b6418c1c9f5c169704089f16474eadce3a676eab2d9dc8118ba160079b689430",
+    "r51-r3-launch.local.json": "fac7a404a8757eb0e90f53bc39ee139dd3aeb79a58a03306ff93e28ca962f3f1",
+    "r51-r3-platform.local.json": "7550e2e7b92d505ed2359d843a69c3cff74a172ab9d4779096a3d31be2b63a4e",
+    "r51-r3-result.local.json": "7df4e653f0afba12e38cc8bedd910feec5faf63209d2fec5caca38426e1e1d2e",
+    "r51-r3.live.local.log": "19d16ddb1897a35f80d1dbf99a57f629cd6371acda9337041ed1a38d6f7c09ca"
+  },
+  "members": {
+    "independent-r51/R2-DIAGNOSTICS.md": "775a36fa458f3d92fd0b632d24f629949645d5975ddce51627268bc43278faa8",
+    "independent-r51/R3-ALLOCATOR-BOUNDARY.md": "627bb69c17c2a4cec9d72a3fbe549f7264423ad04ed3cbb86eb119d0ea9bc0a3",
+    "independent-r51/R3-PORTABLE.md": "7ff77bcc3e87da35b5ac37863f19b10952da6ec162df1629559bfc8ec3cbcbdd",
+    "independent-r51/R3-RESULTS.md": "5cedfab7f5c3c495e00be2eab3a6ab9e364655c1c0b1466970db7f33a7393bfd",
+    "independent-r51/R51-INITIAL-aggregate.json": "bbd0c9b6654429d89995460ddea65a281d118a95dca139845bbdaa6f3f74df66",
+    "independent-r51/R51-R2-PARTIAL-aggregate.json": "6d2723990aa1148f70aeb611f082679b100402fc96f959c26330c19a5f195f93",
+    "independent-r51/R51-R3-aggregate.json": "3700827227c0469c50304ecb5e80cb68a1103320a44756f98c577cc9f52718eb",
+    "independent-r51/allocator_r3.py": "9c49948c707c523e71b9fbeefcf11f0683161587f3e4daa45fbe72cf0f919878",
+    "independent-r51/diagnose_r51.py": "c893e2f1b0b0be8e2175660fd96f2bf1cdd86e053a27f50427247e599ddb6f34",
+    "independent-r51/replay.py": "bd4c87187c20b1de255d84eeba895d009813a6d23589c6df4fb4357cb446a145",
+    "independent-r51/worker.py": "409863b57df5e10f4c36ecfb601263f3c23218706709d1f52b433626447d0e8b"
+  },
+  "output": {
+    "R51-R3-aggregate.json": "3700827227c0469c50304ecb5e80cb68a1103320a44756f98c577cc9f52718eb",
+    "R51-r3-increment.zip": "4119f26bc4ba365e2a19ecf4d1db8ad1b89ffc66836dd6d912f3cf1df187702c"
+  },
+  "public_inputs": {
+    "paired.py": "a152031d8568513e846dc3566fe5d4186abd318c2bb766545451a238936120fc",
+    "public/cases.json": "0c5382046b2d4eb9b0c8739bd22715c05e9d1b0d1b97469e568b28cdb3bf315d",
+    "public/check.py": "f69f9feba1cd7ae343b328dd51818b330df9c4f0745b2b7d9f98c07669ddde44",
+    "public/reference.py": "605f7461892d3b67081f91685ae2fd48095f61b33a23ca5bbcfc6676f7f28b4e"
+  },
+  "schema": "r51-r3-portable-provenance-v1"
+}

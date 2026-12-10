@@ -1,0 +1,367 @@
+{
+  "application_failure": {
+    "stage": "isolated_child_partial",
+    "status": 1,
+    "stderr": {
+      "bytes": 866,
+      "classification": "unclassified",
+      "full_prefix": true,
+      "prefix_sha256": "d5ff7eb6867d2df5c07eaad08837a56fea7eb594be0b8807c27d0625a6d8c6e5"
+    }
+  },
+  "cupti_windows_collected": 0,
+  "first_missing_state": "low-n-k1024",
+  "initial_application_receipt_sha256": "60e7761686d28687ffc5a026058cbb8909ec2b653cf5139c8530054f30413a23",
+  "last_completed_state": "low-n-k256",
+  "platform": {
+    "complete_time": "2026-12-10T06:29:55Z",
+    "start_time": "2026-12-10T06:29:00Z",
+    "state": "FAILED"
+  },
+  "report": {
+    "cases": [
+      {
+        "id": "low-n-k128",
+        "state": [
+          {
+            "arms": {
+              "A": {
+                "kernel": {
+                  "block": [
+                    128,
+                    1,
+                    1
+                  ],
+                  "constants": {
+                    "BK": 32,
+                    "BM": 32,
+                    "BN": 64,
+                    "K": 128,
+                    "M": 1363,
+                    "N": 256
+                  },
+                  "cubin_sha256": "aa04be88643626c101655a9d1d523e361e2a8770a9902e16ca9bd5f411f9711b",
+                  "grid": [
+                    43,
+                    4,
+                    1
+                  ],
+                  "num_stages": 3,
+                  "ptx_sha256": "ca412bd2473920af4252fa15864e6cbf61aaaf11ad9b303e6ad1d0c004e5603a",
+                  "regs_per_thread": 60,
+                  "shared_bytes": 12288,
+                  "spills": 0
+                },
+                "memory": {
+                  "gpu_delta_peak_bytes": 1047040,
+                  "host_allocated_peak_bytes": 1,
+                  "host_reserved_peak_bytes": 1
+                }
+              },
+              "B": {
+                "kernel": {
+                  "block": [
+                    128,
+                    1,
+                    1
+                  ],
+                  "constants": {
+                    "BK": 64,
+                    "BM": 32,
+                    "BN": 64,
+                    "K": 128,
+                    "M": 1363,
+                    "N": 256
+                  },
+                  "cubin_sha256": "3b4b71f06aa5ef7e642af5ee42e2e13dcc58fffa303a870cff44de21fc623cac",
+                  "grid": [
+                    43,
+                    4,
+                    1
+                  ],
+                  "num_stages": 3,
+                  "ptx_sha256": "0bda9893e3dbfa7b7a7e19a31a2624da8c7ee4f291424804d3d644d908fb3193",
+                  "regs_per_thread": 64,
+                  "shared_bytes": 24576,
+                  "spills": 0
+                },
+                "memory": {
+                  "gpu_delta_peak_bytes": 1047040,
+                  "host_allocated_peak_bytes": 1,
+                  "host_reserved_peak_bytes": 1
+                }
+              }
+            },
+            "cross_arm_bitwise": true,
+            "cross_arm_max_absolute": 0.0,
+            "fresh_cpu_outputs": true,
+            "refreshed_live_storage": false,
+            "stream": "default",
+            "within_reference_tolerance": true
+          },
+          {
+            "arms": {
+              "A": {
+                "kernel": {
+                  "block": [
+                    128,
+                    1,
+                    1
+                  ],
+                  "constants": {
+                    "BK": 32,
+                    "BM": 32,
+                    "BN": 64,
+                    "K": 128,
+                    "M": 1363,
+                    "N": 256
+                  },
+                  "cubin_sha256": "aa04be88643626c101655a9d1d523e361e2a8770a9902e16ca9bd5f411f9711b",
+                  "grid": [
+                    43,
+                    4,
+                    1
+                  ],
+                  "num_stages": 3,
+                  "ptx_sha256": "ca412bd2473920af4252fa15864e6cbf61aaaf11ad9b303e6ad1d0c004e5603a",
+                  "regs_per_thread": 60,
+                  "shared_bytes": 12288,
+                  "spills": 0
+                },
+                "memory": {
+                  "gpu_delta_peak_bytes": 1047040,
+                  "host_allocated_peak_bytes": 1,
+                  "host_reserved_peak_bytes": 1
+                }
+              },
+              "B": {
+                "kernel": {
+                  "block": [
+                    128,
+                    1,
+                    1
+                  ],
+                  "constants": {
+                    "BK": 64,
+                    "BM": 32,
+                    "BN": 64,
+                    "K": 128,
+                    "M": 1363,
+                    "N": 256
+                  },
+                  "cubin_sha256": "3b4b71f06aa5ef7e642af5ee42e2e13dcc58fffa303a870cff44de21fc623cac",
+                  "grid": [
+                    43,
+                    4,
+                    1
+                  ],
+                  "num_stages": 3,
+                  "ptx_sha256": "0bda9893e3dbfa7b7a7e19a31a2624da8c7ee4f291424804d3d644d908fb3193",
+                  "regs_per_thread": 64,
+                  "shared_bytes": 24576,
+                  "spills": 0
+                },
+                "memory": {
+                  "gpu_delta_peak_bytes": 1047040,
+                  "host_allocated_peak_bytes": 1,
+                  "host_reserved_peak_bytes": 1
+                }
+              }
+            },
+            "cross_arm_bitwise": true,
+            "cross_arm_max_absolute": 0.0,
+            "fresh_cpu_outputs": true,
+            "refreshed_live_storage": true,
+            "stream": "alternate",
+            "within_reference_tolerance": true
+          }
+        ]
+      },
+      {
+        "id": "low-n-k256",
+        "state": [
+          {
+            "arms": {
+              "A": {
+                "kernel": {
+                  "block": [
+                    128,
+                    1,
+                    1
+                  ],
+                  "constants": {
+                    "BK": 32,
+                    "BM": 32,
+                    "BN": 64,
+                    "K": 256,
+                    "M": 1363,
+                    "N": 256
+                  },
+                  "cubin_sha256": "7f836da5693c00306793bccaff7003f20d8d3c74465d5bd393e2a7081e35bc3e",
+                  "grid": [
+                    43,
+                    4,
+                    1
+                  ],
+                  "num_stages": 3,
+                  "ptx_sha256": "cb76837d5d95e18c66776de497d56b0d35287ee38d39e7fd2d8746775d15b888",
+                  "regs_per_thread": 60,
+                  "shared_bytes": 12288,
+                  "spills": 0
+                },
+                "memory": {
+                  "gpu_delta_peak_bytes": 1395712,
+                  "host_allocated_peak_bytes": 1,
+                  "host_reserved_peak_bytes": 1
+                }
+              },
+              "B": {
+                "kernel": {
+                  "block": [
+                    128,
+                    1,
+                    1
+                  ],
+                  "constants": {
+                    "BK": 64,
+                    "BM": 32,
+                    "BN": 64,
+                    "K": 256,
+                    "M": 1363,
+                    "N": 256
+                  },
+                  "cubin_sha256": "cf8a5af35dfc598458286657b1a07dc827d2da198a47b9b0590129468867b66a",
+                  "grid": [
+                    43,
+                    4,
+                    1
+                  ],
+                  "num_stages": 3,
+                  "ptx_sha256": "4365e447c9502f70ad16efe02517e2a41fde076833a3aaf8e84ff2220769a314",
+                  "regs_per_thread": 66,
+                  "shared_bytes": 24576,
+                  "spills": 0
+                },
+                "memory": {
+                  "gpu_delta_peak_bytes": 1395712,
+                  "host_allocated_peak_bytes": 1,
+                  "host_reserved_peak_bytes": 1
+                }
+              }
+            },
+            "cross_arm_bitwise": true,
+            "cross_arm_max_absolute": 0.0,
+            "fresh_cpu_outputs": true,
+            "refreshed_live_storage": false,
+            "stream": "default",
+            "within_reference_tolerance": true
+          },
+          {
+            "arms": {
+              "A": {
+                "kernel": {
+                  "block": [
+                    128,
+                    1,
+                    1
+                  ],
+                  "constants": {
+                    "BK": 32,
+                    "BM": 32,
+                    "BN": 64,
+                    "K": 256,
+                    "M": 1363,
+                    "N": 256
+                  },
+                  "cubin_sha256": "7f836da5693c00306793bccaff7003f20d8d3c74465d5bd393e2a7081e35bc3e",
+                  "grid": [
+                    43,
+                    4,
+                    1
+                  ],
+                  "num_stages": 3,
+                  "ptx_sha256": "cb76837d5d95e18c66776de497d56b0d35287ee38d39e7fd2d8746775d15b888",
+                  "regs_per_thread": 60,
+                  "shared_bytes": 12288,
+                  "spills": 0
+                },
+                "memory": {
+                  "gpu_delta_peak_bytes": 1395712,
+                  "host_allocated_peak_bytes": 1,
+                  "host_reserved_peak_bytes": 1
+                }
+              },
+              "B": {
+                "kernel": {
+                  "block": [
+                    128,
+                    1,
+                    1
+                  ],
+                  "constants": {
+                    "BK": 64,
+                    "BM": 32,
+                    "BN": 64,
+                    "K": 256,
+                    "M": 1363,
+                    "N": 256
+                  },
+                  "cubin_sha256": "cf8a5af35dfc598458286657b1a07dc827d2da198a47b9b0590129468867b66a",
+                  "grid": [
+                    43,
+                    4,
+                    1
+                  ],
+                  "num_stages": 3,
+                  "ptx_sha256": "4365e447c9502f70ad16efe02517e2a41fde076833a3aaf8e84ff2220769a314",
+                  "regs_per_thread": 66,
+                  "shared_bytes": 24576,
+                  "spills": 0
+                },
+                "memory": {
+                  "gpu_delta_peak_bytes": 1395712,
+                  "host_allocated_peak_bytes": 1,
+                  "host_reserved_peak_bytes": 1
+                }
+              }
+            },
+            "cross_arm_bitwise": true,
+            "cross_arm_max_absolute": 0.0,
+            "fresh_cpu_outputs": true,
+            "refreshed_live_storage": true,
+            "stream": "alternate",
+            "within_reference_tolerance": true
+          }
+        ]
+      }
+    ],
+    "complete": false,
+    "hardware": {
+      "assigned_physical_gpu_verified": true,
+      "capability": [
+        12,
+        0
+      ],
+      "cuda_runtime": "12.9",
+      "name": "NVIDIA GeForce RTX 5090",
+      "tf32_cudnn": false,
+      "tf32_matmul": false,
+      "torch": "2.8.0a0+5228986c39.nv25.06",
+      "torch_interop_threads": 64,
+      "torch_threads": 4,
+      "uid": 65534,
+      "visible": 1
+    },
+    "official_score": false,
+    "profiles": [],
+    "public_passes": {
+      "A": 9,
+      "B": 9
+    },
+    "sources": {
+      "A": "efaf246f58e1e6863aeff48ae637d98411b10c6fce4897409f596b87f8923fcf",
+      "B": "014c825cf579fd710570e0dec9b623c499def0802ec73b347033ccb056501b04"
+    }
+  },
+  "timing_trials_collected": 0
+}
