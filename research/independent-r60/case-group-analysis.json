@@ -1,0 +1,88 @@
+{
+  "baseline_tools": {
+    "followup_clock.py": "1f2dfbd59ff9eb891dc9d18d28ae77e51d4566480480141b7dfdd8009774ab0f",
+    "trace_summary.py": "b9a6a2e89ba41fec100698ae458373c282a7b9f29fd14491b185c68887ec10f5",
+    "worker.py": "8b0f569caa382eb3ae1c7a1d879be12ed2f829509b78c55eabc302eed91faa32"
+  },
+  "census": {
+    "overlap": 0,
+    "past_geometries_checked": 5720
+  },
+  "groups": [
+    {
+      "cells": 4,
+      "cells_v263_lower_points": 4,
+      "output_bytes_class": "at_most_1MiB",
+      "reduction_width_K": 128,
+      "v263_excess_loss_per_fixed_block": 0.19940850169448793
+    },
+    {
+      "cells": 4,
+      "cells_v263_lower_points": 4,
+      "output_bytes_class": "over_1_to_8MiB",
+      "reduction_width_K": 1024,
+      "v263_excess_loss_per_fixed_block": 0.13758292340921557
+    },
+    {
+      "cells": 2,
+      "cells_v263_lower_points": 1,
+      "output_bytes_class": "over_8_to_16MiB",
+      "reduction_width_K": 128,
+      "v263_excess_loss_per_fixed_block": 0.05104297418871734
+    },
+    {
+      "cells": 2,
+      "cells_v263_lower_points": 2,
+      "output_bytes_class": "over_8_to_16MiB",
+      "reduction_width_K": 1024,
+      "v263_excess_loss_per_fixed_block": 0.04011830607303457
+    },
+    {
+      "cells": 2,
+      "cells_v263_lower_points": 2,
+      "output_bytes_class": "over_32MiB",
+      "reduction_width_K": 512,
+      "v263_excess_loss_per_fixed_block": 0.03017265674289532
+    },
+    {
+      "cells": 2,
+      "cells_v263_lower_points": 0,
+      "output_bytes_class": "over_16_to_32MiB",
+      "reduction_width_K": 256,
+      "v263_excess_loss_per_fixed_block": 0.0
+    },
+    {
+      "cells": 4,
+      "cells_v263_lower_points": 0,
+      "output_bytes_class": "over_1_to_8MiB",
+      "reduction_width_K": 512,
+      "v263_excess_loss_per_fixed_block": 0.0
+    },
+    {
+      "cells": 2,
+      "cells_v263_lower_points": 0,
+      "output_bytes_class": "over_16_to_32MiB",
+      "reduction_width_K": 128,
+      "v263_excess_loss_per_fixed_block": 0.0
+    },
+    {
+      "cells": 2,
+      "cells_v263_lower_points": 0,
+      "output_bytes_class": "over_32MiB",
+      "reduction_width_K": 256,
+      "v263_excess_loss_per_fixed_block": 0.0
+    }
+  ],
+  "matrix_cells": 24,
+  "new_cases_by_output_class": {
+    "at_most_1MiB": 2,
+    "over_1_to_8MiB": 2,
+    "over_8_to_16MiB": 1
+  },
+  "official_score": false,
+  "offline_only": true,
+  "paired_blocks": 4,
+  "score_scale": 90,
+  "source_R58_app_sha256": "a2dfa3b0cfe9b0e09871ae931ba1fe195fe4c141115e72202ceab50e9c6989b7",
+  "total_v263_matrix_loss_delta": 0.45832536210835073
+}
