@@ -1,0 +1,2470 @@
+{
+  "observer_ast_report": {
+    "case_ids": [
+      "narrow64-anchor",
+      "narrow128x32-new"
+    ],
+    "complete": true,
+    "official_score": false,
+    "source_imported_or_executed": false,
+    "versions": {
+      "v255": {
+        "cases": {
+          "narrow128x32-new": {
+            "dense": {
+              "ast_sha256": "627d329547205839c4853b23f1825e688128055e10906b47ec3199e05519544c",
+              "entry": "_compute_device",
+              "function_inventory": {
+                "_compute_conv": [
+                  "torch.nn.functional.conv2d",
+                  "torch.nn.functional.relu"
+                ],
+                "_compute_device": [
+                  "_compute_conv",
+                  "_compute_matrix",
+                  "_compute_norm"
+                ]
+              },
+              "settings": {},
+              "steps": [
+                {
+                  "function": "_compute_device",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "baa707198cd97f8166d725c084b6a97b83da00541854233da1d916107c590873",
+                  "test": {
+                    "comparators": [
+                      "matrix"
+                    ],
+                    "kind": "Compare",
+                    "left": {
+                      "symbol": "family"
+                    },
+                    "ops": [
+                      {
+                        "kind": "Eq"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "_compute_device",
+                  "kind": "guard",
+                  "result": true,
+                  "sha256": "23b7d6ebf44c11e97334744248f10f2855f0525e6a2ed135bd6e65ad39ecc0f4",
+                  "test": {
+                    "comparators": [
+                      "conv"
+                    ],
+                    "kind": "Compare",
+                    "left": {
+                      "symbol": "family"
+                    },
+                    "ops": [
+                      {
+                        "kind": "Eq"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "_compute_device",
+                  "kind": "local_call",
+                  "target": "_compute_conv"
+                },
+                {
+                  "function": "_compute_conv",
+                  "kind": "torch_convolution",
+                  "padding": 1,
+                  "target": "torch.nn.functional.conv2d"
+                },
+                {
+                  "function": "_compute_conv",
+                  "kind": "torch_api",
+                  "target": "torch.nn.functional.relu"
+                }
+              ],
+              "unresolved": []
+            },
+            "wrapper": {
+              "ast_sha256": "42b004e96ff6820b5a9c9c193803b2d1a3b59c92ffc18208056aaaa33526e6ae",
+              "entry": "run_pipeline",
+              "function_inventory": {
+                "run_pipeline": [
+                  "_compute",
+                  "_overlapped_norm",
+                  "_pinned_pipeline",
+                  "_reused_input",
+                  "_small_pinned_output",
+                  "tensor_to",
+                  "tensor_to_cpu",
+                  "torch.cuda.current_stream",
+                  "torch.cuda.device"
+                ]
+              },
+              "settings": {
+                "_overlap_enabled": false,
+                "_small_norm": null,
+                "_transport": "staged"
+              },
+              "steps": [
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "79156c9122f3e44e6065e89b27835b121ac4f13fa011c1e428e2a44d12f219a4",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "And"
+                    },
+                    "values": [
+                      {
+                        "comparators": [
+                          null
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "_original"
+                        },
+                        "ops": [
+                          {
+                            "kind": "IsNot"
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "BoolOp",
+                        "op": {
+                          "kind": "Or"
+                        },
+                        "values": [
+                          {
+                            "comparators": [
+                              {
+                                "elts": [
+                                  "matrix",
+                                  "norm"
+                                ],
+                                "kind": "Tuple"
+                              }
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "symbol": "family"
+                            },
+                            "ops": [
+                              {
+                                "kind": "NotIn"
+                              }
+                            ]
+                          },
+                          {
+                            "comparators": [
+                              {
+                                "symbol": "params_device"
+                              }
+                            ],
+                            "kind": "Compare",
+                            "left": "weight",
+                            "ops": [
+                              {
+                                "kind": "NotIn"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "778faa93bec17952f1ae50e344dba3202b43a46ca505ba62252f0e502d9bd3de",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "And"
+                    },
+                    "values": [
+                      {
+                        "comparators": [
+                          null
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "_original"
+                        },
+                        "ops": [
+                          {
+                            "kind": "IsNot"
+                          }
+                        ]
+                      },
+                      {
+                        "comparators": [
+                          "cuda"
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "member": "type",
+                          "value": {
+                            "member": "device",
+                            "value": {
+                              "symbol": "weight"
+                            }
+                          }
+                        },
+                        "ops": [
+                          {
+                            "kind": "NotEq"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "79b9a258f0c33b0230871b06888e841020823a9111d1406f47c3f6823e9d3270",
+                  "test": {
+                    "comparators": [
+                      "cuda"
+                    ],
+                    "kind": "Compare",
+                    "left": {
+                      "member": "type",
+                      "value": {
+                        "member": "device",
+                        "value": {
+                          "symbol": "weight"
+                        }
+                      }
+                    },
+                    "ops": [
+                      {
+                        "kind": "NotEq"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": true,
+                  "sha256": "02ac1a0844624082836cefbff72b6569920d163c094983010d9a75075b70c168",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "Or"
+                    },
+                    "values": [
+                      {
+                        "comparators": [
+                          {
+                            "member": "bfloat16",
+                            "value": {
+                              "symbol": "torch"
+                            }
+                          }
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "member": "dtype",
+                          "value": {
+                            "symbol": "inputs_cpu"
+                          }
+                        },
+                        "ops": [
+                          {
+                            "kind": "NotEq"
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "BoolOp",
+                        "op": {
+                          "kind": "And"
+                        },
+                        "values": [
+                          {
+                            "comparators": [
+                              "staged"
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "symbol": "_transport"
+                            },
+                            "ops": [
+                              {
+                                "kind": "Eq"
+                              }
+                            ]
+                          },
+                          {
+                            "comparators": [
+                              "conv"
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "symbol": "family"
+                            },
+                            "ops": [
+                              {
+                                "kind": "Eq"
+                              }
+                            ]
+                          },
+                          {
+                            "comparators": [
+                              {
+                                "kind": "BinOp",
+                                "left": 192,
+                                "op": {
+                                  "kind": "Mult"
+                                },
+                                "right": 1024
+                              }
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "kind": "BinOp",
+                              "left": {
+                                "args": [],
+                                "func": {
+                                  "member": "numel",
+                                  "value": {
+                                    "symbol": "inputs_cpu"
+                                  }
+                                },
+                                "kind": "Call"
+                              },
+                              "op": {
+                                "kind": "Mult"
+                              },
+                              "right": {
+                                "args": [],
+                                "func": {
+                                  "member": "element_size",
+                                  "value": {
+                                    "symbol": "inputs_cpu"
+                                  }
+                                },
+                                "kind": "Call"
+                              }
+                            },
+                            "ops": [
+                              {
+                                "kind": "Lt"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "tensor_to",
+                  "non_blocking": true
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "bound_dense_call",
+                  "target": "_compute"
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "tensor_to_cpu"
+                }
+              ],
+              "unresolved": []
+            }
+          },
+          "narrow64-anchor": {
+            "dense": {
+              "ast_sha256": "627d329547205839c4853b23f1825e688128055e10906b47ec3199e05519544c",
+              "entry": "_compute_device",
+              "function_inventory": {
+                "_compute_conv": [
+                  "torch.nn.functional.conv2d",
+                  "torch.nn.functional.relu"
+                ],
+                "_compute_device": [
+                  "_compute_conv",
+                  "_compute_matrix",
+                  "_compute_norm"
+                ]
+              },
+              "settings": {},
+              "steps": [
+                {
+                  "function": "_compute_device",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "baa707198cd97f8166d725c084b6a97b83da00541854233da1d916107c590873",
+                  "test": {
+                    "comparators": [
+                      "matrix"
+                    ],
+                    "kind": "Compare",
+                    "left": {
+                      "symbol": "family"
+                    },
+                    "ops": [
+                      {
+                        "kind": "Eq"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "_compute_device",
+                  "kind": "guard",
+                  "result": true,
+                  "sha256": "23b7d6ebf44c11e97334744248f10f2855f0525e6a2ed135bd6e65ad39ecc0f4",
+                  "test": {
+                    "comparators": [
+                      "conv"
+                    ],
+                    "kind": "Compare",
+                    "left": {
+                      "symbol": "family"
+                    },
+                    "ops": [
+                      {
+                        "kind": "Eq"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "_compute_device",
+                  "kind": "local_call",
+                  "target": "_compute_conv"
+                },
+                {
+                  "function": "_compute_conv",
+                  "kind": "torch_convolution",
+                  "padding": 1,
+                  "target": "torch.nn.functional.conv2d"
+                },
+                {
+                  "function": "_compute_conv",
+                  "kind": "torch_api",
+                  "target": "torch.nn.functional.relu"
+                }
+              ],
+              "unresolved": []
+            },
+            "wrapper": {
+              "ast_sha256": "42b004e96ff6820b5a9c9c193803b2d1a3b59c92ffc18208056aaaa33526e6ae",
+              "entry": "run_pipeline",
+              "function_inventory": {
+                "_pinned_pipeline": [
+                  "_compute",
+                  "_make_scratch",
+                  "copy_in_place",
+                  "tensor_to",
+                  "tensor_to_cpu",
+                  "torch.empty",
+                  "view"
+                ],
+                "run_pipeline": [
+                  "_compute",
+                  "_overlapped_norm",
+                  "_pinned_pipeline",
+                  "_reused_input",
+                  "_small_pinned_output",
+                  "tensor_to",
+                  "tensor_to_cpu",
+                  "torch.cuda.current_stream",
+                  "torch.cuda.device"
+                ]
+              },
+              "settings": {
+                "_overlap_enabled": false,
+                "_small_norm": null,
+                "_transport": "staged"
+              },
+              "steps": [
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "79156c9122f3e44e6065e89b27835b121ac4f13fa011c1e428e2a44d12f219a4",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "And"
+                    },
+                    "values": [
+                      {
+                        "comparators": [
+                          null
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "_original"
+                        },
+                        "ops": [
+                          {
+                            "kind": "IsNot"
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "BoolOp",
+                        "op": {
+                          "kind": "Or"
+                        },
+                        "values": [
+                          {
+                            "comparators": [
+                              {
+                                "elts": [
+                                  "matrix",
+                                  "norm"
+                                ],
+                                "kind": "Tuple"
+                              }
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "symbol": "family"
+                            },
+                            "ops": [
+                              {
+                                "kind": "NotIn"
+                              }
+                            ]
+                          },
+                          {
+                            "comparators": [
+                              {
+                                "symbol": "params_device"
+                              }
+                            ],
+                            "kind": "Compare",
+                            "left": "weight",
+                            "ops": [
+                              {
+                                "kind": "NotIn"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "778faa93bec17952f1ae50e344dba3202b43a46ca505ba62252f0e502d9bd3de",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "And"
+                    },
+                    "values": [
+                      {
+                        "comparators": [
+                          null
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "_original"
+                        },
+                        "ops": [
+                          {
+                            "kind": "IsNot"
+                          }
+                        ]
+                      },
+                      {
+                        "comparators": [
+                          "cuda"
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "member": "type",
+                          "value": {
+                            "member": "device",
+                            "value": {
+                              "symbol": "weight"
+                            }
+                          }
+                        },
+                        "ops": [
+                          {
+                            "kind": "NotEq"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "79b9a258f0c33b0230871b06888e841020823a9111d1406f47c3f6823e9d3270",
+                  "test": {
+                    "comparators": [
+                      "cuda"
+                    ],
+                    "kind": "Compare",
+                    "left": {
+                      "member": "type",
+                      "value": {
+                        "member": "device",
+                        "value": {
+                          "symbol": "weight"
+                        }
+                      }
+                    },
+                    "ops": [
+                      {
+                        "kind": "NotEq"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "02ac1a0844624082836cefbff72b6569920d163c094983010d9a75075b70c168",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "Or"
+                    },
+                    "values": [
+                      {
+                        "comparators": [
+                          {
+                            "member": "bfloat16",
+                            "value": {
+                              "symbol": "torch"
+                            }
+                          }
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "member": "dtype",
+                          "value": {
+                            "symbol": "inputs_cpu"
+                          }
+                        },
+                        "ops": [
+                          {
+                            "kind": "NotEq"
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "BoolOp",
+                        "op": {
+                          "kind": "And"
+                        },
+                        "values": [
+                          {
+                            "comparators": [
+                              "staged"
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "symbol": "_transport"
+                            },
+                            "ops": [
+                              {
+                                "kind": "Eq"
+                              }
+                            ]
+                          },
+                          {
+                            "comparators": [
+                              "conv"
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "symbol": "family"
+                            },
+                            "ops": [
+                              {
+                                "kind": "Eq"
+                              }
+                            ]
+                          },
+                          {
+                            "comparators": [
+                              {
+                                "kind": "BinOp",
+                                "left": 192,
+                                "op": {
+                                  "kind": "Mult"
+                                },
+                                "right": 1024
+                              }
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "kind": "BinOp",
+                              "left": {
+                                "args": [],
+                                "func": {
+                                  "member": "numel",
+                                  "value": {
+                                    "symbol": "inputs_cpu"
+                                  }
+                                },
+                                "kind": "Call"
+                              },
+                              "op": {
+                                "kind": "Mult"
+                              },
+                              "right": {
+                                "args": [],
+                                "func": {
+                                  "member": "element_size",
+                                  "value": {
+                                    "symbol": "inputs_cpu"
+                                  }
+                                },
+                                "kind": "Call"
+                              }
+                            },
+                            "ops": [
+                              {
+                                "kind": "Lt"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "b228473e4aa96e13b1b3eafc148fc1073e26c5e38b479a368c09f22fc29c4870",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "And"
+                    },
+                    "values": [
+                      {
+                        "comparators": [
+                          {
+                            "elts": [
+                              "small-pageable",
+                              "small-pinned-output"
+                            ],
+                            "kind": "Tuple"
+                          }
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "_transport"
+                        },
+                        "ops": [
+                          {
+                            "kind": "In"
+                          }
+                        ]
+                      },
+                      {
+                        "comparators": [
+                          "norm"
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "family"
+                        },
+                        "ops": [
+                          {
+                            "kind": "Eq"
+                          }
+                        ]
+                      },
+                      {
+                        "comparators": [
+                          {
+                            "symbol": "_small_output_limit"
+                          }
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "size"
+                        },
+                        "ops": [
+                          {
+                            "kind": "LtE"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "torch_api",
+                  "target": "torch.cuda.current_stream"
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "e0a816b1d4880dc9921c573e94ca70d35403fffc750ed94475b04a22e6817006",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "And"
+                    },
+                    "values": [
+                      {
+                        "symbol": "small_norm"
+                      },
+                      {
+                        "comparators": [
+                          "pageable"
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "_small_norm"
+                        },
+                        "ops": [
+                          {
+                            "kind": "Eq"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "ae760f330fb936711cd38f5e3cfc8979cb86c9f013aaa7db73f609fe0a17c77f",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "And"
+                    },
+                    "values": [
+                      {
+                        "comparators": [
+                          "pageable"
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "_transport"
+                        },
+                        "ops": [
+                          {
+                            "kind": "Eq"
+                          }
+                        ]
+                      },
+                      {
+                        "comparators": [
+                          {
+                            "kind": "BinOp",
+                            "left": 8,
+                            "op": {
+                              "kind": "Mult"
+                            },
+                            "right": {
+                              "kind": "BinOp",
+                              "left": 1024,
+                              "op": {
+                                "kind": "Pow"
+                              },
+                              "right": 2
+                            }
+                          }
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "size"
+                        },
+                        "ops": [
+                          {
+                            "kind": "LtE"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "6696df1b955e1219494f8ec0051e094a0b8e242df4c508f95b8712a32fd6cbe2",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "Or"
+                    },
+                    "values": [
+                      {
+                        "kind": "BoolOp",
+                        "op": {
+                          "kind": "And"
+                        },
+                        "values": [
+                          {
+                            "comparators": [
+                              {
+                                "elts": [
+                                  "small-reuse",
+                                  "small-pinned-input"
+                                ],
+                                "kind": "Tuple"
+                              }
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "symbol": "_transport"
+                            },
+                            "ops": [
+                              {
+                                "kind": "In"
+                              }
+                            ]
+                          },
+                          {
+                            "comparators": [
+                              {
+                                "kind": "BinOp",
+                                "left": 1024,
+                                "op": {
+                                  "kind": "Mult"
+                                },
+                                "right": 1024
+                              }
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "symbol": "size"
+                            },
+                            "ops": [
+                              {
+                                "kind": "LtE"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "BoolOp",
+                        "op": {
+                          "kind": "And"
+                        },
+                        "values": [
+                          {
+                            "symbol": "small_norm"
+                          },
+                          {
+                            "comparators": [
+                              "reuse"
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "symbol": "_small_norm"
+                            },
+                            "ops": [
+                              {
+                                "kind": "Eq"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "47d105d1c8d926fdd0fbf17e6860d322e44e701424361597a4b0e1f80fb98bea",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "And"
+                    },
+                    "values": [
+                      {
+                        "symbol": "_overlap_enabled"
+                      },
+                      {
+                        "comparators": [
+                          "norm"
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "family"
+                        },
+                        "ops": [
+                          {
+                            "kind": "Eq"
+                          }
+                        ]
+                      },
+                      {
+                        "comparators": [
+                          {
+                            "symbol": "size"
+                          },
+                          {
+                            "kind": "BinOp",
+                            "left": 30,
+                            "op": {
+                              "kind": "Mult"
+                            },
+                            "right": {
+                              "kind": "BinOp",
+                              "left": 1024,
+                              "op": {
+                                "kind": "Pow"
+                              },
+                              "right": 2
+                            }
+                          }
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "kind": "BinOp",
+                          "left": 2,
+                          "op": {
+                            "kind": "Mult"
+                          },
+                          "right": {
+                            "kind": "BinOp",
+                            "left": 1024,
+                            "op": {
+                              "kind": "Pow"
+                            },
+                            "right": 2
+                          }
+                        },
+                        "ops": [
+                          {
+                            "kind": "LtE"
+                          },
+                          {
+                            "kind": "LtE"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "success_path_only"
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "local_call",
+                  "target": "_pinned_pipeline"
+                },
+                {
+                  "function": "_pinned_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "baa707198cd97f8166d725c084b6a97b83da00541854233da1d916107c590873",
+                  "test": {
+                    "comparators": [
+                      "matrix"
+                    ],
+                    "kind": "Compare",
+                    "left": {
+                      "symbol": "family"
+                    },
+                    "ops": [
+                      {
+                        "kind": "Eq"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "_pinned_pipeline",
+                  "kind": "guard",
+                  "result": true,
+                  "sha256": "23b7d6ebf44c11e97334744248f10f2855f0525e6a2ed135bd6e65ad39ecc0f4",
+                  "test": {
+                    "comparators": [
+                      "conv"
+                    ],
+                    "kind": "Compare",
+                    "left": {
+                      "symbol": "family"
+                    },
+                    "ops": [
+                      {
+                        "kind": "Eq"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "_pinned_pipeline",
+                  "kind": "guard",
+                  "result": null,
+                  "sha256": "26a68a230725592b87c5ad9a5abc1125188e8bb496e7ec7e771fca8c8ed774f4",
+                  "test": {
+                    "comparators": [
+                      null
+                    ],
+                    "kind": "Compare",
+                    "left": {
+                      "symbol": "_scratch"
+                    },
+                    "ops": [
+                      {
+                        "kind": "Is"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "unresolved": [
+                {
+                  "function": "_pinned_pipeline",
+                  "kind": "guard",
+                  "sha256": "26a68a230725592b87c5ad9a5abc1125188e8bb496e7ec7e771fca8c8ed774f4"
+                }
+              ]
+            }
+          }
+        },
+        "decision_sha256": "8f9b49a53a7279ce43367b655f787836b3ba350c802d03bdb751b3967d849244",
+        "files": {
+          "dense.py": "371ce2aa966775ad8f14793760feb5024833d928e7804b68287ac64baf40c70f",
+          "submission.py": "03c13595de0bfa2b6731bca701aaac4d1f807919ad91b09b758d09c4583d54a6"
+        },
+        "route": "bounded-1"
+      },
+      "v258": {
+        "cases": {
+          "narrow128x32-new": {
+            "dense": {
+              "ast_sha256": "770e8e17d8ff57d6519a0ac582a2298018da9a5f51cedb0f2abd9bf399586f7d",
+              "entry": "_compute_device",
+              "function_inventory": {
+                "_compute_device": [
+                  "_conv_relu",
+                  "_matmul_gelu",
+                  "_norm_silu_mul"
+                ],
+                "_conv_relu": [
+                  "relu_in_place",
+                  "torch.nn.functional.conv2d"
+                ]
+              },
+              "settings": {},
+              "steps": [
+                {
+                  "function": "_compute_device",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "baa707198cd97f8166d725c084b6a97b83da00541854233da1d916107c590873",
+                  "test": {
+                    "comparators": [
+                      "matrix"
+                    ],
+                    "kind": "Compare",
+                    "left": {
+                      "symbol": "family"
+                    },
+                    "ops": [
+                      {
+                        "kind": "Eq"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "_compute_device",
+                  "kind": "guard",
+                  "result": true,
+                  "sha256": "23b7d6ebf44c11e97334744248f10f2855f0525e6a2ed135bd6e65ad39ecc0f4",
+                  "test": {
+                    "comparators": [
+                      "conv"
+                    ],
+                    "kind": "Compare",
+                    "left": {
+                      "symbol": "family"
+                    },
+                    "ops": [
+                      {
+                        "kind": "Eq"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "_compute_device",
+                  "kind": "local_call",
+                  "target": "_conv_relu"
+                },
+                {
+                  "function": "_conv_relu",
+                  "kind": "torch_convolution",
+                  "padding": 1,
+                  "target": "torch.nn.functional.conv2d"
+                },
+                {
+                  "function": "_conv_relu",
+                  "kind": "relu_in_place"
+                }
+              ],
+              "unresolved": []
+            },
+            "wrapper": {
+              "ast_sha256": "d276b5a69e424291892c93cb628b6578a2d83ed701b1a86864215a06d318721a",
+              "entry": "run_pipeline",
+              "function_inventory": {
+                "run_pipeline": [
+                  "_compute",
+                  "_overlapped_norm",
+                  "_pinned_pipeline",
+                  "_reused_input",
+                  "_small_pinned_output",
+                  "copy_in_place",
+                  "tensor_to",
+                  "tensor_to_cpu",
+                  "torch.cuda.current_stream",
+                  "torch.cuda.device",
+                  "torch.empty_like"
+                ]
+              },
+              "settings": {
+                "_overlap_enabled": false,
+                "_small_norm": null,
+                "_transport": "staged",
+                "_wide_norm_input": null
+              },
+              "steps": [
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "79156c9122f3e44e6065e89b27835b121ac4f13fa011c1e428e2a44d12f219a4",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "And"
+                    },
+                    "values": [
+                      {
+                        "comparators": [
+                          null
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "_original"
+                        },
+                        "ops": [
+                          {
+                            "kind": "IsNot"
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "BoolOp",
+                        "op": {
+                          "kind": "Or"
+                        },
+                        "values": [
+                          {
+                            "comparators": [
+                              {
+                                "elts": [
+                                  "matrix",
+                                  "norm"
+                                ],
+                                "kind": "Tuple"
+                              }
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "symbol": "family"
+                            },
+                            "ops": [
+                              {
+                                "kind": "NotIn"
+                              }
+                            ]
+                          },
+                          {
+                            "comparators": [
+                              {
+                                "symbol": "params_device"
+                              }
+                            ],
+                            "kind": "Compare",
+                            "left": "weight",
+                            "ops": [
+                              {
+                                "kind": "NotIn"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "778faa93bec17952f1ae50e344dba3202b43a46ca505ba62252f0e502d9bd3de",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "And"
+                    },
+                    "values": [
+                      {
+                        "comparators": [
+                          null
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "_original"
+                        },
+                        "ops": [
+                          {
+                            "kind": "IsNot"
+                          }
+                        ]
+                      },
+                      {
+                        "comparators": [
+                          "cuda"
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "member": "type",
+                          "value": {
+                            "member": "device",
+                            "value": {
+                              "symbol": "weight"
+                            }
+                          }
+                        },
+                        "ops": [
+                          {
+                            "kind": "NotEq"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "79b9a258f0c33b0230871b06888e841020823a9111d1406f47c3f6823e9d3270",
+                  "test": {
+                    "comparators": [
+                      "cuda"
+                    ],
+                    "kind": "Compare",
+                    "left": {
+                      "member": "type",
+                      "value": {
+                        "member": "device",
+                        "value": {
+                          "symbol": "weight"
+                        }
+                      }
+                    },
+                    "ops": [
+                      {
+                        "kind": "NotEq"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": true,
+                  "sha256": "02ac1a0844624082836cefbff72b6569920d163c094983010d9a75075b70c168",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "Or"
+                    },
+                    "values": [
+                      {
+                        "comparators": [
+                          {
+                            "member": "bfloat16",
+                            "value": {
+                              "symbol": "torch"
+                            }
+                          }
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "member": "dtype",
+                          "value": {
+                            "symbol": "inputs_cpu"
+                          }
+                        },
+                        "ops": [
+                          {
+                            "kind": "NotEq"
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "BoolOp",
+                        "op": {
+                          "kind": "And"
+                        },
+                        "values": [
+                          {
+                            "comparators": [
+                              "staged"
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "symbol": "_transport"
+                            },
+                            "ops": [
+                              {
+                                "kind": "Eq"
+                              }
+                            ]
+                          },
+                          {
+                            "comparators": [
+                              "conv"
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "symbol": "family"
+                            },
+                            "ops": [
+                              {
+                                "kind": "Eq"
+                              }
+                            ]
+                          },
+                          {
+                            "comparators": [
+                              {
+                                "kind": "BinOp",
+                                "left": 192,
+                                "op": {
+                                  "kind": "Mult"
+                                },
+                                "right": 1024
+                              }
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "kind": "BinOp",
+                              "left": {
+                                "args": [],
+                                "func": {
+                                  "member": "numel",
+                                  "value": {
+                                    "symbol": "inputs_cpu"
+                                  }
+                                },
+                                "kind": "Call"
+                              },
+                              "op": {
+                                "kind": "Mult"
+                              },
+                              "right": {
+                                "args": [],
+                                "func": {
+                                  "member": "element_size",
+                                  "value": {
+                                    "symbol": "inputs_cpu"
+                                  }
+                                },
+                                "kind": "Call"
+                              }
+                            },
+                            "ops": [
+                              {
+                                "kind": "Lt"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "tensor_to",
+                  "non_blocking": true
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "bound_dense_call",
+                  "target": "_compute"
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "tensor_to_cpu"
+                }
+              ],
+              "unresolved": []
+            }
+          },
+          "narrow64-anchor": {
+            "dense": {
+              "ast_sha256": "770e8e17d8ff57d6519a0ac582a2298018da9a5f51cedb0f2abd9bf399586f7d",
+              "entry": "_compute_device",
+              "function_inventory": {
+                "_compute_device": [
+                  "_conv_relu",
+                  "_matmul_gelu",
+                  "_norm_silu_mul"
+                ],
+                "_conv_relu": [
+                  "relu_in_place",
+                  "torch.nn.functional.conv2d"
+                ]
+              },
+              "settings": {},
+              "steps": [
+                {
+                  "function": "_compute_device",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "baa707198cd97f8166d725c084b6a97b83da00541854233da1d916107c590873",
+                  "test": {
+                    "comparators": [
+                      "matrix"
+                    ],
+                    "kind": "Compare",
+                    "left": {
+                      "symbol": "family"
+                    },
+                    "ops": [
+                      {
+                        "kind": "Eq"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "_compute_device",
+                  "kind": "guard",
+                  "result": true,
+                  "sha256": "23b7d6ebf44c11e97334744248f10f2855f0525e6a2ed135bd6e65ad39ecc0f4",
+                  "test": {
+                    "comparators": [
+                      "conv"
+                    ],
+                    "kind": "Compare",
+                    "left": {
+                      "symbol": "family"
+                    },
+                    "ops": [
+                      {
+                        "kind": "Eq"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "_compute_device",
+                  "kind": "local_call",
+                  "target": "_conv_relu"
+                },
+                {
+                  "function": "_conv_relu",
+                  "kind": "torch_convolution",
+                  "padding": 1,
+                  "target": "torch.nn.functional.conv2d"
+                },
+                {
+                  "function": "_conv_relu",
+                  "kind": "relu_in_place"
+                }
+              ],
+              "unresolved": []
+            },
+            "wrapper": {
+              "ast_sha256": "d276b5a69e424291892c93cb628b6578a2d83ed701b1a86864215a06d318721a",
+              "entry": "run_pipeline",
+              "function_inventory": {
+                "_pinned_pipeline": [
+                  "_compute",
+                  "_make_scratch",
+                  "copy_in_place",
+                  "tensor_to",
+                  "tensor_to_cpu",
+                  "torch.empty",
+                  "view"
+                ],
+                "run_pipeline": [
+                  "_compute",
+                  "_overlapped_norm",
+                  "_pinned_pipeline",
+                  "_reused_input",
+                  "_small_pinned_output",
+                  "copy_in_place",
+                  "tensor_to",
+                  "tensor_to_cpu",
+                  "torch.cuda.current_stream",
+                  "torch.cuda.device",
+                  "torch.empty_like"
+                ]
+              },
+              "settings": {
+                "_overlap_enabled": false,
+                "_small_norm": null,
+                "_transport": "staged",
+                "_wide_norm_input": null
+              },
+              "steps": [
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "79156c9122f3e44e6065e89b27835b121ac4f13fa011c1e428e2a44d12f219a4",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "And"
+                    },
+                    "values": [
+                      {
+                        "comparators": [
+                          null
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "_original"
+                        },
+                        "ops": [
+                          {
+                            "kind": "IsNot"
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "BoolOp",
+                        "op": {
+                          "kind": "Or"
+                        },
+                        "values": [
+                          {
+                            "comparators": [
+                              {
+                                "elts": [
+                                  "matrix",
+                                  "norm"
+                                ],
+                                "kind": "Tuple"
+                              }
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "symbol": "family"
+                            },
+                            "ops": [
+                              {
+                                "kind": "NotIn"
+                              }
+                            ]
+                          },
+                          {
+                            "comparators": [
+                              {
+                                "symbol": "params_device"
+                              }
+                            ],
+                            "kind": "Compare",
+                            "left": "weight",
+                            "ops": [
+                              {
+                                "kind": "NotIn"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "778faa93bec17952f1ae50e344dba3202b43a46ca505ba62252f0e502d9bd3de",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "And"
+                    },
+                    "values": [
+                      {
+                        "comparators": [
+                          null
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "_original"
+                        },
+                        "ops": [
+                          {
+                            "kind": "IsNot"
+                          }
+                        ]
+                      },
+                      {
+                        "comparators": [
+                          "cuda"
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "member": "type",
+                          "value": {
+                            "member": "device",
+                            "value": {
+                              "symbol": "weight"
+                            }
+                          }
+                        },
+                        "ops": [
+                          {
+                            "kind": "NotEq"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "79b9a258f0c33b0230871b06888e841020823a9111d1406f47c3f6823e9d3270",
+                  "test": {
+                    "comparators": [
+                      "cuda"
+                    ],
+                    "kind": "Compare",
+                    "left": {
+                      "member": "type",
+                      "value": {
+                        "member": "device",
+                        "value": {
+                          "symbol": "weight"
+                        }
+                      }
+                    },
+                    "ops": [
+                      {
+                        "kind": "NotEq"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "02ac1a0844624082836cefbff72b6569920d163c094983010d9a75075b70c168",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "Or"
+                    },
+                    "values": [
+                      {
+                        "comparators": [
+                          {
+                            "member": "bfloat16",
+                            "value": {
+                              "symbol": "torch"
+                            }
+                          }
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "member": "dtype",
+                          "value": {
+                            "symbol": "inputs_cpu"
+                          }
+                        },
+                        "ops": [
+                          {
+                            "kind": "NotEq"
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "BoolOp",
+                        "op": {
+                          "kind": "And"
+                        },
+                        "values": [
+                          {
+                            "comparators": [
+                              "staged"
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "symbol": "_transport"
+                            },
+                            "ops": [
+                              {
+                                "kind": "Eq"
+                              }
+                            ]
+                          },
+                          {
+                            "comparators": [
+                              "conv"
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "symbol": "family"
+                            },
+                            "ops": [
+                              {
+                                "kind": "Eq"
+                              }
+                            ]
+                          },
+                          {
+                            "comparators": [
+                              {
+                                "kind": "BinOp",
+                                "left": 192,
+                                "op": {
+                                  "kind": "Mult"
+                                },
+                                "right": 1024
+                              }
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "kind": "BinOp",
+                              "left": {
+                                "args": [],
+                                "func": {
+                                  "member": "numel",
+                                  "value": {
+                                    "symbol": "inputs_cpu"
+                                  }
+                                },
+                                "kind": "Call"
+                              },
+                              "op": {
+                                "kind": "Mult"
+                              },
+                              "right": {
+                                "args": [],
+                                "func": {
+                                  "member": "element_size",
+                                  "value": {
+                                    "symbol": "inputs_cpu"
+                                  }
+                                },
+                                "kind": "Call"
+                              }
+                            },
+                            "ops": [
+                              {
+                                "kind": "Lt"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "3064331cea1ad36d325452f7a182bd06a1d92ae34b1f89cd734055d9a32fa3d0",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "And"
+                    },
+                    "values": [
+                      {
+                        "comparators": [
+                          null
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "_wide_norm_input"
+                        },
+                        "ops": [
+                          {
+                            "kind": "IsNot"
+                          }
+                        ]
+                      },
+                      {
+                        "comparators": [
+                          "norm"
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "family"
+                        },
+                        "ops": [
+                          {
+                            "kind": "Eq"
+                          }
+                        ]
+                      },
+                      {
+                        "comparators": [
+                          {
+                            "symbol": "size"
+                          },
+                          {
+                            "kind": "BinOp",
+                            "left": 8,
+                            "op": {
+                              "kind": "Mult"
+                            },
+                            "right": {
+                              "kind": "BinOp",
+                              "left": 1024,
+                              "op": {
+                                "kind": "Pow"
+                              },
+                              "right": 2
+                            }
+                          }
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "kind": "BinOp",
+                          "left": 1024,
+                          "op": {
+                            "kind": "Pow"
+                          },
+                          "right": 2
+                        },
+                        "ops": [
+                          {
+                            "kind": "Lt"
+                          },
+                          {
+                            "kind": "LtE"
+                          }
+                        ]
+                      },
+                      {
+                        "comparators": [
+                          "cpu"
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "member": "type",
+                          "value": {
+                            "member": "device",
+                            "value": {
+                              "symbol": "inputs_cpu"
+                            }
+                          }
+                        },
+                        "ops": [
+                          {
+                            "kind": "Eq"
+                          }
+                        ]
+                      },
+                      {
+                        "args": [],
+                        "func": {
+                          "member": "is_contiguous",
+                          "value": {
+                            "symbol": "inputs_cpu"
+                          }
+                        },
+                        "kind": "Call"
+                      },
+                      {
+                        "kind": "UnaryOp",
+                        "op": {
+                          "kind": "Not"
+                        },
+                        "operand": {
+                          "args": [],
+                          "func": {
+                            "member": "is_pinned",
+                            "value": {
+                              "symbol": "inputs_cpu"
+                            }
+                          },
+                          "kind": "Call"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "b228473e4aa96e13b1b3eafc148fc1073e26c5e38b479a368c09f22fc29c4870",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "And"
+                    },
+                    "values": [
+                      {
+                        "comparators": [
+                          {
+                            "elts": [
+                              "small-pageable",
+                              "small-pinned-output"
+                            ],
+                            "kind": "Tuple"
+                          }
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "_transport"
+                        },
+                        "ops": [
+                          {
+                            "kind": "In"
+                          }
+                        ]
+                      },
+                      {
+                        "comparators": [
+                          "norm"
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "family"
+                        },
+                        "ops": [
+                          {
+                            "kind": "Eq"
+                          }
+                        ]
+                      },
+                      {
+                        "comparators": [
+                          {
+                            "symbol": "_small_output_limit"
+                          }
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "size"
+                        },
+                        "ops": [
+                          {
+                            "kind": "LtE"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "torch_api",
+                  "target": "torch.cuda.current_stream"
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "e0a816b1d4880dc9921c573e94ca70d35403fffc750ed94475b04a22e6817006",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "And"
+                    },
+                    "values": [
+                      {
+                        "symbol": "small_norm"
+                      },
+                      {
+                        "comparators": [
+                          "pageable"
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "_small_norm"
+                        },
+                        "ops": [
+                          {
+                            "kind": "Eq"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "ae760f330fb936711cd38f5e3cfc8979cb86c9f013aaa7db73f609fe0a17c77f",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "And"
+                    },
+                    "values": [
+                      {
+                        "comparators": [
+                          "pageable"
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "_transport"
+                        },
+                        "ops": [
+                          {
+                            "kind": "Eq"
+                          }
+                        ]
+                      },
+                      {
+                        "comparators": [
+                          {
+                            "kind": "BinOp",
+                            "left": 8,
+                            "op": {
+                              "kind": "Mult"
+                            },
+                            "right": {
+                              "kind": "BinOp",
+                              "left": 1024,
+                              "op": {
+                                "kind": "Pow"
+                              },
+                              "right": 2
+                            }
+                          }
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "size"
+                        },
+                        "ops": [
+                          {
+                            "kind": "LtE"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "6696df1b955e1219494f8ec0051e094a0b8e242df4c508f95b8712a32fd6cbe2",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "Or"
+                    },
+                    "values": [
+                      {
+                        "kind": "BoolOp",
+                        "op": {
+                          "kind": "And"
+                        },
+                        "values": [
+                          {
+                            "comparators": [
+                              {
+                                "elts": [
+                                  "small-reuse",
+                                  "small-pinned-input"
+                                ],
+                                "kind": "Tuple"
+                              }
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "symbol": "_transport"
+                            },
+                            "ops": [
+                              {
+                                "kind": "In"
+                              }
+                            ]
+                          },
+                          {
+                            "comparators": [
+                              {
+                                "kind": "BinOp",
+                                "left": 1024,
+                                "op": {
+                                  "kind": "Mult"
+                                },
+                                "right": 1024
+                              }
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "symbol": "size"
+                            },
+                            "ops": [
+                              {
+                                "kind": "LtE"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "BoolOp",
+                        "op": {
+                          "kind": "And"
+                        },
+                        "values": [
+                          {
+                            "symbol": "small_norm"
+                          },
+                          {
+                            "comparators": [
+                              "reuse"
+                            ],
+                            "kind": "Compare",
+                            "left": {
+                              "symbol": "_small_norm"
+                            },
+                            "ops": [
+                              {
+                                "kind": "Eq"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "47d105d1c8d926fdd0fbf17e6860d322e44e701424361597a4b0e1f80fb98bea",
+                  "test": {
+                    "kind": "BoolOp",
+                    "op": {
+                      "kind": "And"
+                    },
+                    "values": [
+                      {
+                        "symbol": "_overlap_enabled"
+                      },
+                      {
+                        "comparators": [
+                          "norm"
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "symbol": "family"
+                        },
+                        "ops": [
+                          {
+                            "kind": "Eq"
+                          }
+                        ]
+                      },
+                      {
+                        "comparators": [
+                          {
+                            "symbol": "size"
+                          },
+                          {
+                            "kind": "BinOp",
+                            "left": 30,
+                            "op": {
+                              "kind": "Mult"
+                            },
+                            "right": {
+                              "kind": "BinOp",
+                              "left": 1024,
+                              "op": {
+                                "kind": "Pow"
+                              },
+                              "right": 2
+                            }
+                          }
+                        ],
+                        "kind": "Compare",
+                        "left": {
+                          "kind": "BinOp",
+                          "left": 2,
+                          "op": {
+                            "kind": "Mult"
+                          },
+                          "right": {
+                            "kind": "BinOp",
+                            "left": 1024,
+                            "op": {
+                              "kind": "Pow"
+                            },
+                            "right": 2
+                          }
+                        },
+                        "ops": [
+                          {
+                            "kind": "LtE"
+                          },
+                          {
+                            "kind": "LtE"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "success_path_only"
+                },
+                {
+                  "function": "run_pipeline",
+                  "kind": "local_call",
+                  "target": "_pinned_pipeline"
+                },
+                {
+                  "function": "_pinned_pipeline",
+                  "kind": "guard",
+                  "result": false,
+                  "sha256": "baa707198cd97f8166d725c084b6a97b83da00541854233da1d916107c590873",
+                  "test": {
+                    "comparators": [
+                      "matrix"
+                    ],
+                    "kind": "Compare",
+                    "left": {
+                      "symbol": "family"
+                    },
+                    "ops": [
+                      {
+                        "kind": "Eq"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "_pinned_pipeline",
+                  "kind": "guard",
+                  "result": true,
+                  "sha256": "23b7d6ebf44c11e97334744248f10f2855f0525e6a2ed135bd6e65ad39ecc0f4",
+                  "test": {
+                    "comparators": [
+                      "conv"
+                    ],
+                    "kind": "Compare",
+                    "left": {
+                      "symbol": "family"
+                    },
+                    "ops": [
+                      {
+                        "kind": "Eq"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "function": "_pinned_pipeline",
+                  "kind": "guard",
+                  "result": null,
+                  "sha256": "26a68a230725592b87c5ad9a5abc1125188e8bb496e7ec7e771fca8c8ed774f4",
+                  "test": {
+                    "comparators": [
+                      null
+                    ],
+                    "kind": "Compare",
+                    "left": {
+                      "symbol": "_scratch"
+                    },
+                    "ops": [
+                      {
+                        "kind": "Is"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "unresolved": [
+                {
+                  "function": "_pinned_pipeline",
+                  "kind": "guard",
+                  "sha256": "26a68a230725592b87c5ad9a5abc1125188e8bb496e7ec7e771fca8c8ed774f4"
+                }
+              ]
+            }
+          }
+        },
+        "decision_sha256": "f893292768b620d8087693c5c3ab8bf0aea84e7bee927034063f8b64a883e332",
+        "files": {
+          "dense.py": "eed4fd61d4846abec35a7a0360f611e83e54ab0bdf0f9d9cca1a6b9a22f6abe3",
+          "submission.py": "a0a24b60e3b7f65d020e20dfb3c5d4e2b7a78e02d88272c9cb438edf9cd08fa3"
+        },
+        "route": "bounded-1"
+      }
+    }
+  },
+  "observer_verified_receipt_sha256": "3a671f38621f61d382779a67ff1e5ccfebfaaca340ab825fbf0a5c903f0e91d9",
+  "physical": {
+    "narrow128x32-new": {
+      "both_candidates_d2h_host_kind": "pageable",
+      "both_candidates_h2d_host_kind": "pageable",
+      "dispatch_threshold_guard_sha256": "02ac1a0844624082836cefbff72b6569920d163c094983010d9a75075b70c168",
+      "kernels_per_call": 3,
+      "same_kernel_name_grid_block_sequence": true,
+      "windows_per_candidate": 3
+    },
+    "narrow64-anchor": {
+      "both_candidates_d2h_host_kind": "pinned",
+      "both_candidates_h2d_host_kind": "pinned",
+      "dispatch_threshold_guard_sha256": "02ac1a0844624082836cefbff72b6569920d163c094983010d9a75075b70c168",
+      "kernels_per_call": 6,
+      "same_kernel_name_grid_block_sequence": true,
+      "windows_per_candidate": 3
+    }
+  },
+  "prior_matched_CUPTI_receipt_sha256": "7150d2c415444af58716441f42280af7f7eeece00662d3aca0cff219ac4cf2b8"
+}

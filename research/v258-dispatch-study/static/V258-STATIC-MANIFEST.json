@@ -1,0 +1,13 @@
+{
+  "aggregate_sha256": "24cea06a22fdca372bc72c1f29306dfd8cdbf5625886d22d59860eba3c024bfe",
+  "observer_config_sha256": "6492f9bab04e8a489c1f0b561f5f0f3928a0db77b178f3ad3d244dc4710de6ea",
+  "observer_sources_sha256": {
+    "inventory": "425cff33b99618a6ef1d9932e0fd9a6e5a9c4c56ace5cd5fef1c00fc5cb4ab4c",
+    "observer": "0bd9e7a0fc03ca5ddb3e09ed074d6b7e95bd64e545c5439da6338685a28efd3d",
+    "provenance": "f11af74018c7f234b77c54c42019834a96039c6db29cfccc7de38567125fc38f",
+    "wire": "e121ae8b0086eab785224a9b3e0c75cb80da445b98eed1c48f8f1835f335fec4"
+  },
+  "observer_stdout_sha256": "a2c787d228bc0c81f6342f984c978dc5db635d6ee1bb288486ac8adcf74b4072",
+  "observer_verified_receipt_sha256": "3a671f38621f61d382779a67ff1e5ccfebfaaca340ab825fbf0a5c903f0e91d9",
+  "prior_matched_CUPTI_receipt_sha256": "7150d2c415444af58716441f42280af7f7eeece00662d3aca0cff219ac4cf2b8"
+}
