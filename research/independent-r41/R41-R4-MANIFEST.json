@@ -1,0 +1,19 @@
+{
+  "full": {
+    "bytes": 47880,
+    "entries": 20,
+    "sha256": "e130522c6fc3ff645ae21d63a97659bf643c59f7d94fbd7a89479576d9a53f99"
+  },
+  "increment": {
+    "bytes": 11630,
+    "entries": 4,
+    "sha256": "d39bce80ede7937db1a076428f011f55baadfe90bb37a8b2f084a42b7cc38506"
+  },
+  "prior_full_zip_sha256": "b3ab0df9c922f1a4ec957008609aa8e20564879eba59b3b9edec7e05ab746c5e",
+  "public_sources": {
+    "independent-r41/gpu-study/R4-ACCOUNTING.md": "fa6e675bce7e13ef81642dff89bf60f2bcd34100094dcc7d9d7d2a092cd530db",
+    "independent-r41/gpu-study/test_gpu_worker.py": "9f3e4a3aa187fa7dfae1c14555598356b634a3d637067807dc43e4a1ec44ba85",
+    "independent-r41/gpu-study/worker.py": "e9a8869d4688eb4e04daec07041ce19f218d204c0ab7ad295bdea3d8c32e347c"
+  },
+  "status": "pinned_accounting_preflight"
+}

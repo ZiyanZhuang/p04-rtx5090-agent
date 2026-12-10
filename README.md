@@ -75,7 +75,7 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 | [v2.41](releases/v2.41/) | 公开流水线探针明确独立参考的设备放置 |
 | [v2.42](releases/v2.42/) | 公开参考的混设备异常进入下一轮探针修订 |
 | [v2.43](releases/v2.43/) | 3×3 性能修订只保留一种归约方式 |
-| [v2.44](releases/v2.44/) | 直接 3×3 编译修订接收精简的 Triton 底层诊断，[已完成的双卡验证阶段](releases/v2.44/gpu-partial.md) |
+| [v2.44](releases/v2.44/) | 直接 3×3 编译修订接收精简的 Triton 底层诊断，[双卡完整复验](releases/v2.44/gpu-tmp-recheck.md) · [原归一化选型](releases/v2.44/composition-readback.md) |
 | [v2.45](releases/v2.45/) | 直接 3×3 语法修订说明 constexpr 声明位置 |
 | [v2.46](releases/v2.46/) | 无参考探针遇到反射拒绝时列出真实接口调用形式 |
 | [v2.47](releases/v2.47/) | 在合格慢 3×3 修订中减少同一次调用的重复 stride 查询 |
@@ -87,6 +87,7 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 | [v2.53](releases/v2.53/) | 允许研究运行启用有预算的 Qwen4 低推理档 |
 | [v2.54](releases/v2.54/) | 私有保留同一轮的两份真实终选候选供复验 |
 | [v2.55](releases/v2.55/) | 公开探针按本次题面的合法维度构造尾部用例 |
+| [v2.56](releases/v2.56/) | 在研究回执中记录算子族选型前两名与比较依据 |
 
 版本报告区分公开正确性、独立压力代理分、资源检查及无参考变体验证。测试面板与正式评测各有自己的结果。原创源码按 [MIT License](LICENSE) 发布。
 

@@ -1,0 +1,30 @@
+{
+  "official_submission": false,
+  "performance": false,
+  "r3": {
+    "arm": "A0",
+    "case": "d512-boundary",
+    "facts": {
+      "device_released": true,
+      "expected_one_copy_bytes": 1051648,
+      "gpu_after_bytes": 8523776,
+      "gpu_baseline_bytes": 8523776,
+      "gpu_peak_delta_bytes": 2103296,
+      "gpu_peak_in_range": true,
+      "pin_peak_in_range": false,
+      "pinned_peak_bytes": 25165825
+    },
+    "kind": "ValueError",
+    "predicate": "qualification_allocation",
+    "stage": "qualification",
+    "stream": "default"
+  },
+  "r3_public_passed": 9,
+  "r4": {
+    "facts": {},
+    "kind": "ValueError",
+    "predicate": "pin_stats_schema",
+    "stage": "public"
+  },
+  "r4_public_checkpoint": false
+}
