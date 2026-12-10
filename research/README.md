@@ -82,3 +82,5 @@
 [v2.39 逐调用时钟](../releases/v2.39/matrix-clock.md) 对照未插桩计时、分段墙钟和同批 CPU 限流读数。
 
 [R39 小 LayerNorm 映射输入](independent-r39/report.md) 将跨 PCIe 的输入读取从显式 H2D 移入同一 kernel，比较同缓冲区和同算术。
+
+[R39 同卡结果](independent-r39/RESULTS.md) 固定算术和资源，测得映射输入省去显式 H2D 后仍在 kernel 内读取 PCIe 数据。

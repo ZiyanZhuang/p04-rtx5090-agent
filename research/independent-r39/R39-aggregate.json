@@ -1,0 +1,4340 @@
+{
+  "cases": [
+    {
+      "above_comparator_warm_rounds": {
+        "A_over_reference": 3,
+        "B_over_A": 0,
+        "B_over_reference": 3,
+        "C_over_A": 0,
+        "C_over_B": 2,
+        "C_over_reference": 3
+      },
+      "compile": {
+        "block": [
+          128,
+          1,
+          1
+        ],
+        "constants": [
+          1049,
+          128,
+          4,
+          128
+        ],
+        "cubin_sha256": "fa31f7aeefe770a501e64618690fb01cb1a654ed5aba24ef06fd3409fd3170ca",
+        "driver": {
+          "local_bytes_per_thread": 0,
+          "max_dynamic_shared_bytes": 49152,
+          "max_threads_per_block": 1024,
+          "registers_per_thread": 25,
+          "static_shared_bytes": 0,
+          "theoretical_active_blocks_per_sm": 12,
+          "triton_n_spills": 0
+        },
+        "dynamic_shared_bytes": 256,
+        "grid": [
+          263,
+          1,
+          1
+        ],
+        "ptx_argument_count": 5,
+        "ptx_sha256": "ed7af04633e462cec26b00ee6e178aa9e669c5b1c5f2eeef0950e7401f7b386f",
+        "resource_request": {
+          "aligned_input_span": 268544,
+          "illustrative_workspace_roundup_512_bytes": 537600,
+          "input_bytes": 268544,
+          "output_bytes": 268544,
+          "workspace_requested_bytes": 537343
+        },
+        "stages": 3,
+        "warps": 4
+      },
+      "native_cpu_phases": {
+        "B": {
+          "median_ns": {
+            "copy_in": 14776,
+            "d2h": 41968,
+            "h2d": 5538,
+            "launch": 5126,
+            "sync": 1219
+          },
+          "route_counts": {
+            "A": 0,
+            "B": 3,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          },
+          "samples_ns": [
+            {
+              "copy_in": 14776,
+              "d2h": 38729,
+              "h2d": 5538,
+              "launch": 5126,
+              "sync": 1219
+            },
+            {
+              "copy_in": 15447,
+              "d2h": 46160,
+              "h2d": 5744,
+              "launch": 5329,
+              "sync": 1761
+            },
+            {
+              "copy_in": 12029,
+              "d2h": 41968,
+              "h2d": 4191,
+              "launch": 4438,
+              "sync": 1092
+            }
+          ]
+        },
+        "C": {
+          "median_ns": {
+            "copy_in": 14087,
+            "d2h": 47844,
+            "h2d": -1,
+            "launch": 4597,
+            "sync": 1506
+          },
+          "route_counts": {
+            "A": 0,
+            "B": 0,
+            "C": 3,
+            "failed": 0,
+            "fallback": 0
+          },
+          "samples_ns": [
+            {
+              "copy_in": 14087,
+              "d2h": 47844,
+              "h2d": -1,
+              "launch": 4597,
+              "sync": 1506
+            },
+            {
+              "copy_in": 14662,
+              "d2h": 51074,
+              "h2d": -1,
+              "launch": 5235,
+              "sync": 2246
+            },
+            {
+              "copy_in": 11647,
+              "d2h": 45475,
+              "h2d": -1,
+              "launch": 4196,
+              "sync": 1057
+            }
+          ]
+        }
+      },
+      "paired_ratios": {
+        "A_over_reference": [
+          2.010988406,
+          1.7493048,
+          1.814749058
+        ],
+        "B_over_A": [
+          0.987768859,
+          0.964340726,
+          0.847818226
+        ],
+        "B_over_reference": [
+          1.986391723,
+          1.686925861,
+          1.538577327
+        ],
+        "C_over_A": [
+          0.995671154,
+          0.986623756,
+          0.839753788
+        ],
+        "C_over_B": [
+          1.008000146,
+          1.02310701,
+          0.99048801
+        ],
+        "C_over_reference": [
+          2.002283147,
+          1.725905673,
+          1.523942395
+        ]
+      },
+      "profiles": {
+        "A": {
+          "actual_launch": [
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                263,
+                1,
+                1
+              ],
+              "window": 0
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                263,
+                1,
+                1
+              ],
+              "window": 1
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                263,
+                1,
+                1
+              ],
+              "window": 2
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                263,
+                1,
+                1
+              ],
+              "window": 3
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                263,
+                1,
+                1
+              ],
+              "window": 4
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                263,
+                1,
+                1
+              ],
+              "window": 5
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                263,
+                1,
+                1
+              ],
+              "window": 6
+            }
+          ],
+          "kernel_median_includes_mapped_input_traffic": false,
+          "medians": {
+            "d2h_us": 5.12,
+            "h2d_us": 5.919,
+            "kernel_us": 1.376,
+            "scope_us": 139.446,
+            "sync_api_us": 5.394
+          },
+          "route_counts": {
+            "A": 11,
+            "B": 0,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          },
+          "samples": [
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                },
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 5.12,
+              "h2d_us": 5.92,
+              "kernel_us": 1.6,
+              "scope_us": 680.851,
+              "sync_api_calls": 2,
+              "sync_api_us": 12.789,
+              "window": 0
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                },
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 5.056,
+              "h2d_us": 5.824,
+              "kernel_us": 1.345,
+              "scope_us": 176.527,
+              "sync_api_calls": 2,
+              "sync_api_us": 11.196000000000002,
+              "window": 1
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                },
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 5.088,
+              "h2d_us": 5.856,
+              "kernel_us": 1.375,
+              "scope_us": 148.872,
+              "sync_api_calls": 2,
+              "sync_api_us": 7.559,
+              "window": 2
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                },
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 6.239,
+              "h2d_us": 5.919,
+              "kernel_us": 1.376,
+              "scope_us": 139.446,
+              "sync_api_calls": 2,
+              "sync_api_us": 5.394,
+              "window": 3
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                },
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 5.408,
+              "h2d_us": 5.92,
+              "kernel_us": 1.376,
+              "scope_us": 108.239,
+              "sync_api_calls": 2,
+              "sync_api_us": 4.031000000000001,
+              "window": 4
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                },
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 5.12,
+              "h2d_us": 5.824,
+              "kernel_us": 1.344,
+              "scope_us": 101.815,
+              "sync_api_calls": 2,
+              "sync_api_us": 3.852,
+              "window": 5
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                },
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 5.44,
+              "h2d_us": 5.919,
+              "kernel_us": 1.376,
+              "scope_us": 93.973,
+              "sync_api_calls": 2,
+              "sync_api_us": 3.632,
+              "window": 6
+            }
+          ],
+          "trace_sha256": "c65a91fa1b11ce8efff2e36822010b8894eb2b1115bd858512a437d4457538f4"
+        },
+        "B": {
+          "actual_launch": [
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                263,
+                1,
+                1
+              ],
+              "window": 0
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                263,
+                1,
+                1
+              ],
+              "window": 1
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                263,
+                1,
+                1
+              ],
+              "window": 2
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                263,
+                1,
+                1
+              ],
+              "window": 3
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                263,
+                1,
+                1
+              ],
+              "window": 4
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                263,
+                1,
+                1
+              ],
+              "window": 5
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                263,
+                1,
+                1
+              ],
+              "window": 6
+            }
+          ],
+          "kernel_median_includes_mapped_input_traffic": false,
+          "medians": {
+            "d2h_us": 5.056,
+            "h2d_us": 12.576,
+            "kernel_us": 1.344,
+            "scope_us": 153.491,
+            "sync_api_us": 5.747999999999999
+          },
+          "route_counts": {
+            "A": 0,
+            "B": 11,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          },
+          "samples": [
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pinned"
+                },
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 5.056,
+              "h2d_us": 10.496,
+              "kernel_us": 1.343,
+              "scope_us": 417.134,
+              "sync_api_calls": 2,
+              "sync_api_us": 11.685,
+              "window": 0
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pinned"
+                },
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 5.088,
+              "h2d_us": 13.824,
+              "kernel_us": 1.344,
+              "scope_us": 156.001,
+              "sync_api_calls": 2,
+              "sync_api_us": 8.36,
+              "window": 1
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pinned"
+                },
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 5.056,
+              "h2d_us": 13.089,
+              "kernel_us": 1.376,
+              "scope_us": 156.725,
+              "sync_api_calls": 2,
+              "sync_api_us": 7.563000000000001,
+              "window": 2
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pinned"
+                },
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 5.76,
+              "h2d_us": 12.8,
+              "kernel_us": 1.376,
+              "scope_us": 153.491,
+              "sync_api_calls": 2,
+              "sync_api_us": 5.747999999999999,
+              "window": 3
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pinned"
+                },
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 5.056,
+              "h2d_us": 12.576,
+              "kernel_us": 1.376,
+              "scope_us": 142.377,
+              "sync_api_calls": 2,
+              "sync_api_us": 5.493,
+              "window": 4
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pinned"
+                },
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 5.088,
+              "h2d_us": 9.664,
+              "kernel_us": 1.343,
+              "scope_us": 116.06,
+              "sync_api_calls": 2,
+              "sync_api_us": 3.903,
+              "window": 5
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pinned"
+                },
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 5.056,
+              "h2d_us": 9.76,
+              "kernel_us": 1.344,
+              "scope_us": 100.221,
+              "sync_api_calls": 2,
+              "sync_api_us": 3.9720000000000004,
+              "window": 6
+            }
+          ],
+          "trace_sha256": "4899b31113b10f83976ca66ddfe0160aa585916d0282530dc3c14445e93e2fab"
+        },
+        "C": {
+          "actual_launch": [
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                263,
+                1,
+                1
+              ],
+              "window": 0
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                263,
+                1,
+                1
+              ],
+              "window": 1
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                263,
+                1,
+                1
+              ],
+              "window": 2
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                263,
+                1,
+                1
+              ],
+              "window": 3
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                263,
+                1,
+                1
+              ],
+              "window": 4
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                263,
+                1,
+                1
+              ],
+              "window": 5
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                263,
+                1,
+                1
+              ],
+              "window": 6
+            }
+          ],
+          "kernel_median_includes_mapped_input_traffic": true,
+          "medians": {
+            "d2h_us": 4.864,
+            "h2d_us": 0,
+            "kernel_us": 10.048,
+            "scope_us": 107.014,
+            "sync_api_us": 4.386
+          },
+          "route_counts": {
+            "A": 0,
+            "B": 0,
+            "C": 11,
+            "failed": 0,
+            "fallback": 0
+          },
+          "samples": [
+            {
+              "copies": [
+                null,
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 1,
+              "d2h_us": 4.928,
+              "h2d_us": 0,
+              "kernel_us": 11.456,
+              "scope_us": 828.755,
+              "sync_api_calls": 2,
+              "sync_api_us": 11.231000000000002,
+              "window": 0
+            },
+            {
+              "copies": [
+                null,
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 1,
+              "d2h_us": 4.896,
+              "h2d_us": 0,
+              "kernel_us": 11.457,
+              "scope_us": 145.999,
+              "sync_api_calls": 2,
+              "sync_api_us": 6.649,
+              "window": 1
+            },
+            {
+              "copies": [
+                null,
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 1,
+              "d2h_us": 4.864,
+              "h2d_us": 0,
+              "kernel_us": 10.048,
+              "scope_us": 110.449,
+              "sync_api_calls": 2,
+              "sync_api_us": 4.835,
+              "window": 2
+            },
+            {
+              "copies": [
+                null,
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 1,
+              "d2h_us": 4.864,
+              "h2d_us": 0,
+              "kernel_us": 10.368,
+              "scope_us": 107.014,
+              "sync_api_calls": 2,
+              "sync_api_us": 4.386,
+              "window": 3
+            },
+            {
+              "copies": [
+                null,
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 1,
+              "d2h_us": 4.865,
+              "h2d_us": 0,
+              "kernel_us": 9.952,
+              "scope_us": 101.178,
+              "sync_api_calls": 2,
+              "sync_api_us": 4.3069999999999995,
+              "window": 4
+            },
+            {
+              "copies": [
+                null,
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 1,
+              "d2h_us": 4.864,
+              "h2d_us": 0,
+              "kernel_us": 10.017,
+              "scope_us": 101.133,
+              "sync_api_calls": 2,
+              "sync_api_us": 4.184,
+              "window": 5
+            },
+            {
+              "copies": [
+                null,
+                {
+                  "bytes_if_reported": 268544,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 1,
+              "d2h_us": 4.864,
+              "h2d_us": 0,
+              "kernel_us": 10.047,
+              "scope_us": 100.01,
+              "sync_api_calls": 2,
+              "sync_api_us": 4.006,
+              "window": 6
+            }
+          ],
+          "trace_sha256": "f19491b57c627169edb9b41b423f573821f96efda778760c4e48d3bf83770f0b"
+        }
+      },
+      "states": [
+        {
+          "arms": {
+            "A": {
+              "checks": {
+                "cpu_storage_independent": true,
+                "current_updated": true,
+                "input_unchanged": true,
+                "official": true,
+                "params_unchanged": true,
+                "previous_unchanged": true
+              },
+              "context": {
+                "alias_aligned": -1,
+                "alias_matched": -1,
+                "can_map": 1,
+                "capture_status": 0,
+                "context_flags": 8,
+                "context_mapped": 1,
+                "driver_slot_flags": -1,
+                "ordinal": 0,
+                "ready": 1,
+                "slot_bytes": 524288,
+                "stream_owned": 1
+              },
+              "native": {
+                "gpu_peak_extra_bytes": 537600,
+                "native_calls": 1,
+                "torch_pinned_peak_bytes": 0
+              },
+              "queue_after": [
+                2,
+                1,
+                1,
+                0,
+                0
+              ],
+              "queue_before": [
+                1,
+                1,
+                1,
+                0,
+                0
+              ],
+              "valid": true,
+              "versus_reference": {
+                "bitwise_match": true,
+                "compatible": true,
+                "different_elements": 0,
+                "element_tolerance": true,
+                "finite": true,
+                "max_absolute": 0.0,
+                "relative_l2": 0.0,
+                "relative_tolerance": true
+              }
+            },
+            "B": {
+              "checks": {
+                "cpu_storage_independent": true,
+                "current_updated": true,
+                "input_unchanged": true,
+                "official": true,
+                "params_unchanged": true,
+                "previous_unchanged": true
+              },
+              "context": {
+                "alias_aligned": 1,
+                "alias_matched": 1,
+                "can_map": 1,
+                "capture_status": 0,
+                "context_flags": 8,
+                "context_mapped": 1,
+                "driver_slot_flags": 2,
+                "ordinal": 0,
+                "ready": 1,
+                "slot_bytes": 524288,
+                "stream_owned": 1
+              },
+              "native": {
+                "gpu_peak_extra_bytes": 537600,
+                "native_calls": 1,
+                "torch_pinned_peak_bytes": 0
+              },
+              "queue_after": [
+                2,
+                2,
+                1,
+                0,
+                0
+              ],
+              "queue_before": [
+                2,
+                1,
+                1,
+                0,
+                0
+              ],
+              "valid": true,
+              "versus_reference": {
+                "bitwise_match": true,
+                "compatible": true,
+                "different_elements": 0,
+                "element_tolerance": true,
+                "finite": true,
+                "max_absolute": 0.0,
+                "relative_l2": 0.0,
+                "relative_tolerance": true
+              }
+            },
+            "C": {
+              "checks": {
+                "cpu_storage_independent": true,
+                "current_updated": true,
+                "input_unchanged": true,
+                "official": true,
+                "params_unchanged": true,
+                "previous_unchanged": true
+              },
+              "context": {
+                "alias_aligned": 1,
+                "alias_matched": 1,
+                "can_map": 1,
+                "capture_status": 0,
+                "context_flags": 8,
+                "context_mapped": 1,
+                "driver_slot_flags": 2,
+                "ordinal": 0,
+                "ready": 1,
+                "slot_bytes": 524288,
+                "stream_owned": 1
+              },
+              "native": {
+                "gpu_peak_extra_bytes": 537600,
+                "native_calls": 1,
+                "torch_pinned_peak_bytes": 0
+              },
+              "queue_after": [
+                2,
+                2,
+                2,
+                0,
+                0
+              ],
+              "queue_before": [
+                2,
+                2,
+                1,
+                0,
+                0
+              ],
+              "valid": true,
+              "versus_reference": {
+                "bitwise_match": true,
+                "compatible": true,
+                "different_elements": 0,
+                "element_tolerance": true,
+                "finite": true,
+                "max_absolute": 0.0,
+                "relative_l2": 0.0,
+                "relative_tolerance": true
+              }
+            }
+          },
+          "context_before": {
+            "alias_aligned": -1,
+            "alias_matched": -1,
+            "can_map": 1,
+            "capture_status": 0,
+            "context_flags": 8,
+            "context_mapped": 1,
+            "driver_slot_flags": -1,
+            "ordinal": 0,
+            "ready": 1,
+            "slot_bytes": 524288,
+            "stream_owned": 1
+          },
+          "cross_arm_bf16": {
+            "B": {
+              "bitwise_match": true,
+              "compatible": true,
+              "different_elements": 0,
+              "element_tolerance": true,
+              "finite": true,
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "relative_tolerance": true
+            },
+            "C": {
+              "bitwise_match": true,
+              "compatible": true,
+              "different_elements": 0,
+              "element_tolerance": true,
+              "finite": true,
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "relative_tolerance": true
+            }
+          },
+          "in_place_update": false,
+          "independent_outputs": true,
+          "input_parameter_addresses_preserved": true,
+          "live_values_changed": true,
+          "same_verified_context": true,
+          "stream": "default"
+        },
+        {
+          "arms": {
+            "A": {
+              "checks": {
+                "cpu_storage_independent": true,
+                "current_updated": true,
+                "input_unchanged": true,
+                "official": true,
+                "params_unchanged": true,
+                "previous_unchanged": true
+              },
+              "context": {
+                "alias_aligned": -1,
+                "alias_matched": -1,
+                "can_map": 1,
+                "capture_status": 0,
+                "context_flags": 8,
+                "context_mapped": 1,
+                "driver_slot_flags": -1,
+                "ordinal": 0,
+                "ready": 1,
+                "slot_bytes": 524288,
+                "stream_owned": 1
+              },
+              "native": {
+                "gpu_peak_extra_bytes": 537600,
+                "native_calls": 1,
+                "torch_pinned_peak_bytes": 0
+              },
+              "queue_after": [
+                3,
+                2,
+                2,
+                0,
+                0
+              ],
+              "queue_before": [
+                2,
+                2,
+                2,
+                0,
+                0
+              ],
+              "valid": true,
+              "versus_reference": {
+                "bitwise_match": true,
+                "compatible": true,
+                "different_elements": 0,
+                "element_tolerance": true,
+                "finite": true,
+                "max_absolute": 0.0,
+                "relative_l2": 0.0,
+                "relative_tolerance": true
+              }
+            },
+            "B": {
+              "checks": {
+                "cpu_storage_independent": true,
+                "current_updated": true,
+                "input_unchanged": true,
+                "official": true,
+                "params_unchanged": true,
+                "previous_unchanged": true
+              },
+              "context": {
+                "alias_aligned": 1,
+                "alias_matched": 1,
+                "can_map": 1,
+                "capture_status": 0,
+                "context_flags": 8,
+                "context_mapped": 1,
+                "driver_slot_flags": 2,
+                "ordinal": 0,
+                "ready": 1,
+                "slot_bytes": 524288,
+                "stream_owned": 1
+              },
+              "native": {
+                "gpu_peak_extra_bytes": 537600,
+                "native_calls": 1,
+                "torch_pinned_peak_bytes": 0
+              },
+              "queue_after": [
+                3,
+                3,
+                2,
+                0,
+                0
+              ],
+              "queue_before": [
+                3,
+                2,
+                2,
+                0,
+                0
+              ],
+              "valid": true,
+              "versus_reference": {
+                "bitwise_match": true,
+                "compatible": true,
+                "different_elements": 0,
+                "element_tolerance": true,
+                "finite": true,
+                "max_absolute": 0.0,
+                "relative_l2": 0.0,
+                "relative_tolerance": true
+              }
+            },
+            "C": {
+              "checks": {
+                "cpu_storage_independent": true,
+                "current_updated": true,
+                "input_unchanged": true,
+                "official": true,
+                "params_unchanged": true,
+                "previous_unchanged": true
+              },
+              "context": {
+                "alias_aligned": 1,
+                "alias_matched": 1,
+                "can_map": 1,
+                "capture_status": 0,
+                "context_flags": 8,
+                "context_mapped": 1,
+                "driver_slot_flags": 2,
+                "ordinal": 0,
+                "ready": 1,
+                "slot_bytes": 524288,
+                "stream_owned": 1
+              },
+              "native": {
+                "gpu_peak_extra_bytes": 537600,
+                "native_calls": 1,
+                "torch_pinned_peak_bytes": 0
+              },
+              "queue_after": [
+                3,
+                3,
+                3,
+                0,
+                0
+              ],
+              "queue_before": [
+                3,
+                3,
+                2,
+                0,
+                0
+              ],
+              "valid": true,
+              "versus_reference": {
+                "bitwise_match": true,
+                "compatible": true,
+                "different_elements": 0,
+                "element_tolerance": true,
+                "finite": true,
+                "max_absolute": 0.0,
+                "relative_l2": 0.0,
+                "relative_tolerance": true
+              }
+            }
+          },
+          "context_before": {
+            "alias_aligned": -1,
+            "alias_matched": -1,
+            "can_map": 1,
+            "capture_status": 0,
+            "context_flags": 8,
+            "context_mapped": 1,
+            "driver_slot_flags": -1,
+            "ordinal": 0,
+            "ready": 1,
+            "slot_bytes": 524288,
+            "stream_owned": 1
+          },
+          "cross_arm_bf16": {
+            "B": {
+              "bitwise_match": true,
+              "compatible": true,
+              "different_elements": 0,
+              "element_tolerance": true,
+              "finite": true,
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "relative_tolerance": true
+            },
+            "C": {
+              "bitwise_match": true,
+              "compatible": true,
+              "different_elements": 0,
+              "element_tolerance": true,
+              "finite": true,
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "relative_tolerance": true
+            }
+          },
+          "in_place_update": true,
+          "independent_outputs": true,
+          "input_parameter_addresses_preserved": true,
+          "live_values_changed": true,
+          "same_verified_context": true,
+          "stream": "alternate"
+        }
+      ],
+      "strictly_above_2x_in_all_three_rounds": {
+        "A": false,
+        "B": false,
+        "C": false
+      },
+      "warm_end_to_end_microseconds": {
+        "A": [
+          81.2292099,
+          77.43164897,
+          75.116753578
+        ],
+        "B": [
+          82.23503828,
+          80.294907093,
+          88.600069284
+        ],
+        "C": [
+          81.58236742,
+          78.481435776,
+          89.450925589
+        ],
+        "reference": [
+          163.350999355,
+          135.451555252,
+          136.318057775
+        ]
+      },
+      "warm_route_counts": {
+        "A": [
+          {
+            "A": 10,
+            "B": 0,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          },
+          {
+            "A": 10,
+            "B": 0,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          },
+          {
+            "A": 10,
+            "B": 0,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          }
+        ],
+        "B": [
+          {
+            "A": 0,
+            "B": 10,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          },
+          {
+            "A": 0,
+            "B": 10,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          },
+          {
+            "A": 0,
+            "B": 10,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          }
+        ],
+        "C": [
+          {
+            "A": 0,
+            "B": 0,
+            "C": 10,
+            "failed": 0,
+            "fallback": 0
+          },
+          {
+            "A": 0,
+            "B": 0,
+            "C": 10,
+            "failed": 0,
+            "fallback": 0
+          },
+          {
+            "A": 0,
+            "B": 0,
+            "C": 10,
+            "failed": 0,
+            "fallback": 0
+          }
+        ]
+      },
+      "workload": {
+        "D": 128,
+        "M": 1049,
+        "family": "norm"
+      }
+    },
+    {
+      "above_comparator_warm_rounds": {
+        "A_over_reference": 3,
+        "B_over_A": 0,
+        "B_over_reference": 3,
+        "C_over_A": 0,
+        "C_over_B": 3,
+        "C_over_reference": 3
+      },
+      "compile": {
+        "block": [
+          128,
+          1,
+          1
+        ],
+        "constants": [
+          1511,
+          128,
+          4,
+          128
+        ],
+        "cubin_sha256": "5151ad27de88ae0cc314b296a37a724ac6673686f0c372e49d5fc69662ab8f01",
+        "driver": {
+          "local_bytes_per_thread": 0,
+          "max_dynamic_shared_bytes": 49152,
+          "max_threads_per_block": 1024,
+          "registers_per_thread": 25,
+          "static_shared_bytes": 0,
+          "theoretical_active_blocks_per_sm": 12,
+          "triton_n_spills": 0
+        },
+        "dynamic_shared_bytes": 256,
+        "grid": [
+          378,
+          1,
+          1
+        ],
+        "ptx_argument_count": 5,
+        "ptx_sha256": "dc10651bd545acf3d1d084c9108a85585104911d8c89b45979b32e15f9414e51",
+        "resource_request": {
+          "aligned_input_span": 386816,
+          "illustrative_workspace_roundup_512_bytes": 774144,
+          "input_bytes": 386816,
+          "output_bytes": 386816,
+          "workspace_requested_bytes": 773887
+        },
+        "stages": 3,
+        "warps": 4
+      },
+      "native_cpu_phases": {
+        "B": {
+          "median_ns": {
+            "copy_in": 16431,
+            "d2h": 59758,
+            "h2d": 5040,
+            "launch": 5151,
+            "sync": 1289
+          },
+          "route_counts": {
+            "A": 0,
+            "B": 3,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          },
+          "samples_ns": [
+            {
+              "copy_in": 18115,
+              "d2h": 59758,
+              "h2d": 5699,
+              "launch": 5227,
+              "sync": 1273
+            },
+            {
+              "copy_in": 16431,
+              "d2h": 61726,
+              "h2d": 5040,
+              "launch": 5151,
+              "sync": 1289
+            },
+            {
+              "copy_in": 16128,
+              "d2h": 54539,
+              "h2d": 4598,
+              "launch": 4580,
+              "sync": 1302
+            }
+          ]
+        },
+        "C": {
+          "median_ns": {
+            "copy_in": 16785,
+            "d2h": 64564,
+            "h2d": -1,
+            "launch": 4599,
+            "sync": 1155
+          },
+          "route_counts": {
+            "A": 0,
+            "B": 0,
+            "C": 3,
+            "failed": 0,
+            "fallback": 0
+          },
+          "samples_ns": [
+            {
+              "copy_in": 16785,
+              "d2h": 64564,
+              "h2d": -1,
+              "launch": 4745,
+              "sync": 1245
+            },
+            {
+              "copy_in": 16370,
+              "d2h": 64469,
+              "h2d": -1,
+              "launch": 4599,
+              "sync": 1128
+            },
+            {
+              "copy_in": 17237,
+              "d2h": 65719,
+              "h2d": -1,
+              "launch": 4369,
+              "sync": 1155
+            }
+          ]
+        }
+      },
+      "paired_ratios": {
+        "A_over_reference": [
+          1.63417795,
+          1.626121687,
+          1.723519785
+        ],
+        "B_over_A": [
+          0.956953104,
+          0.902713767,
+          0.895461207
+        ],
+        "B_over_reference": [
+          1.563831662,
+          1.467922433,
+          1.543345106
+        ],
+        "C_over_A": [
+          0.965254185,
+          0.951995655,
+          0.954980194
+        ],
+        "C_over_B": [
+          1.008674491,
+          1.054593039,
+          1.066467411
+        ],
+        "C_over_reference": [
+          1.577397106,
+          1.54806078,
+          1.64592726
+        ]
+      },
+      "profiles": {
+        "A": {
+          "actual_launch": [
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                378,
+                1,
+                1
+              ],
+              "window": 0
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                378,
+                1,
+                1
+              ],
+              "window": 1
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                378,
+                1,
+                1
+              ],
+              "window": 2
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                378,
+                1,
+                1
+              ],
+              "window": 3
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                378,
+                1,
+                1
+              ],
+              "window": 4
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                378,
+                1,
+                1
+              ],
+              "window": 5
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                378,
+                1,
+                1
+              ],
+              "window": 6
+            }
+          ],
+          "kernel_median_includes_mapped_input_traffic": false,
+          "medians": {
+            "d2h_us": 7.104,
+            "h2d_us": 8.0,
+            "kernel_us": 1.44,
+            "scope_us": 141.953,
+            "sync_api_us": 6.329
+          },
+          "route_counts": {
+            "A": 11,
+            "B": 0,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          },
+          "samples": [
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                },
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 7.201,
+              "h2d_us": 7.969,
+              "kernel_us": 1.632,
+              "scope_us": 1284.533,
+              "sync_api_calls": 2,
+              "sync_api_us": 13.776,
+              "window": 0
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                },
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 7.136,
+              "h2d_us": 7.936,
+              "kernel_us": 1.408,
+              "scope_us": 189.678,
+              "sync_api_calls": 2,
+              "sync_api_us": 8.033999999999999,
+              "window": 1
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                },
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 7.104,
+              "h2d_us": 7.937,
+              "kernel_us": 1.44,
+              "scope_us": 153.904,
+              "sync_api_calls": 2,
+              "sync_api_us": 6.637,
+              "window": 2
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                },
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 7.136,
+              "h2d_us": 8.0,
+              "kernel_us": 1.44,
+              "scope_us": 123.874,
+              "sync_api_calls": 2,
+              "sync_api_us": 4.8,
+              "window": 3
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                },
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 7.104,
+              "h2d_us": 8.0,
+              "kernel_us": 1.44,
+              "scope_us": 128.382,
+              "sync_api_calls": 2,
+              "sync_api_us": 5.029,
+              "window": 4
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                },
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 7.104,
+              "h2d_us": 8.0,
+              "kernel_us": 1.408,
+              "scope_us": 141.953,
+              "sync_api_calls": 2,
+              "sync_api_us": 6.329,
+              "window": 5
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                },
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 7.104,
+              "h2d_us": 8.033,
+              "kernel_us": 1.408,
+              "scope_us": 136.093,
+              "sync_api_calls": 2,
+              "sync_api_us": 4.433999999999999,
+              "window": 6
+            }
+          ],
+          "trace_sha256": "06d5966a9ef1da367056714f55c2f0a81a313291fdd813b957ce996a3bd65799"
+        },
+        "B": {
+          "actual_launch": [
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                378,
+                1,
+                1
+              ],
+              "window": 0
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                378,
+                1,
+                1
+              ],
+              "window": 1
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                378,
+                1,
+                1
+              ],
+              "window": 2
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                378,
+                1,
+                1
+              ],
+              "window": 3
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                378,
+                1,
+                1
+              ],
+              "window": 4
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                378,
+                1,
+                1
+              ],
+              "window": 5
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                378,
+                1,
+                1
+              ],
+              "window": 6
+            }
+          ],
+          "kernel_median_includes_mapped_input_traffic": false,
+          "medians": {
+            "d2h_us": 7.136,
+            "h2d_us": 12.928,
+            "kernel_us": 1.408,
+            "scope_us": 150.875,
+            "sync_api_us": 6.351
+          },
+          "route_counts": {
+            "A": 0,
+            "B": 11,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          },
+          "samples": [
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pinned"
+                },
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 7.168,
+              "h2d_us": 7.872,
+              "kernel_us": 1.632,
+              "scope_us": 1565.242,
+              "sync_api_calls": 2,
+              "sync_api_us": 13.743,
+              "window": 0
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pinned"
+                },
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 7.136,
+              "h2d_us": 19.008,
+              "kernel_us": 1.408,
+              "scope_us": 226.06,
+              "sync_api_calls": 2,
+              "sync_api_us": 10.402000000000001,
+              "window": 1
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pinned"
+                },
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 7.104,
+              "h2d_us": 12.865,
+              "kernel_us": 1.44,
+              "scope_us": 146.802,
+              "sync_api_calls": 2,
+              "sync_api_us": 6.351,
+              "window": 2
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pinned"
+                },
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 7.136,
+              "h2d_us": 13.215,
+              "kernel_us": 1.407,
+              "scope_us": 146.096,
+              "sync_api_calls": 2,
+              "sync_api_us": 6.0600000000000005,
+              "window": 3
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pinned"
+                },
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 7.104,
+              "h2d_us": 12.896,
+              "kernel_us": 1.408,
+              "scope_us": 150.875,
+              "sync_api_calls": 2,
+              "sync_api_us": 6.856,
+              "window": 4
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pinned"
+                },
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 7.136,
+              "h2d_us": 17.888,
+              "kernel_us": 1.409,
+              "scope_us": 160.989,
+              "sync_api_calls": 2,
+              "sync_api_us": 5.802,
+              "window": 5
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pinned"
+                },
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 7.104,
+              "h2d_us": 12.928,
+              "kernel_us": 1.408,
+              "scope_us": 135.489,
+              "sync_api_calls": 2,
+              "sync_api_us": 5.965,
+              "window": 6
+            }
+          ],
+          "trace_sha256": "d0d941b7f726e271a9aa267a0b4134eb2d1b95f9353c15e9ccd2beecef6ea820"
+        },
+        "C": {
+          "actual_launch": [
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                378,
+                1,
+                1
+              ],
+              "window": 0
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                378,
+                1,
+                1
+              ],
+              "window": 1
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                378,
+                1,
+                1
+              ],
+              "window": 2
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                378,
+                1,
+                1
+              ],
+              "window": 3
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                378,
+                1,
+                1
+              ],
+              "window": 4
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                378,
+                1,
+                1
+              ],
+              "window": 5
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                378,
+                1,
+                1
+              ],
+              "window": 6
+            }
+          ],
+          "kernel_median_includes_mapped_input_traffic": true,
+          "medians": {
+            "d2h_us": 6.912,
+            "h2d_us": 0,
+            "kernel_us": 13.568,
+            "scope_us": 157.256,
+            "sync_api_us": 7.062
+          },
+          "route_counts": {
+            "A": 0,
+            "B": 0,
+            "C": 11,
+            "failed": 0,
+            "fallback": 0
+          },
+          "samples": [
+            {
+              "copies": [
+                null,
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 1,
+              "d2h_us": 7.201,
+              "h2d_us": 0,
+              "kernel_us": 9.504,
+              "scope_us": 654.407,
+              "sync_api_calls": 2,
+              "sync_api_us": 10.498999999999999,
+              "window": 0
+            },
+            {
+              "copies": [
+                null,
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 1,
+              "d2h_us": 6.912,
+              "h2d_us": 0,
+              "kernel_us": 13.568,
+              "scope_us": 157.256,
+              "sync_api_calls": 2,
+              "sync_api_us": 7.737,
+              "window": 1
+            },
+            {
+              "copies": [
+                null,
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 1,
+              "d2h_us": 6.912,
+              "h2d_us": 0,
+              "kernel_us": 13.537,
+              "scope_us": 134.186,
+              "sync_api_calls": 2,
+              "sync_api_us": 6.42,
+              "window": 2
+            },
+            {
+              "copies": [
+                null,
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 1,
+              "d2h_us": 6.912,
+              "h2d_us": 0,
+              "kernel_us": 14.112,
+              "scope_us": 137.105,
+              "sync_api_calls": 2,
+              "sync_api_us": 5.8870000000000005,
+              "window": 3
+            },
+            {
+              "copies": [
+                null,
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 1,
+              "d2h_us": 6.912,
+              "h2d_us": 0,
+              "kernel_us": 13.281,
+              "scope_us": 134.943,
+              "sync_api_calls": 2,
+              "sync_api_us": 5.628,
+              "window": 4
+            },
+            {
+              "copies": [
+                null,
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 1,
+              "d2h_us": 6.944,
+              "h2d_us": 0,
+              "kernel_us": 17.953,
+              "scope_us": 197.474,
+              "sync_api_calls": 2,
+              "sync_api_us": 9.607,
+              "window": 5
+            },
+            {
+              "copies": [
+                null,
+                {
+                  "bytes_if_reported": 386816,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 1,
+              "d2h_us": 6.945,
+              "h2d_us": 0,
+              "kernel_us": 17.408,
+              "scope_us": 167.387,
+              "sync_api_calls": 2,
+              "sync_api_us": 7.062,
+              "window": 6
+            }
+          ],
+          "trace_sha256": "ea19ef00b62cbb12e6f047a04b4e04ef65d592c41ceeca3917f2f5e47b481636"
+        }
+      },
+      "states": [
+        {
+          "arms": {
+            "A": {
+              "checks": {
+                "cpu_storage_independent": true,
+                "current_updated": true,
+                "input_unchanged": true,
+                "official": true,
+                "params_unchanged": true,
+                "previous_unchanged": true
+              },
+              "context": {
+                "alias_aligned": -1,
+                "alias_matched": -1,
+                "can_map": 1,
+                "capture_status": 0,
+                "context_flags": 8,
+                "context_mapped": 1,
+                "driver_slot_flags": -1,
+                "ordinal": 0,
+                "ready": 1,
+                "slot_bytes": 524288,
+                "stream_owned": 1
+              },
+              "native": {
+                "gpu_peak_extra_bytes": 774144,
+                "native_calls": 1,
+                "torch_pinned_peak_bytes": 0
+              },
+              "queue_after": [
+                34,
+                33,
+                33,
+                0,
+                0
+              ],
+              "queue_before": [
+                33,
+                33,
+                33,
+                0,
+                0
+              ],
+              "valid": true,
+              "versus_reference": {
+                "bitwise_match": false,
+                "compatible": true,
+                "different_elements": 5,
+                "element_tolerance": true,
+                "finite": true,
+                "max_absolute": 0.00390625,
+                "relative_l2": 2.0880367763407184e-05,
+                "relative_tolerance": true
+              }
+            },
+            "B": {
+              "checks": {
+                "cpu_storage_independent": true,
+                "current_updated": true,
+                "input_unchanged": true,
+                "official": true,
+                "params_unchanged": true,
+                "previous_unchanged": true
+              },
+              "context": {
+                "alias_aligned": 1,
+                "alias_matched": 1,
+                "can_map": 1,
+                "capture_status": 0,
+                "context_flags": 8,
+                "context_mapped": 1,
+                "driver_slot_flags": 2,
+                "ordinal": 0,
+                "ready": 1,
+                "slot_bytes": 524288,
+                "stream_owned": 1
+              },
+              "native": {
+                "gpu_peak_extra_bytes": 774144,
+                "native_calls": 1,
+                "torch_pinned_peak_bytes": 0
+              },
+              "queue_after": [
+                34,
+                34,
+                33,
+                0,
+                0
+              ],
+              "queue_before": [
+                34,
+                33,
+                33,
+                0,
+                0
+              ],
+              "valid": true,
+              "versus_reference": {
+                "bitwise_match": false,
+                "compatible": true,
+                "different_elements": 5,
+                "element_tolerance": true,
+                "finite": true,
+                "max_absolute": 0.00390625,
+                "relative_l2": 2.0880367763407184e-05,
+                "relative_tolerance": true
+              }
+            },
+            "C": {
+              "checks": {
+                "cpu_storage_independent": true,
+                "current_updated": true,
+                "input_unchanged": true,
+                "official": true,
+                "params_unchanged": true,
+                "previous_unchanged": true
+              },
+              "context": {
+                "alias_aligned": 1,
+                "alias_matched": 1,
+                "can_map": 1,
+                "capture_status": 0,
+                "context_flags": 8,
+                "context_mapped": 1,
+                "driver_slot_flags": 2,
+                "ordinal": 0,
+                "ready": 1,
+                "slot_bytes": 524288,
+                "stream_owned": 1
+              },
+              "native": {
+                "gpu_peak_extra_bytes": 774144,
+                "native_calls": 1,
+                "torch_pinned_peak_bytes": 0
+              },
+              "queue_after": [
+                34,
+                34,
+                34,
+                0,
+                0
+              ],
+              "queue_before": [
+                34,
+                34,
+                33,
+                0,
+                0
+              ],
+              "valid": true,
+              "versus_reference": {
+                "bitwise_match": false,
+                "compatible": true,
+                "different_elements": 5,
+                "element_tolerance": true,
+                "finite": true,
+                "max_absolute": 0.00390625,
+                "relative_l2": 2.0880367763407184e-05,
+                "relative_tolerance": true
+              }
+            }
+          },
+          "context_before": {
+            "alias_aligned": -1,
+            "alias_matched": -1,
+            "can_map": 1,
+            "capture_status": 0,
+            "context_flags": 8,
+            "context_mapped": 1,
+            "driver_slot_flags": -1,
+            "ordinal": 0,
+            "ready": 1,
+            "slot_bytes": 524288,
+            "stream_owned": 1
+          },
+          "cross_arm_bf16": {
+            "B": {
+              "bitwise_match": true,
+              "compatible": true,
+              "different_elements": 0,
+              "element_tolerance": true,
+              "finite": true,
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "relative_tolerance": true
+            },
+            "C": {
+              "bitwise_match": true,
+              "compatible": true,
+              "different_elements": 0,
+              "element_tolerance": true,
+              "finite": true,
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "relative_tolerance": true
+            }
+          },
+          "in_place_update": false,
+          "independent_outputs": true,
+          "input_parameter_addresses_preserved": true,
+          "live_values_changed": true,
+          "same_verified_context": true,
+          "stream": "default"
+        },
+        {
+          "arms": {
+            "A": {
+              "checks": {
+                "cpu_storage_independent": true,
+                "current_updated": true,
+                "input_unchanged": true,
+                "official": true,
+                "params_unchanged": true,
+                "previous_unchanged": true
+              },
+              "context": {
+                "alias_aligned": -1,
+                "alias_matched": -1,
+                "can_map": 1,
+                "capture_status": 0,
+                "context_flags": 8,
+                "context_mapped": 1,
+                "driver_slot_flags": -1,
+                "ordinal": 0,
+                "ready": 1,
+                "slot_bytes": 524288,
+                "stream_owned": 1
+              },
+              "native": {
+                "gpu_peak_extra_bytes": 774144,
+                "native_calls": 1,
+                "torch_pinned_peak_bytes": 0
+              },
+              "queue_after": [
+                35,
+                34,
+                34,
+                0,
+                0
+              ],
+              "queue_before": [
+                34,
+                34,
+                34,
+                0,
+                0
+              ],
+              "valid": true,
+              "versus_reference": {
+                "bitwise_match": false,
+                "compatible": true,
+                "different_elements": 2,
+                "element_tolerance": true,
+                "finite": true,
+                "max_absolute": 0.0009765625,
+                "relative_l2": 6.002738710244798e-06,
+                "relative_tolerance": true
+              }
+            },
+            "B": {
+              "checks": {
+                "cpu_storage_independent": true,
+                "current_updated": true,
+                "input_unchanged": true,
+                "official": true,
+                "params_unchanged": true,
+                "previous_unchanged": true
+              },
+              "context": {
+                "alias_aligned": 1,
+                "alias_matched": 1,
+                "can_map": 1,
+                "capture_status": 0,
+                "context_flags": 8,
+                "context_mapped": 1,
+                "driver_slot_flags": 2,
+                "ordinal": 0,
+                "ready": 1,
+                "slot_bytes": 524288,
+                "stream_owned": 1
+              },
+              "native": {
+                "gpu_peak_extra_bytes": 774144,
+                "native_calls": 1,
+                "torch_pinned_peak_bytes": 0
+              },
+              "queue_after": [
+                35,
+                35,
+                34,
+                0,
+                0
+              ],
+              "queue_before": [
+                35,
+                34,
+                34,
+                0,
+                0
+              ],
+              "valid": true,
+              "versus_reference": {
+                "bitwise_match": false,
+                "compatible": true,
+                "different_elements": 2,
+                "element_tolerance": true,
+                "finite": true,
+                "max_absolute": 0.0009765625,
+                "relative_l2": 6.002738710244798e-06,
+                "relative_tolerance": true
+              }
+            },
+            "C": {
+              "checks": {
+                "cpu_storage_independent": true,
+                "current_updated": true,
+                "input_unchanged": true,
+                "official": true,
+                "params_unchanged": true,
+                "previous_unchanged": true
+              },
+              "context": {
+                "alias_aligned": 1,
+                "alias_matched": 1,
+                "can_map": 1,
+                "capture_status": 0,
+                "context_flags": 8,
+                "context_mapped": 1,
+                "driver_slot_flags": 2,
+                "ordinal": 0,
+                "ready": 1,
+                "slot_bytes": 524288,
+                "stream_owned": 1
+              },
+              "native": {
+                "gpu_peak_extra_bytes": 774144,
+                "native_calls": 1,
+                "torch_pinned_peak_bytes": 0
+              },
+              "queue_after": [
+                35,
+                35,
+                35,
+                0,
+                0
+              ],
+              "queue_before": [
+                35,
+                35,
+                34,
+                0,
+                0
+              ],
+              "valid": true,
+              "versus_reference": {
+                "bitwise_match": false,
+                "compatible": true,
+                "different_elements": 2,
+                "element_tolerance": true,
+                "finite": true,
+                "max_absolute": 0.0009765625,
+                "relative_l2": 6.002738710244798e-06,
+                "relative_tolerance": true
+              }
+            }
+          },
+          "context_before": {
+            "alias_aligned": -1,
+            "alias_matched": -1,
+            "can_map": 1,
+            "capture_status": 0,
+            "context_flags": 8,
+            "context_mapped": 1,
+            "driver_slot_flags": -1,
+            "ordinal": 0,
+            "ready": 1,
+            "slot_bytes": 524288,
+            "stream_owned": 1
+          },
+          "cross_arm_bf16": {
+            "B": {
+              "bitwise_match": true,
+              "compatible": true,
+              "different_elements": 0,
+              "element_tolerance": true,
+              "finite": true,
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "relative_tolerance": true
+            },
+            "C": {
+              "bitwise_match": true,
+              "compatible": true,
+              "different_elements": 0,
+              "element_tolerance": true,
+              "finite": true,
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "relative_tolerance": true
+            }
+          },
+          "in_place_update": true,
+          "independent_outputs": true,
+          "input_parameter_addresses_preserved": true,
+          "live_values_changed": true,
+          "same_verified_context": true,
+          "stream": "alternate"
+        }
+      ],
+      "strictly_above_2x_in_all_three_rounds": {
+        "A": false,
+        "B": false,
+        "C": false
+      },
+      "warm_end_to_end_microseconds": {
+        "A": [
+          105.208158493,
+          100.54782033,
+          98.793953657
+        ],
+        "B": [
+          109.940767288,
+          111.38394475,
+          110.327452421
+        ],
+        "C": [
+          108.99528861,
+          105.617940426,
+          103.451311588
+        ],
+        "reference": [
+          171.928852797,
+          163.502991199,
+          170.273333788
+        ]
+      },
+      "warm_route_counts": {
+        "A": [
+          {
+            "A": 10,
+            "B": 0,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          },
+          {
+            "A": 10,
+            "B": 0,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          },
+          {
+            "A": 10,
+            "B": 0,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          }
+        ],
+        "B": [
+          {
+            "A": 0,
+            "B": 10,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          },
+          {
+            "A": 0,
+            "B": 10,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          },
+          {
+            "A": 0,
+            "B": 10,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          }
+        ],
+        "C": [
+          {
+            "A": 0,
+            "B": 0,
+            "C": 10,
+            "failed": 0,
+            "fallback": 0
+          },
+          {
+            "A": 0,
+            "B": 0,
+            "C": 10,
+            "failed": 0,
+            "fallback": 0
+          },
+          {
+            "A": 0,
+            "B": 0,
+            "C": 10,
+            "failed": 0,
+            "fallback": 0
+          }
+        ]
+      },
+      "workload": {
+        "D": 128,
+        "M": 1511,
+        "family": "norm"
+      }
+    },
+    {
+      "above_comparator_warm_rounds": {
+        "A_over_reference": 3,
+        "B_over_A": 0,
+        "B_over_reference": 3,
+        "C_over_A": 1,
+        "C_over_B": 2,
+        "C_over_reference": 3
+      },
+      "compile": {
+        "block": [
+          128,
+          1,
+          1
+        ],
+        "constants": [
+          1024,
+          256,
+          4,
+          256
+        ],
+        "cubin_sha256": "25c449e009edf351b168be9c575ab8e35c030a7aa495079b9cb34482a094ecd4",
+        "driver": {
+          "local_bytes_per_thread": 0,
+          "max_dynamic_shared_bytes": 49152,
+          "max_threads_per_block": 1024,
+          "registers_per_thread": 37,
+          "static_shared_bytes": 0,
+          "theoretical_active_blocks_per_sm": 12,
+          "triton_n_spills": 0
+        },
+        "dynamic_shared_bytes": 512,
+        "grid": [
+          256,
+          1,
+          1
+        ],
+        "ptx_argument_count": 5,
+        "ptx_sha256": "8401355852bf8265ee8f30c76ea579c40ad508da762c014e237be8f007826cec",
+        "resource_request": {
+          "aligned_input_span": 524288,
+          "illustrative_workspace_roundup_512_bytes": 1049088,
+          "input_bytes": 524288,
+          "output_bytes": 524288,
+          "workspace_requested_bytes": 1048831
+        },
+        "stages": 3,
+        "warps": 4
+      },
+      "native_cpu_phases": {
+        "B": {
+          "median_ns": {
+            "copy_in": 27444,
+            "d2h": 72427,
+            "h2d": 5805,
+            "launch": 5443,
+            "sync": 1520
+          },
+          "route_counts": {
+            "A": 0,
+            "B": 3,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          },
+          "samples_ns": [
+            {
+              "copy_in": 28357,
+              "d2h": 72427,
+              "h2d": 6699,
+              "launch": 6552,
+              "sync": 1611
+            },
+            {
+              "copy_in": 27444,
+              "d2h": 69972,
+              "h2d": 5805,
+              "launch": 5443,
+              "sync": 1520
+            },
+            {
+              "copy_in": 26179,
+              "d2h": 77415,
+              "h2d": 5090,
+              "launch": 5182,
+              "sync": 1495
+            }
+          ]
+        },
+        "C": {
+          "median_ns": {
+            "copy_in": 25448,
+            "d2h": 74971,
+            "h2d": -1,
+            "launch": 5158,
+            "sync": 1561
+          },
+          "route_counts": {
+            "A": 0,
+            "B": 0,
+            "C": 3,
+            "failed": 0,
+            "fallback": 0
+          },
+          "samples_ns": [
+            {
+              "copy_in": 31665,
+              "d2h": 73796,
+              "h2d": -1,
+              "launch": 5560,
+              "sync": 1517
+            },
+            {
+              "copy_in": 25448,
+              "d2h": 74971,
+              "h2d": -1,
+              "launch": 5158,
+              "sync": 1645
+            },
+            {
+              "copy_in": 25173,
+              "d2h": 79368,
+              "h2d": -1,
+              "launch": 5045,
+              "sync": 1561
+            }
+          ]
+        }
+      },
+      "paired_ratios": {
+        "A_over_reference": [
+          1.577514348,
+          1.642034344,
+          1.615015765
+        ],
+        "B_over_A": [
+          0.887315521,
+          0.85701927,
+          0.943600973
+        ],
+        "B_over_reference": [
+          1.399752967,
+          1.407255075,
+          1.523930447
+        ],
+        "C_over_A": [
+          0.832877859,
+          0.902965212,
+          1.045039623
+        ],
+        "C_over_B": [
+          0.938649037,
+          1.05361133,
+          1.107501639
+        ],
+        "C_over_reference": [
+          1.313876774,
+          1.48269989,
+          1.687755467
+        ]
+      },
+      "profiles": {
+        "A": {
+          "actual_launch": [
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                256,
+                1,
+                1
+              ],
+              "window": 0
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                256,
+                1,
+                1
+              ],
+              "window": 1
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                256,
+                1,
+                1
+              ],
+              "window": 2
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                256,
+                1,
+                1
+              ],
+              "window": 3
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                256,
+                1,
+                1
+              ],
+              "window": 4
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                256,
+                1,
+                1
+              ],
+              "window": 5
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                256,
+                1,
+                1
+              ],
+              "window": 6
+            }
+          ],
+          "kernel_median_includes_mapped_input_traffic": false,
+          "medians": {
+            "d2h_us": 9.6,
+            "h2d_us": 10.432,
+            "kernel_us": 1.504,
+            "scope_us": 165.751,
+            "sync_api_us": 7.063000000000001
+          },
+          "route_counts": {
+            "A": 11,
+            "B": 0,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          },
+          "samples": [
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                },
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 9.664,
+              "h2d_us": 10.464,
+              "kernel_us": 1.728,
+              "scope_us": 638.766,
+              "sync_api_calls": 2,
+              "sync_api_us": 10.787,
+              "window": 0
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                },
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 9.632,
+              "h2d_us": 10.401,
+              "kernel_us": 1.471,
+              "scope_us": 180.213,
+              "sync_api_calls": 2,
+              "sync_api_us": 8.01,
+              "window": 1
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                },
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 9.568,
+              "h2d_us": 10.783,
+              "kernel_us": 1.504,
+              "scope_us": 167.273,
+              "sync_api_calls": 2,
+              "sync_api_us": 7.063000000000001,
+              "window": 2
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                },
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 9.632,
+              "h2d_us": 10.432,
+              "kernel_us": 1.504,
+              "scope_us": 165.751,
+              "sync_api_calls": 2,
+              "sync_api_us": 7.138,
+              "window": 3
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                },
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 9.536,
+              "h2d_us": 10.528,
+              "kernel_us": 1.504,
+              "scope_us": 159.866,
+              "sync_api_calls": 2,
+              "sync_api_us": 6.539000000000001,
+              "window": 4
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                },
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 9.568,
+              "h2d_us": 10.432,
+              "kernel_us": 1.504,
+              "scope_us": 156.399,
+              "sync_api_calls": 2,
+              "sync_api_us": 5.871,
+              "window": 5
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                },
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 9.6,
+              "h2d_us": 10.432,
+              "kernel_us": 1.504,
+              "scope_us": 157.479,
+              "sync_api_calls": 2,
+              "sync_api_us": 5.561,
+              "window": 6
+            }
+          ],
+          "trace_sha256": "2da7784bc9215cd8e17601da5749f74d49a66cf506a29712f4b844a945edd605"
+        },
+        "B": {
+          "actual_launch": [
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                256,
+                1,
+                1
+              ],
+              "window": 0
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                256,
+                1,
+                1
+              ],
+              "window": 1
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                256,
+                1,
+                1
+              ],
+              "window": 2
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                256,
+                1,
+                1
+              ],
+              "window": 3
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                256,
+                1,
+                1
+              ],
+              "window": 4
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                256,
+                1,
+                1
+              ],
+              "window": 5
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                256,
+                1,
+                1
+              ],
+              "window": 6
+            }
+          ],
+          "kernel_median_includes_mapped_input_traffic": false,
+          "medians": {
+            "d2h_us": 9.568,
+            "h2d_us": 16.8,
+            "kernel_us": 1.504,
+            "scope_us": 193.198,
+            "sync_api_us": 7.665000000000001
+          },
+          "route_counts": {
+            "A": 0,
+            "B": 11,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          },
+          "samples": [
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pinned"
+                },
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 9.632,
+              "h2d_us": 10.496,
+              "kernel_us": 1.728,
+              "scope_us": 942.883,
+              "sync_api_calls": 2,
+              "sync_api_us": 12.177999999999999,
+              "window": 0
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pinned"
+                },
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 9.6,
+              "h2d_us": 18.945,
+              "kernel_us": 1.472,
+              "scope_us": 213.112,
+              "sync_api_calls": 2,
+              "sync_api_us": 9.105,
+              "window": 1
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pinned"
+                },
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 9.568,
+              "h2d_us": 18.688,
+              "kernel_us": 1.504,
+              "scope_us": 193.198,
+              "sync_api_calls": 2,
+              "sync_api_us": 8.562,
+              "window": 2
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pinned"
+                },
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 9.6,
+              "h2d_us": 16.608,
+              "kernel_us": 1.504,
+              "scope_us": 175.148,
+              "sync_api_calls": 2,
+              "sync_api_us": 7.547,
+              "window": 3
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pinned"
+                },
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 9.568,
+              "h2d_us": 24.192,
+              "kernel_us": 1.504,
+              "scope_us": 199.781,
+              "sync_api_calls": 2,
+              "sync_api_us": 7.665000000000001,
+              "window": 4
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pinned"
+                },
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 9.568,
+              "h2d_us": 16.8,
+              "kernel_us": 1.503,
+              "scope_us": 168.947,
+              "sync_api_calls": 2,
+              "sync_api_us": 6.84,
+              "window": 5
+            },
+            {
+              "copies": [
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pinned"
+                },
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 2,
+              "d2h_us": 9.568,
+              "h2d_us": 16.512,
+              "kernel_us": 1.472,
+              "scope_us": 163.56,
+              "sync_api_calls": 2,
+              "sync_api_us": 6.550000000000001,
+              "window": 6
+            }
+          ],
+          "trace_sha256": "8b2122550a3ec4a9ec6782b0e8ff29496f05feb00f60cee4b2b9d75bc50956c0"
+        },
+        "C": {
+          "actual_launch": [
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                256,
+                1,
+                1
+              ],
+              "window": 0
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                256,
+                1,
+                1
+              ],
+              "window": 1
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                256,
+                1,
+                1
+              ],
+              "window": 2
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                256,
+                1,
+                1
+              ],
+              "window": 3
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                256,
+                1,
+                1
+              ],
+              "window": 4
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                256,
+                1,
+                1
+              ],
+              "window": 5
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "grid": [
+                256,
+                1,
+                1
+              ],
+              "window": 6
+            }
+          ],
+          "kernel_median_includes_mapped_input_traffic": true,
+          "medians": {
+            "d2h_us": 9.6,
+            "h2d_us": 0,
+            "kernel_us": 17.312,
+            "scope_us": 169.704,
+            "sync_api_us": 7.607
+          },
+          "route_counts": {
+            "A": 0,
+            "B": 0,
+            "C": 11,
+            "failed": 0,
+            "fallback": 0
+          },
+          "samples": [
+            {
+              "copies": [
+                null,
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 1,
+              "d2h_us": 9.664,
+              "h2d_us": 0,
+              "kernel_us": 12.192,
+              "scope_us": 1000.361,
+              "sync_api_calls": 2,
+              "sync_api_us": 10.667,
+              "window": 0
+            },
+            {
+              "copies": [
+                null,
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 1,
+              "d2h_us": 9.6,
+              "h2d_us": 0,
+              "kernel_us": 17.312,
+              "scope_us": 217.716,
+              "sync_api_calls": 2,
+              "sync_api_us": 9.193999999999999,
+              "window": 1
+            },
+            {
+              "copies": [
+                null,
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 1,
+              "d2h_us": 9.569,
+              "h2d_us": 0,
+              "kernel_us": 16.832,
+              "scope_us": 175.904,
+              "sync_api_calls": 2,
+              "sync_api_us": 8.142999999999999,
+              "window": 2
+            },
+            {
+              "copies": [
+                null,
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 1,
+              "d2h_us": 9.6,
+              "h2d_us": 0,
+              "kernel_us": 17.344,
+              "scope_us": 169.704,
+              "sync_api_calls": 2,
+              "sync_api_us": 7.514,
+              "window": 3
+            },
+            {
+              "copies": [
+                null,
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 1,
+              "d2h_us": 9.473,
+              "h2d_us": 0,
+              "kernel_us": 16.833,
+              "scope_us": 165.927,
+              "sync_api_calls": 2,
+              "sync_api_us": 7.2330000000000005,
+              "window": 4
+            },
+            {
+              "copies": [
+                null,
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 1,
+              "d2h_us": 9.6,
+              "h2d_us": 0,
+              "kernel_us": 17.44,
+              "scope_us": 161.173,
+              "sync_api_calls": 2,
+              "sync_api_us": 7.053999999999999,
+              "window": 5
+            },
+            {
+              "copies": [
+                null,
+                {
+                  "bytes_if_reported": 524288,
+                  "host_memory": "pageable"
+                }
+              ],
+              "copy_api_calls": 1,
+              "d2h_us": 9.567,
+              "h2d_us": 0,
+              "kernel_us": 18.816,
+              "scope_us": 166.003,
+              "sync_api_calls": 2,
+              "sync_api_us": 7.607,
+              "window": 6
+            }
+          ],
+          "trace_sha256": "e7209b5ad67a2ede98e9ed4b0d67656eac0de6e34af58c468591f022b569d997"
+        }
+      },
+      "states": [
+        {
+          "arms": {
+            "A": {
+              "checks": {
+                "cpu_storage_independent": true,
+                "current_updated": true,
+                "input_unchanged": true,
+                "official": true,
+                "params_unchanged": true,
+                "previous_unchanged": true
+              },
+              "context": {
+                "alias_aligned": -1,
+                "alias_matched": -1,
+                "can_map": 1,
+                "capture_status": 0,
+                "context_flags": 8,
+                "context_mapped": 1,
+                "driver_slot_flags": -1,
+                "ordinal": 0,
+                "ready": 1,
+                "slot_bytes": 524288,
+                "stream_owned": 1
+              },
+              "native": {
+                "gpu_peak_extra_bytes": 1049088,
+                "native_calls": 1,
+                "torch_pinned_peak_bytes": 0
+              },
+              "queue_after": [
+                66,
+                65,
+                65,
+                0,
+                0
+              ],
+              "queue_before": [
+                65,
+                65,
+                65,
+                0,
+                0
+              ],
+              "valid": true,
+              "versus_reference": {
+                "bitwise_match": false,
+                "compatible": true,
+                "different_elements": 3,
+                "element_tolerance": true,
+                "finite": true,
+                "max_absolute": 0.00390625,
+                "relative_l2": 1.6097440827599615e-05,
+                "relative_tolerance": true
+              }
+            },
+            "B": {
+              "checks": {
+                "cpu_storage_independent": true,
+                "current_updated": true,
+                "input_unchanged": true,
+                "official": true,
+                "params_unchanged": true,
+                "previous_unchanged": true
+              },
+              "context": {
+                "alias_aligned": 1,
+                "alias_matched": 1,
+                "can_map": 1,
+                "capture_status": 0,
+                "context_flags": 8,
+                "context_mapped": 1,
+                "driver_slot_flags": 2,
+                "ordinal": 0,
+                "ready": 1,
+                "slot_bytes": 524288,
+                "stream_owned": 1
+              },
+              "native": {
+                "gpu_peak_extra_bytes": 1049088,
+                "native_calls": 1,
+                "torch_pinned_peak_bytes": 0
+              },
+              "queue_after": [
+                66,
+                66,
+                65,
+                0,
+                0
+              ],
+              "queue_before": [
+                66,
+                65,
+                65,
+                0,
+                0
+              ],
+              "valid": true,
+              "versus_reference": {
+                "bitwise_match": false,
+                "compatible": true,
+                "different_elements": 3,
+                "element_tolerance": true,
+                "finite": true,
+                "max_absolute": 0.00390625,
+                "relative_l2": 1.6097440827599615e-05,
+                "relative_tolerance": true
+              }
+            },
+            "C": {
+              "checks": {
+                "cpu_storage_independent": true,
+                "current_updated": true,
+                "input_unchanged": true,
+                "official": true,
+                "params_unchanged": true,
+                "previous_unchanged": true
+              },
+              "context": {
+                "alias_aligned": 1,
+                "alias_matched": 1,
+                "can_map": 1,
+                "capture_status": 0,
+                "context_flags": 8,
+                "context_mapped": 1,
+                "driver_slot_flags": 2,
+                "ordinal": 0,
+                "ready": 1,
+                "slot_bytes": 524288,
+                "stream_owned": 1
+              },
+              "native": {
+                "gpu_peak_extra_bytes": 1049088,
+                "native_calls": 1,
+                "torch_pinned_peak_bytes": 0
+              },
+              "queue_after": [
+                66,
+                66,
+                66,
+                0,
+                0
+              ],
+              "queue_before": [
+                66,
+                66,
+                65,
+                0,
+                0
+              ],
+              "valid": true,
+              "versus_reference": {
+                "bitwise_match": false,
+                "compatible": true,
+                "different_elements": 3,
+                "element_tolerance": true,
+                "finite": true,
+                "max_absolute": 0.00390625,
+                "relative_l2": 1.6097440827599615e-05,
+                "relative_tolerance": true
+              }
+            }
+          },
+          "context_before": {
+            "alias_aligned": -1,
+            "alias_matched": -1,
+            "can_map": 1,
+            "capture_status": 0,
+            "context_flags": 8,
+            "context_mapped": 1,
+            "driver_slot_flags": -1,
+            "ordinal": 0,
+            "ready": 1,
+            "slot_bytes": 524288,
+            "stream_owned": 1
+          },
+          "cross_arm_bf16": {
+            "B": {
+              "bitwise_match": true,
+              "compatible": true,
+              "different_elements": 0,
+              "element_tolerance": true,
+              "finite": true,
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "relative_tolerance": true
+            },
+            "C": {
+              "bitwise_match": true,
+              "compatible": true,
+              "different_elements": 0,
+              "element_tolerance": true,
+              "finite": true,
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "relative_tolerance": true
+            }
+          },
+          "in_place_update": false,
+          "independent_outputs": true,
+          "input_parameter_addresses_preserved": true,
+          "live_values_changed": true,
+          "same_verified_context": true,
+          "stream": "default"
+        },
+        {
+          "arms": {
+            "A": {
+              "checks": {
+                "cpu_storage_independent": true,
+                "current_updated": true,
+                "input_unchanged": true,
+                "official": true,
+                "params_unchanged": true,
+                "previous_unchanged": true
+              },
+              "context": {
+                "alias_aligned": -1,
+                "alias_matched": -1,
+                "can_map": 1,
+                "capture_status": 0,
+                "context_flags": 8,
+                "context_mapped": 1,
+                "driver_slot_flags": -1,
+                "ordinal": 0,
+                "ready": 1,
+                "slot_bytes": 524288,
+                "stream_owned": 1
+              },
+              "native": {
+                "gpu_peak_extra_bytes": 1049088,
+                "native_calls": 1,
+                "torch_pinned_peak_bytes": 0
+              },
+              "queue_after": [
+                67,
+                66,
+                66,
+                0,
+                0
+              ],
+              "queue_before": [
+                66,
+                66,
+                66,
+                0,
+                0
+              ],
+              "valid": true,
+              "versus_reference": {
+                "bitwise_match": true,
+                "compatible": true,
+                "different_elements": 0,
+                "element_tolerance": true,
+                "finite": true,
+                "max_absolute": 0.0,
+                "relative_l2": 0.0,
+                "relative_tolerance": true
+              }
+            },
+            "B": {
+              "checks": {
+                "cpu_storage_independent": true,
+                "current_updated": true,
+                "input_unchanged": true,
+                "official": true,
+                "params_unchanged": true,
+                "previous_unchanged": true
+              },
+              "context": {
+                "alias_aligned": 1,
+                "alias_matched": 1,
+                "can_map": 1,
+                "capture_status": 0,
+                "context_flags": 8,
+                "context_mapped": 1,
+                "driver_slot_flags": 2,
+                "ordinal": 0,
+                "ready": 1,
+                "slot_bytes": 524288,
+                "stream_owned": 1
+              },
+              "native": {
+                "gpu_peak_extra_bytes": 1049088,
+                "native_calls": 1,
+                "torch_pinned_peak_bytes": 0
+              },
+              "queue_after": [
+                67,
+                67,
+                66,
+                0,
+                0
+              ],
+              "queue_before": [
+                67,
+                66,
+                66,
+                0,
+                0
+              ],
+              "valid": true,
+              "versus_reference": {
+                "bitwise_match": true,
+                "compatible": true,
+                "different_elements": 0,
+                "element_tolerance": true,
+                "finite": true,
+                "max_absolute": 0.0,
+                "relative_l2": 0.0,
+                "relative_tolerance": true
+              }
+            },
+            "C": {
+              "checks": {
+                "cpu_storage_independent": true,
+                "current_updated": true,
+                "input_unchanged": true,
+                "official": true,
+                "params_unchanged": true,
+                "previous_unchanged": true
+              },
+              "context": {
+                "alias_aligned": 1,
+                "alias_matched": 1,
+                "can_map": 1,
+                "capture_status": 0,
+                "context_flags": 8,
+                "context_mapped": 1,
+                "driver_slot_flags": 2,
+                "ordinal": 0,
+                "ready": 1,
+                "slot_bytes": 524288,
+                "stream_owned": 1
+              },
+              "native": {
+                "gpu_peak_extra_bytes": 1049088,
+                "native_calls": 1,
+                "torch_pinned_peak_bytes": 0
+              },
+              "queue_after": [
+                67,
+                67,
+                67,
+                0,
+                0
+              ],
+              "queue_before": [
+                67,
+                67,
+                66,
+                0,
+                0
+              ],
+              "valid": true,
+              "versus_reference": {
+                "bitwise_match": true,
+                "compatible": true,
+                "different_elements": 0,
+                "element_tolerance": true,
+                "finite": true,
+                "max_absolute": 0.0,
+                "relative_l2": 0.0,
+                "relative_tolerance": true
+              }
+            }
+          },
+          "context_before": {
+            "alias_aligned": -1,
+            "alias_matched": -1,
+            "can_map": 1,
+            "capture_status": 0,
+            "context_flags": 8,
+            "context_mapped": 1,
+            "driver_slot_flags": -1,
+            "ordinal": 0,
+            "ready": 1,
+            "slot_bytes": 524288,
+            "stream_owned": 1
+          },
+          "cross_arm_bf16": {
+            "B": {
+              "bitwise_match": true,
+              "compatible": true,
+              "different_elements": 0,
+              "element_tolerance": true,
+              "finite": true,
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "relative_tolerance": true
+            },
+            "C": {
+              "bitwise_match": true,
+              "compatible": true,
+              "different_elements": 0,
+              "element_tolerance": true,
+              "finite": true,
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "relative_tolerance": true
+            }
+          },
+          "in_place_update": true,
+          "independent_outputs": true,
+          "input_parameter_addresses_preserved": true,
+          "live_values_changed": true,
+          "same_verified_context": true,
+          "stream": "alternate"
+        }
+      ],
+      "strictly_above_2x_in_all_three_rounds": {
+        "A": false,
+        "B": false,
+        "C": false
+      },
+      "warm_end_to_end_microseconds": {
+        "A": [
+          134.878605604,
+          129.165500402,
+          130.674988031
+        ],
+        "B": [
+          152.007490396,
+          150.714814663,
+          138.485431671
+        ],
+        "C": [
+          161.942839622,
+          143.045932055,
+          125.043094158
+        ],
+        "reference": [
+          212.772935629,
+          212.094187737,
+          211.042165756
+        ]
+      },
+      "warm_route_counts": {
+        "A": [
+          {
+            "A": 10,
+            "B": 0,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          },
+          {
+            "A": 10,
+            "B": 0,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          },
+          {
+            "A": 10,
+            "B": 0,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          }
+        ],
+        "B": [
+          {
+            "A": 0,
+            "B": 10,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          },
+          {
+            "A": 0,
+            "B": 10,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          },
+          {
+            "A": 0,
+            "B": 10,
+            "C": 0,
+            "failed": 0,
+            "fallback": 0
+          }
+        ],
+        "C": [
+          {
+            "A": 0,
+            "B": 0,
+            "C": 10,
+            "failed": 0,
+            "fallback": 0
+          },
+          {
+            "A": 0,
+            "B": 0,
+            "C": 10,
+            "failed": 0,
+            "fallback": 0
+          },
+          {
+            "A": 0,
+            "B": 0,
+            "C": 10,
+            "failed": 0,
+            "fallback": 0
+          }
+        ]
+      },
+      "workload": {
+        "D": 256,
+        "M": 1024,
+        "family": "norm"
+      }
+    }
+  ],
+  "cpu_intraop_threads": 2,
+  "device": "NVIDIA GeForce RTX 5090",
+  "fallback": [
+    {
+      "arms": {
+        "A": {
+          "native_calls": 0,
+          "original_r1_calls": 1,
+          "valid": true
+        },
+        "B": {
+          "native_calls": 0,
+          "original_r1_calls": 1,
+          "valid": true
+        },
+        "C": {
+          "native_calls": 0,
+          "original_r1_calls": 1,
+          "valid": true
+        }
+      },
+      "bitwise_match": true,
+      "workload": {
+        "D": 256,
+        "M": 1025,
+        "family": "norm"
+      }
+    },
+    {
+      "arms": {
+        "A": {
+          "native_calls": 0,
+          "original_r1_calls": 1,
+          "valid": true
+        },
+        "B": {
+          "native_calls": 0,
+          "original_r1_calls": 1,
+          "valid": true
+        },
+        "C": {
+          "native_calls": 0,
+          "original_r1_calls": 1,
+          "valid": true
+        }
+      },
+      "bitwise_match": true,
+      "workload": {
+        "D": 512,
+        "M": 1024,
+        "family": "norm"
+      }
+    }
+  ],
+  "native_contexts": {
+    "capture_context": {
+      "alias_aligned": -1,
+      "alias_matched": -1,
+      "can_map": 1,
+      "capture_status": 1,
+      "context_flags": 8,
+      "context_mapped": 1,
+      "driver_slot_flags": -1,
+      "ordinal": 0,
+      "ready": 1,
+      "slot_bytes": 524288,
+      "stream_owned": 1
+    },
+    "default_context": {
+      "alias_aligned": -1,
+      "alias_matched": -1,
+      "can_map": 1,
+      "capture_status": 0,
+      "context_flags": 8,
+      "context_mapped": 1,
+      "driver_slot_flags": -1,
+      "ordinal": 0,
+      "ready": 1,
+      "slot_bytes": 524288,
+      "stream_owned": 1
+    }
+  },
+  "official_score": false,
+  "public_correct_per_arm": 9,
+  "torch": "2.8.0a0+5228986c39.nv25.06",
+  "triton": "3.3.0",
+  "variants": {
+    "A": "pageable_R8",
+    "B": "staged_mapped_slot_H2D",
+    "C": "staged_mapped_slot_kernel_reads"
+  }
+}

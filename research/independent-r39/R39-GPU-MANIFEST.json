@@ -1,0 +1,26 @@
+{
+  "files": {
+    "PREFLIGHT.json": "7cc8dfc3a29d9d5c8be9aabe701aff5f3456e88fe9d2fc15fd28c7aeefab680e",
+    "R39-aggregate.json": "f8c4df93c65a27b1f058c6c6fc3f39abf215938f3431a427146c109d43bb057f",
+    "RESULTS.md": "a9996badd8f16f6a77fc85e35f303f4e15298e6a83f9127479fdc5bc85fbb0d6",
+    "build.py": "941e2e38fa6f706b9fd7b4d5b57a5500b0d305a15701f998d47c0c5dae88c45a",
+    "fallback.py": "9d92fc9b56d77b3888129b17bb3b2fc3a175e1fd20f063aeb39fa3e21e692703",
+    "local-witness.json": "1e46172f7e8e7bcebde88879254aa4ce4f673ead48092811ec0fa35d8a9c7b18",
+    "r39_trace.py": "e1bf9762ec95ad11a78da8d57c2ac4d6672c14e674c2361b3fdf84d35c6e277d",
+    "test_worker.py": "6e6f166184d14aaaf4565ec2ae12afac9efb38722ea93c0d5fd16d2b65e48ea8",
+    "witness.cpp": "c992a27716f6324d15bfe18e8e4490cb0395f1870a1ca7b70298c49fd0d26397",
+    "worker.py": "5319f42209234e2322129a6b27bf44ee87bcc8e5a1ae6377b99b1770d46c8d6b"
+  },
+  "frozen_preflight_sha256": "7cc8dfc3a29d9d5c8be9aabe701aff5f3456e88fe9d2fc15fd28c7aeefab680e",
+  "official_score": false,
+  "offline_archive_sha256": "ff378c240c95f641c69fb780a40a7fb8c2d682fd79e0b15f662cbc70942e553f",
+  "runtime_library_sha256": {
+    "binding": "c80b2b15a0da0db32d7d6eb7f25d446aeb2ebcdcf843d4d983f501887aefa4fb",
+    "candidate": "eaf1da20d22caa5f3f4068118eee90c790d3ed67ee2fbc2ef930b55bdc1ef238",
+    "queue": "70954baa1b20d65aaf507bc0698bb6e417fd7a013921714bfd6aaeba4b1504ff"
+  },
+  "scope": "Public-safe aggregate and source manifest. Private AFS transport, Worker and CUDA context identifiers, raw fixture tensors and raw profiler traces are excluded.",
+  "sealed_verified_readback_sha256": "1f0e8945cd9dbf40dc8ac267bc466503c05262396dd4684d24f4728647aa59df",
+  "source_archive_sha256": "29d983485d1794980b9121b0e197a028d013c4f413eec94395c782edac63ff34",
+  "study": "R39"
+}
