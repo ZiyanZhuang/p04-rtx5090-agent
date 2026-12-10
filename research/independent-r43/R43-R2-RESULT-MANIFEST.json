@@ -1,0 +1,54 @@
+{
+  "aggregate": {
+    "name": "R43-R2-aggregate.json",
+    "sha256": "995e759d7e98c951a02650000a15668dab95aa2e5e744c039ba3e25bf26e5a4e"
+  },
+  "binding": {
+    "plan_sha256": "f35eb3e7154430305201e5fc5bee3018d6031736cd510d3ff467d49ce38c48d0",
+    "public_inputs_sha256": {
+      "paired.py": "a152031d8568513e846dc3566fe5d4186abd318c2bb766545451a238936120fc",
+      "public/cases.json": "0c5382046b2d4eb9b0c8739bd22715c05e9d1b0d1b97469e568b28cdb3bf315d",
+      "public/check.py": "f69f9feba1cd7ae343b328dd51818b330df9c4f0745b2b7d9f98c07669ddde44",
+      "public/reference.py": "605f7461892d3b67081f91685ae2fd48095f61b33a23ca5bbcfc6676f7f28b4e",
+      "stages.py": "649637769552c8d5e2fb5d6531b4c299c404fcc52753b4d15eba8cf68a0b2b71"
+    },
+    "readback_sha256": "73eacb0b7e9eeac39bf51219a3fc0c829dce62cd328d15e8b9206b78b082f4be",
+    "source_sha256": {
+      "independent-r41/gpu-study/r41_trace.py": "bfe48458f53351aa538fcdd740498f00e6a2f03050c705762d7df4c9ebfa8830",
+      "independent-r41/gpu-study/wire.py": "e121ae8b0086eab785224a9b3e0c75cb80da445b98eed1c48f8f1835f335fec4",
+      "independent-r41/gpu-study/worker.py": "33a72083a88272d35412aed055cd748811d98248ae6c0c4e40eb2f1be3619f32",
+      "independent-r41/wide_h2d.py": "c09335aaaee40ba56ad793ac50b1aa1b976dd75bb553c81c123ba77cb704847b",
+      "independent-r43/gpu-study/egress_trace.py": "40d46ea6d73645f87dc50ef3dc2ead659b47cf9f30472a9b4b7fe284729a2b36",
+      "independent-r43/gpu-study/worker_r43.py": "392451bf6bfde6bd7735eed4489ccbe7bd5323fcdca0de6d1bfa6f04f8c9ade9",
+      "independent-r43/wide_d2h.py": "ef5c9a3087f5b5dc595741bb945fc9ed678cfe746659ded4848b293b46023f5d",
+      "independent/submission.py": "efaf246f58e1e6863aeff48ae637d98411b10c6fce4897409f596b87f8923fcf"
+    },
+    "verified_receipt_sha256": "a19b6a74168219f55f3c0389af18620465f82022f6faf0fa0bfe7c9bd8ada6b2"
+  },
+  "full": {
+    "bytes": 70874,
+    "members": {
+      "independent-r41/gpu-study/r41_trace.py": "bfe48458f53351aa538fcdd740498f00e6a2f03050c705762d7df4c9ebfa8830",
+      "independent-r41/gpu-study/worker.py": "33a72083a88272d35412aed055cd748811d98248ae6c0c4e40eb2f1be3619f32",
+      "independent-r41/wide_h2d.py": "c09335aaaee40ba56ad793ac50b1aa1b976dd75bb553c81c123ba77cb704847b",
+      "independent-r43/gpu-study/PREFLIGHT.json": "de785e4b7454af57ca5c2dd1806dccc4e8da876b0ee670c11ca515dc8415c650",
+      "independent-r43/gpu-study/R2-COUNTER-RECOVERY.md": "aefe2e6356ba69cc353886965f3a302a97bf4a78335f4a0a7a9122094a93072d",
+      "independent-r43/gpu-study/R2-RESULTS.md": "c64705560b60f1f014113db48144451fbe3baf1b5a62bd8439e2632a06274e32",
+      "independent-r43/gpu-study/R43-INITIAL-aggregate.json": "cfd40e4af6a36451f58ec94a4e797196f4f59d14415b81807d70ba76c8522bb2",
+      "independent-r43/gpu-study/R43-R2-aggregate.json": "995e759d7e98c951a02650000a15668dab95aa2e5e744c039ba3e25bf26e5a4e",
+      "independent-r43/gpu-study/README.md": "816a5b6b17410030d052e364ff72bc4f85e3d13865d88fe4d6d04d92e337d07d",
+      "independent-r43/gpu-study/egress_trace.py": "40d46ea6d73645f87dc50ef3dc2ead659b47cf9f30472a9b4b7fe284729a2b36",
+      "independent-r43/gpu-study/r2_guard.py": "d1a2127ed12a95f08e980e3f44e1a3a4b43537f2e66666396c255bdf8c965c2e",
+      "independent-r43/gpu-study/test_local.py": "840d575165a4d8014f7a57d6762aea433f11d1e6b65783546c21119f7fef64d4",
+      "independent-r43/gpu-study/test_r2_guard.py": "3cf5e0fd02ebbd9e6ed42d20f2bcdd206d06aef3507613135ef3bce1b54063d4",
+      "independent-r43/gpu-study/worker_r43.py": "cd3a165b0f4fc800b539f4bf33e9ab4f5781e5582c258b8f11399bff9b6a61f1",
+      "independent-r43/gpu-study/worker_r43_r2.py": "392451bf6bfde6bd7735eed4489ccbe7bd5323fcdca0de6d1bfa6f04f8c9ade9",
+      "independent-r43/wide_d2h.py": "ef5c9a3087f5b5dc595741bb945fc9ed678cfe746659ded4848b293b46023f5d",
+      "independent/submission.py": "efaf246f58e1e6863aeff48ae637d98411b10c6fce4897409f596b87f8923fcf",
+      "paired.py": "a152031d8568513e846dc3566fe5d4186abd318c2bb766545451a238936120fc",
+      "stages.py": "649637769552c8d5e2fb5d6531b4c299c404fcc52753b4d15eba8cf68a0b2b71"
+    },
+    "name": "R43-task-source-r2.zip",
+    "sha256": "cd0e3d2fd0415060882535afcf6171ebd5c7f7f06d77830884e88a290a56c040"
+  }
+}

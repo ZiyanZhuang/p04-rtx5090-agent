@@ -1,0 +1,441 @@
+{
+  "complete": false,
+  "completed_mixed_calls": [
+    {
+      "cycle": 0,
+      "gates": {
+        "new_output": true,
+        "official": true,
+        "retained_prior": true
+      },
+      "id": "d512-boundary",
+      "pinned_allocator": {
+        "active_bucket_peak_delta_bytes": 4194304,
+        "after": {
+          "allocated_bytes.allocated": 4194304,
+          "allocated_bytes.current": 2097152,
+          "allocated_bytes.freed": 2097152,
+          "allocated_bytes.peak": 4194304,
+          "allocation.allocated": 2,
+          "allocation.current": 1,
+          "allocation.freed": 1,
+          "allocation.peak": 2,
+          "num_host_alloc": 2,
+          "num_host_free": 0,
+          "reserved_bytes.allocated": 4194304,
+          "reserved_bytes.current": 4194304,
+          "reserved_bytes.freed": 0,
+          "reserved_bytes.peak": 4194304,
+          "segment.allocated": 2,
+          "segment.current": 2,
+          "segment.freed": 0,
+          "segment.peak": 2
+        },
+        "before": {
+          "allocated_bytes.allocated": 0,
+          "allocated_bytes.current": 0,
+          "allocated_bytes.freed": 0,
+          "allocated_bytes.peak": 0,
+          "allocation.allocated": 0,
+          "allocation.current": 0,
+          "allocation.freed": 0,
+          "allocation.peak": 0,
+          "num_host_alloc": 0,
+          "num_host_free": 0,
+          "reserved_bytes.allocated": 0,
+          "reserved_bytes.current": 0,
+          "reserved_bytes.freed": 0,
+          "reserved_bytes.peak": 0,
+          "segment.allocated": 0,
+          "segment.current": 0,
+          "segment.freed": 0,
+          "segment.peak": 0
+        },
+        "lease_request_count": 2,
+        "lease_request_rounded_bytes": 4194304,
+        "new_host_segment_bytes": 4194304,
+        "new_host_segment_count": 2,
+        "one_byte_per_lease": false,
+        "reserved_minus_active_current_bytes": {
+          "after": 2097152,
+          "before": 0
+        }
+      },
+      "post_verify_pinned": {
+        "allocated_bytes.allocated": 4194304,
+        "allocated_bytes.current": 2097152,
+        "allocated_bytes.freed": 2097152,
+        "allocated_bytes.peak": 4194304,
+        "allocation.allocated": 2,
+        "allocation.current": 1,
+        "allocation.freed": 1,
+        "allocation.peak": 2,
+        "num_host_alloc": 2,
+        "num_host_free": 0,
+        "reserved_bytes.allocated": 4194304,
+        "reserved_bytes.current": 4194304,
+        "reserved_bytes.freed": 0,
+        "reserved_bytes.peak": 4194304,
+        "segment.allocated": 2,
+        "segment.current": 2,
+        "segment.freed": 0,
+        "segment.peak": 2
+      },
+      "pre_reset_pinned": {
+        "allocated_bytes.allocated": 0,
+        "allocated_bytes.current": 0,
+        "allocated_bytes.freed": 0,
+        "allocated_bytes.peak": 0,
+        "allocation.allocated": 0,
+        "allocation.current": 0,
+        "allocation.freed": 0,
+        "allocation.peak": 0,
+        "num_host_alloc": 0,
+        "num_host_free": 0,
+        "reserved_bytes.allocated": 0,
+        "reserved_bytes.current": 0,
+        "reserved_bytes.freed": 0,
+        "reserved_bytes.peak": 0,
+        "segment.allocated": 0,
+        "segment.current": 0,
+        "segment.freed": 0,
+        "segment.peak": 0
+      }
+    }
+  ],
+  "cupti_windows_measured": 0,
+  "failure": {
+    "case": "d512-second-extent",
+    "facts": {
+      "exit_status": 1,
+      "expected_peak_delta_limit": 4194304,
+      "peak_delta": 4194305
+    },
+    "kind": "ValueError",
+    "ordinal": 0,
+    "predicate": "egress_pin_baseline",
+    "stage": "mixed_shapes"
+  },
+  "official_score": false,
+  "planned_cases": 3,
+  "public_correctness_passed": {
+    "A": 9,
+    "A0": 9,
+    "B": 9
+  },
+  "readback_sha256": "d313d18600c8c42c062a7cb7f76f9cd69fad9343c3e2a8f764d73efed87e8255",
+  "runtime": {
+    "assigned_physical_gpu_verified": true,
+    "device": "NVIDIA GeForce RTX 5090",
+    "inter_op_threads": 64,
+    "public": [
+      {
+        "arms": {
+          "A": true,
+          "A0": true,
+          "B": true
+        },
+        "id": "public-matrix-0"
+      },
+      {
+        "arms": {
+          "A": true,
+          "A0": true,
+          "B": true
+        },
+        "id": "public-matrix-1"
+      },
+      {
+        "arms": {
+          "A": true,
+          "A0": true,
+          "B": true
+        },
+        "id": "public-matrix-2"
+      },
+      {
+        "arms": {
+          "A": true,
+          "A0": true,
+          "B": true
+        },
+        "id": "public-conv-0"
+      },
+      {
+        "arms": {
+          "A": true,
+          "A0": true,
+          "B": true
+        },
+        "id": "public-conv-1"
+      },
+      {
+        "arms": {
+          "A": true,
+          "A0": true,
+          "B": true
+        },
+        "id": "public-conv-2"
+      },
+      {
+        "arms": {
+          "A": true,
+          "A0": true,
+          "B": true
+        },
+        "id": "public-norm-0"
+      },
+      {
+        "arms": {
+          "A": true,
+          "A0": true,
+          "B": true
+        },
+        "id": "public-norm-1"
+      },
+      {
+        "arms": {
+          "A": true,
+          "A0": true,
+          "B": true
+        },
+        "id": "public-norm-2"
+      }
+    ],
+    "public_pinned_ledger": {
+      "cases": [
+        {
+          "id": "public-matrix-0",
+          "stats": {
+            "allocated_bytes.allocated": 0,
+            "allocated_bytes.current": 0,
+            "allocated_bytes.freed": 0,
+            "allocated_bytes.peak": 0,
+            "allocation.allocated": 0,
+            "allocation.current": 0,
+            "allocation.freed": 0,
+            "allocation.peak": 0,
+            "num_host_alloc": 0,
+            "num_host_free": 0,
+            "reserved_bytes.allocated": 0,
+            "reserved_bytes.current": 0,
+            "reserved_bytes.freed": 0,
+            "reserved_bytes.peak": 0,
+            "segment.allocated": 0,
+            "segment.current": 0,
+            "segment.freed": 0,
+            "segment.peak": 0
+          }
+        },
+        {
+          "id": "public-matrix-1",
+          "stats": {
+            "allocated_bytes.allocated": 0,
+            "allocated_bytes.current": 0,
+            "allocated_bytes.freed": 0,
+            "allocated_bytes.peak": 0,
+            "allocation.allocated": 0,
+            "allocation.current": 0,
+            "allocation.freed": 0,
+            "allocation.peak": 0,
+            "num_host_alloc": 0,
+            "num_host_free": 0,
+            "reserved_bytes.allocated": 0,
+            "reserved_bytes.current": 0,
+            "reserved_bytes.freed": 0,
+            "reserved_bytes.peak": 0,
+            "segment.allocated": 0,
+            "segment.current": 0,
+            "segment.freed": 0,
+            "segment.peak": 0
+          }
+        },
+        {
+          "id": "public-matrix-2",
+          "stats": {
+            "allocated_bytes.allocated": 0,
+            "allocated_bytes.current": 0,
+            "allocated_bytes.freed": 0,
+            "allocated_bytes.peak": 0,
+            "allocation.allocated": 0,
+            "allocation.current": 0,
+            "allocation.freed": 0,
+            "allocation.peak": 0,
+            "num_host_alloc": 0,
+            "num_host_free": 0,
+            "reserved_bytes.allocated": 0,
+            "reserved_bytes.current": 0,
+            "reserved_bytes.freed": 0,
+            "reserved_bytes.peak": 0,
+            "segment.allocated": 0,
+            "segment.current": 0,
+            "segment.freed": 0,
+            "segment.peak": 0
+          }
+        },
+        {
+          "id": "public-conv-0",
+          "stats": {
+            "allocated_bytes.allocated": 0,
+            "allocated_bytes.current": 0,
+            "allocated_bytes.freed": 0,
+            "allocated_bytes.peak": 0,
+            "allocation.allocated": 0,
+            "allocation.current": 0,
+            "allocation.freed": 0,
+            "allocation.peak": 0,
+            "num_host_alloc": 0,
+            "num_host_free": 0,
+            "reserved_bytes.allocated": 0,
+            "reserved_bytes.current": 0,
+            "reserved_bytes.freed": 0,
+            "reserved_bytes.peak": 0,
+            "segment.allocated": 0,
+            "segment.current": 0,
+            "segment.freed": 0,
+            "segment.peak": 0
+          }
+        },
+        {
+          "id": "public-conv-1",
+          "stats": {
+            "allocated_bytes.allocated": 0,
+            "allocated_bytes.current": 0,
+            "allocated_bytes.freed": 0,
+            "allocated_bytes.peak": 0,
+            "allocation.allocated": 0,
+            "allocation.current": 0,
+            "allocation.freed": 0,
+            "allocation.peak": 0,
+            "num_host_alloc": 0,
+            "num_host_free": 0,
+            "reserved_bytes.allocated": 0,
+            "reserved_bytes.current": 0,
+            "reserved_bytes.freed": 0,
+            "reserved_bytes.peak": 0,
+            "segment.allocated": 0,
+            "segment.current": 0,
+            "segment.freed": 0,
+            "segment.peak": 0
+          }
+        },
+        {
+          "id": "public-conv-2",
+          "stats": {
+            "allocated_bytes.allocated": 0,
+            "allocated_bytes.current": 0,
+            "allocated_bytes.freed": 0,
+            "allocated_bytes.peak": 0,
+            "allocation.allocated": 0,
+            "allocation.current": 0,
+            "allocation.freed": 0,
+            "allocation.peak": 0,
+            "num_host_alloc": 0,
+            "num_host_free": 0,
+            "reserved_bytes.allocated": 0,
+            "reserved_bytes.current": 0,
+            "reserved_bytes.freed": 0,
+            "reserved_bytes.peak": 0,
+            "segment.allocated": 0,
+            "segment.current": 0,
+            "segment.freed": 0,
+            "segment.peak": 0
+          }
+        },
+        {
+          "id": "public-norm-0",
+          "stats": {
+            "allocated_bytes.allocated": 0,
+            "allocated_bytes.current": 0,
+            "allocated_bytes.freed": 0,
+            "allocated_bytes.peak": 0,
+            "allocation.allocated": 0,
+            "allocation.current": 0,
+            "allocation.freed": 0,
+            "allocation.peak": 0,
+            "num_host_alloc": 0,
+            "num_host_free": 0,
+            "reserved_bytes.allocated": 0,
+            "reserved_bytes.current": 0,
+            "reserved_bytes.freed": 0,
+            "reserved_bytes.peak": 0,
+            "segment.allocated": 0,
+            "segment.current": 0,
+            "segment.freed": 0,
+            "segment.peak": 0
+          }
+        },
+        {
+          "id": "public-norm-1",
+          "stats": {
+            "allocated_bytes.allocated": 33554432,
+            "allocated_bytes.current": 25165826,
+            "allocated_bytes.freed": 8388606,
+            "allocated_bytes.peak": 33554434,
+            "allocation.allocated": 4,
+            "allocation.current": 1,
+            "allocation.freed": 3,
+            "allocation.peak": 2,
+            "num_host_alloc": 2,
+            "num_host_free": 0,
+            "reserved_bytes.allocated": 16777216,
+            "reserved_bytes.current": 16777216,
+            "reserved_bytes.freed": 0,
+            "reserved_bytes.peak": 16777216,
+            "segment.allocated": 2,
+            "segment.current": 2,
+            "segment.freed": 0,
+            "segment.peak": 2
+          }
+        },
+        {
+          "id": "public-norm-2",
+          "stats": {
+            "allocated_bytes.allocated": 100663296,
+            "allocated_bytes.current": 75497477,
+            "allocated_bytes.freed": 25165819,
+            "allocated_bytes.peak": 100663300,
+            "allocation.allocated": 8,
+            "allocation.current": 1,
+            "allocation.freed": 7,
+            "allocation.peak": 4,
+            "num_host_alloc": 4,
+            "num_host_free": 0,
+            "reserved_bytes.allocated": 50331648,
+            "reserved_bytes.current": 50331648,
+            "reserved_bytes.freed": 0,
+            "reserved_bytes.peak": 50331648,
+            "segment.allocated": 4,
+            "segment.current": 4,
+            "segment.freed": 0,
+            "segment.peak": 4
+          }
+        }
+      ],
+      "initial": {
+        "allocated_bytes.allocated": 0,
+        "allocated_bytes.current": 0,
+        "allocated_bytes.freed": 0,
+        "allocated_bytes.peak": 0,
+        "allocation.allocated": 0,
+        "allocation.current": 0,
+        "allocation.freed": 0,
+        "allocation.peak": 0,
+        "num_host_alloc": 0,
+        "num_host_free": 0,
+        "reserved_bytes.allocated": 0,
+        "reserved_bytes.current": 0,
+        "reserved_bytes.freed": 0,
+        "reserved_bytes.peak": 0,
+        "segment.allocated": 0,
+        "segment.current": 0,
+        "segment.freed": 0,
+        "segment.peak": 0
+      }
+    },
+    "threads": 4,
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "triton": "3.3.0"
+  },
+  "warm_rounds_measured": 0
+}

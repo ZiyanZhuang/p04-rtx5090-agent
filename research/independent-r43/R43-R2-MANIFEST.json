@@ -1,0 +1,17 @@
+{
+  "increment": {
+    "bytes": 5350,
+    "members": {
+      "independent-r43/gpu-study/R2-COUNTER-RECOVERY.md": "aefe2e6356ba69cc353886965f3a302a97bf4a78335f4a0a7a9122094a93072d",
+      "independent-r43/gpu-study/R43-INITIAL-aggregate.json": "cfd40e4af6a36451f58ec94a4e797196f4f59d14415b81807d70ba76c8522bb2",
+      "independent-r43/gpu-study/r2_guard.py": "d1a2127ed12a95f08e980e3f44e1a3a4b43537f2e66666396c255bdf8c965c2e",
+      "independent-r43/gpu-study/test_r2_guard.py": "3cf5e0fd02ebbd9e6ed42d20f2bcdd206d06aef3507613135ef3bce1b54063d4"
+    },
+    "name": "R43-r2-counter-increment.zip",
+    "sha256": "4accefe8c1ca6910f8f5289487c467fec7072f38552b204c1667b91e03aaffab"
+  },
+  "initial_partial_sha256": "d313d18600c8c42c062a7cb7f76f9cd69fad9343c3e2a8f764d73efed87e8255",
+  "initial_release_sha256": "8067c627e53b96786876a57e41adff1ef4e808ca063a74f8de6ba12fef453c00",
+  "prior_worker_sha256": "cd3a165b0f4fc800b539f4bf33e9ab4f5781e5582c258b8f11399bff9b6a61f1",
+  "retry_worker_sha256": "392451bf6bfde6bd7735eed4489ccbe7bd5323fcdca0de6d1bfa6f04f8c9ade9"
+}

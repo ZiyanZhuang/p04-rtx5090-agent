@@ -1,0 +1,32 @@
+{
+  "R43-egress-increment.zip": {
+    "bytes": 13573,
+    "members": {
+      "independent-r43/gpu-study/PREFLIGHT.json": "de785e4b7454af57ca5c2dd1806dccc4e8da876b0ee670c11ca515dc8415c650",
+      "independent-r43/gpu-study/README.md": "816a5b6b17410030d052e364ff72bc4f85e3d13865d88fe4d6d04d92e337d07d",
+      "independent-r43/gpu-study/egress_trace.py": "40d46ea6d73645f87dc50ef3dc2ead659b47cf9f30472a9b4b7fe284729a2b36",
+      "independent-r43/gpu-study/test_local.py": "840d575165a4d8014f7a57d6762aea433f11d1e6b65783546c21119f7fef64d4",
+      "independent-r43/gpu-study/worker_r43.py": "cd3a165b0f4fc800b539f4bf33e9ab4f5781e5582c258b8f11399bff9b6a61f1",
+      "independent-r43/wide_d2h.py": "ef5c9a3087f5b5dc595741bb945fc9ed678cfe746659ded4848b293b46023f5d"
+    },
+    "sha256": "8da979cc355dabec1efab783a175a27a5fd1ae41ec5fa196a32a75e1ea285ed9"
+  },
+  "R43-task-source.zip": {
+    "bytes": 32313,
+    "members": {
+      "independent-r41/gpu-study/r41_trace.py": "bfe48458f53351aa538fcdd740498f00e6a2f03050c705762d7df4c9ebfa8830",
+      "independent-r41/gpu-study/worker.py": "33a72083a88272d35412aed055cd748811d98248ae6c0c4e40eb2f1be3619f32",
+      "independent-r41/wide_h2d.py": "c09335aaaee40ba56ad793ac50b1aa1b976dd75bb553c81c123ba77cb704847b",
+      "independent-r43/gpu-study/PREFLIGHT.json": "de785e4b7454af57ca5c2dd1806dccc4e8da876b0ee670c11ca515dc8415c650",
+      "independent-r43/gpu-study/README.md": "816a5b6b17410030d052e364ff72bc4f85e3d13865d88fe4d6d04d92e337d07d",
+      "independent-r43/gpu-study/egress_trace.py": "40d46ea6d73645f87dc50ef3dc2ead659b47cf9f30472a9b4b7fe284729a2b36",
+      "independent-r43/gpu-study/test_local.py": "840d575165a4d8014f7a57d6762aea433f11d1e6b65783546c21119f7fef64d4",
+      "independent-r43/gpu-study/worker_r43.py": "cd3a165b0f4fc800b539f4bf33e9ab4f5781e5582c258b8f11399bff9b6a61f1",
+      "independent-r43/wide_d2h.py": "ef5c9a3087f5b5dc595741bb945fc9ed678cfe746659ded4848b293b46023f5d",
+      "independent/submission.py": "efaf246f58e1e6863aeff48ae637d98411b10c6fce4897409f596b87f8923fcf",
+      "paired.py": "a152031d8568513e846dc3566fe5d4186abd318c2bb766545451a238936120fc",
+      "stages.py": "649637769552c8d5e2fb5d6531b4c299c404fcc52753b4d15eba8cf68a0b2b71"
+    },
+    "sha256": "8067c627e53b96786876a57e41adff1ef4e808ca063a74f8de6ba12fef453c00"
+  }
+}

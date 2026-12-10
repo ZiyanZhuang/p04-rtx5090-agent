@@ -90,6 +90,7 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 | [v2.56](releases/v2.56/) | 在研究回执中记录算子族选型前两名与比较依据 |
 | [v2.57](releases/v2.57/) | 根据实测为现场生成的宽 LayerNorm 配对直传与锁页输入 |
 | [v2.58](releases/v2.58/) | 第二次整流水线优化明确窄 3×3 的实际单核分派 |
+| [v2.59](releases/v2.59/) | 固定通过配对的宽归一化输入与算术，对照输出锁页暂存 |
 
 版本报告区分公开正确性、独立压力代理分、资源检查及无参考变体验证。测试面板与正式评测各有自己的结果。原创源码按 [MIT License](LICENSE) 发布。
 
@@ -102,3 +103,5 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 [v2.55 参考与候选的线程和 CUDA 分段诊断](research/v255-finalist-focus/report.md)
 
 [R42 窄 3×3 设备查询对照](research/independent-r42/report.md) · [R44 窄 3×3 输入搬运对照](research/independent-r44/gpu-validation.md)
+
+[R43 宽 LayerNorm 输出暂存结果](research/independent-r43/R2-RESULTS.md)
