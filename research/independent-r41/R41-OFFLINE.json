@@ -1,0 +1,310 @@
+{
+  "cases": {
+    "d1024-odd-control": {
+      "compiled": {
+        "cluster_dims": [
+          1,
+          1,
+          1
+        ],
+        "compiled": true,
+        "constants": {
+          "BD": 1024,
+          "BR": 4,
+          "D": 1024,
+          "M": 1031
+        },
+        "cubin_sha256": "8e79a0e3ecb0a732232e8058f9a3d894c9d19e3546b007325ce332c1b6701938",
+        "grid": [
+          258,
+          1,
+          1
+        ],
+        "launch": {
+          "argument_count": 6,
+          "block_bound_kind": "reqntid",
+          "block_bound_x": 128,
+          "global_load_static_sites": 6,
+          "global_store_static_sites": 4,
+          "mma_sync_static_sites": 0
+        },
+        "llvm_sha256": "d3ad3bc1578aa0af05cd5f35940ebed9d5718242524b7738338954f660d5630a",
+        "math_source_sha256": "efaf246f58e1e6863aeff48ae637d98411b10c6fce4897409f596b87f8923fcf",
+        "num_ctas": 1,
+        "num_stages": 3,
+        "num_warps": 4,
+        "ptx_sha256": "0d1963cca1fce81c3f5291ab12d69bfbb963a2e3337fd5a58d4f4ea690939bcb",
+        "resources": {
+          "dynamic_shared_bytes": 64,
+          "local_bytes": 0,
+          "registers_per_thread": 96,
+          "spill_load_bytes": 0,
+          "spill_store_bytes": 0,
+          "stack_bytes": 0,
+          "static_shared_bytes": 1024,
+          "unrounded_registers_per_cta": 12288
+        },
+        "separate_output_pointer": true
+      },
+      "cpu_states": [
+        {
+          "elementwise": true,
+          "input_state_same_bytes": true,
+          "old_output_unchanged": true,
+          "relative_l2": 1.6221423720708117e-05
+        },
+        {
+          "elementwise": true,
+          "input_state_same_bytes": true,
+          "old_output_unchanged": true,
+          "relative_l2": 1.4285440101957647e-06
+        }
+      ],
+      "route": {
+        "each_copy_bytes": 2111488,
+        "illustrative_r16_workspace_request_bytes": 4223231,
+        "r16_byte_limit_allowed": false,
+        "r16_width_allowed": false,
+        "r8_byte_limit_allowed": false,
+        "separate_gpu_buffers_bytes": 4222976,
+        "shape": [
+          1031,
+          1024
+        ]
+      }
+    },
+    "d512-independent-extent": {
+      "compiled": {
+        "cluster_dims": [
+          1,
+          1,
+          1
+        ],
+        "compiled": true,
+        "constants": {
+          "BD": 512,
+          "BR": 4,
+          "D": 512,
+          "M": 1533
+        },
+        "cubin_sha256": "4200d0b6502344f0e9d7df2d25d678766f527902040a6f562b14bfd007b125af",
+        "grid": [
+          384,
+          1,
+          1
+        ],
+        "launch": {
+          "argument_count": 6,
+          "block_bound_kind": "reqntid",
+          "block_bound_x": 128,
+          "global_load_static_sites": 4,
+          "global_store_static_sites": 2,
+          "mma_sync_static_sites": 0
+        },
+        "llvm_sha256": "b83e16c5d8f95382be102c74b166ba5c7c8ddfc6c47703e7dbfcaf679d95ad35",
+        "math_source_sha256": "efaf246f58e1e6863aeff48ae637d98411b10c6fce4897409f596b87f8923fcf",
+        "num_ctas": 1,
+        "num_stages": 3,
+        "num_warps": 4,
+        "ptx_sha256": "4ac8bd0831cac9dbde88786b2841586c3ed8960cec90bcb492ef86930aac58a2",
+        "resources": {
+          "dynamic_shared_bytes": 1024,
+          "local_bytes": 0,
+          "registers_per_thread": 48,
+          "spill_load_bytes": 0,
+          "spill_store_bytes": 0,
+          "stack_bytes": 0,
+          "static_shared_bytes": 1024,
+          "unrounded_registers_per_cta": 6144
+        },
+        "separate_output_pointer": true
+      },
+      "cpu_states": [
+        {
+          "elementwise": true,
+          "input_state_same_bytes": true,
+          "old_output_unchanged": true,
+          "relative_l2": 1.387672728014877e-05
+        },
+        {
+          "elementwise": true,
+          "input_state_same_bytes": true,
+          "old_output_unchanged": true,
+          "relative_l2": 3.1634103834221605e-06
+        }
+      ],
+      "route": {
+        "each_copy_bytes": 1569792,
+        "illustrative_r16_workspace_request_bytes": 3139839,
+        "r16_byte_limit_allowed": false,
+        "r16_width_allowed": false,
+        "r8_byte_limit_allowed": false,
+        "separate_gpu_buffers_bytes": 3139584,
+        "shape": [
+          1533,
+          512
+        ]
+      }
+    },
+    "d512-odd-boundary": {
+      "compiled": {
+        "cluster_dims": [
+          1,
+          1,
+          1
+        ],
+        "compiled": true,
+        "constants": {
+          "BD": 512,
+          "BR": 4,
+          "D": 512,
+          "M": 1027
+        },
+        "cubin_sha256": "e4bf96d3db0db4e78d2f2bfd9d5262c64067d785e12fcce6993d36f7c73f6ed5",
+        "grid": [
+          257,
+          1,
+          1
+        ],
+        "launch": {
+          "argument_count": 6,
+          "block_bound_kind": "reqntid",
+          "block_bound_x": 128,
+          "global_load_static_sites": 4,
+          "global_store_static_sites": 2,
+          "mma_sync_static_sites": 0
+        },
+        "llvm_sha256": "0b5f2de939b2ba2b865619b2e239e00645e69ad863202581f2fc14880b3cf64d",
+        "math_source_sha256": "efaf246f58e1e6863aeff48ae637d98411b10c6fce4897409f596b87f8923fcf",
+        "num_ctas": 1,
+        "num_stages": 3,
+        "num_warps": 4,
+        "ptx_sha256": "cfd0df370e2b9e4ced13599fae34e4c20d03b89aca0788874e98a5b4135e2fca",
+        "resources": {
+          "dynamic_shared_bytes": 1024,
+          "local_bytes": 0,
+          "registers_per_thread": 48,
+          "spill_load_bytes": 0,
+          "spill_store_bytes": 0,
+          "stack_bytes": 0,
+          "static_shared_bytes": 1024,
+          "unrounded_registers_per_cta": 6144
+        },
+        "separate_output_pointer": true
+      },
+      "cpu_states": [
+        {
+          "elementwise": true,
+          "input_state_same_bytes": true,
+          "old_output_unchanged": true,
+          "relative_l2": 3.7108277410879964e-06
+        },
+        {
+          "elementwise": true,
+          "input_state_same_bytes": true,
+          "old_output_unchanged": true,
+          "relative_l2": 1.809946661524009e-05
+        }
+      ],
+      "route": {
+        "each_copy_bytes": 1051648,
+        "illustrative_r16_workspace_request_bytes": 2103551,
+        "r16_byte_limit_allowed": false,
+        "r16_width_allowed": false,
+        "r8_byte_limit_allowed": false,
+        "separate_gpu_buffers_bytes": 2103296,
+        "shape": [
+          1027,
+          512
+        ]
+      }
+    }
+  },
+  "known_edges": [
+    {
+      "each_copy_bytes": 524288,
+      "illustrative_r16_workspace_request_bytes": 1048831,
+      "r16_byte_limit_allowed": true,
+      "r16_width_allowed": true,
+      "r8_byte_limit_allowed": true,
+      "separate_gpu_buffers_bytes": 1048576,
+      "shape": [
+        1024,
+        256
+      ]
+    },
+    {
+      "each_copy_bytes": 524800,
+      "illustrative_r16_workspace_request_bytes": 1049855,
+      "r16_byte_limit_allowed": false,
+      "r16_width_allowed": true,
+      "r8_byte_limit_allowed": true,
+      "separate_gpu_buffers_bytes": 1049600,
+      "shape": [
+        1025,
+        256
+      ]
+    },
+    {
+      "each_copy_bytes": 1048576,
+      "illustrative_r16_workspace_request_bytes": 2097407,
+      "r16_byte_limit_allowed": false,
+      "r16_width_allowed": false,
+      "r8_byte_limit_allowed": true,
+      "separate_gpu_buffers_bytes": 2097152,
+      "shape": [
+        1024,
+        512
+      ]
+    },
+    {
+      "each_copy_bytes": 1049600,
+      "illustrative_r16_workspace_request_bytes": 2099455,
+      "r16_byte_limit_allowed": false,
+      "r16_width_allowed": false,
+      "r8_byte_limit_allowed": false,
+      "separate_gpu_buffers_bytes": 2099200,
+      "shape": [
+        1025,
+        512
+      ]
+    },
+    {
+      "each_copy_bytes": 2097152,
+      "illustrative_r16_workspace_request_bytes": 4194559,
+      "r16_byte_limit_allowed": false,
+      "r16_width_allowed": false,
+      "r8_byte_limit_allowed": false,
+      "separate_gpu_buffers_bytes": 4194304,
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "each_copy_bytes": 134217728,
+      "illustrative_r16_workspace_request_bytes": 268435711,
+      "r16_byte_limit_allowed": false,
+      "r16_width_allowed": false,
+      "r8_byte_limit_allowed": false,
+      "separate_gpu_buffers_bytes": 268435456,
+      "shape": [
+        65536,
+        1024
+      ]
+    }
+  ],
+  "route_contract": {
+    "r1": "Torch H2D, one fused BR4 kernel, Torch CPU output",
+    "r16_input_limit_bytes": 524288,
+    "r16_width_max": 256,
+    "r8_each_copy_limit_bytes": 1048576,
+    "sources": {
+      "independent-r16/binding.cpp": "d213f6d2385597b7bfcf77cdb9664adfab50bebf99d40bde0ff3144929d39422",
+      "independent-r16/submission.py": "cf02f73dfb980fc065e9685792df5910b7614a2089d699b6312729aba174eba3",
+      "independent-r8/queue_bridge.cu": "b075ebccf5918577ef2614d031d6c609d70870c69ef02c5206ba1720ec3feaee",
+      "independent/submission.py": "efaf246f58e1e6863aeff48ae637d98411b10c6fce4897409f596b87f8923fcf"
+    }
+  },
+  "scope": "CPU Torch, offline SM120; no CUDA device or course run"
+}

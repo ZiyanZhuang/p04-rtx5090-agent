@@ -1,0 +1,19 @@
+{
+  "full": {
+    "bytes": 44029,
+    "entries": 19,
+    "sha256": "b3ab0df9c922f1a4ec957008609aa8e20564879eba59b3b9edec7e05ab746c5e"
+  },
+  "increment": {
+    "bytes": 9177,
+    "entries": 4,
+    "sha256": "f3c5e2fd6fcfa8e3898581dfe23520973a29c6f9c800ad9718599f773ee8b625"
+  },
+  "prior_full_zip_sha256": "3815ccefe76eabfbb52cdddca7986a48030ca584cb01374a0d3aefb2575ce701",
+  "public_sources": {
+    "independent-r41/gpu-study/R3-DIAGNOSTICS.md": "94f774bf874c5e2f5f923c3ef54f53861b1995c447e58c18b87aa7024536c15e",
+    "independent-r41/gpu-study/r41_trace.py": "bfe48458f53351aa538fcdd740498f00e6a2f03050c705762d7df4c9ebfa8830",
+    "independent-r41/gpu-study/worker.py": "5f7e671037377993c18f04463fce0ce958b805ec84da6899e4a67118e4703d71"
+  },
+  "status": "diagnostic_retry_preflight"
+}

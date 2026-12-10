@@ -1,0 +1,47 @@
+{
+  "archives": {
+    "R41-task-source.zip": {
+      "bytes": 42033,
+      "entries": 18,
+      "member_sha256": {
+        "independent-r16/binding.cpp": "d213f6d2385597b7bfcf77cdb9664adfab50bebf99d40bde0ff3144929d39422",
+        "independent-r16/submission.py": "cf02f73dfb980fc065e9685792df5910b7614a2089d699b6312729aba174eba3",
+        "independent-r36/audit.py": "29be74ce80e947c6449a5a0dbd05596ca3054acc9625c321670d6e3840d655c9",
+        "independent-r37/audit.py": "57a86a47a32d1b3317324c772b015ac0d4b59cd9abea679529f96eb5138521fe",
+        "independent-r41/R41-OFFLINE.json": "f34d198c9b3a1f8d3b01ab72dca96bb5a706fe17b7523df5d701edc0f97cc211",
+        "independent-r41/REPORT.md": "6de9659bb8af07b06c161444bf3ea8665626762c9fe3e8918a30d541a8b7a024",
+        "independent-r41/audit.py": "f627fd32102719650f6d3e919e541c39e574d5fa703a63bc49a612b8748d0ac1",
+        "independent-r41/gpu-study/PREFLIGHT.json": "37aafeaf2aac94c14e97adabb27a7d8b5067aad9bff47ffb200a86b8369ed285",
+        "independent-r41/gpu-study/README.md": "0d237abc0510d550c3cdf102458e03b39d2d15a36ebd7bdda13cea94c84216c4",
+        "independent-r41/gpu-study/r41_trace.py": "29d394343ec088a6716856fe22dc873c83ab6713fb6f4acf4a505f13807a22bb",
+        "independent-r41/gpu-study/test_gpu_worker.py": "b6bdee25b91b3f6b93960c9d291a0525725908511733799ef34db81a4a103930",
+        "independent-r41/gpu-study/wire.py": "e121ae8b0086eab785224a9b3e0c75cb80da445b98eed1c48f8f1835f335fec4",
+        "independent-r41/gpu-study/worker.py": "e64e63113b97b867a141b3cc49f4ecdaebc1ac3fc6afcce2ab0c4f1b5ce3fc1e",
+        "independent-r41/test_wide_h2d.py": "cad7050971d7624474052e0d1943ab111dd7dd044ed0facf5a5922a11c81fe1c",
+        "independent-r41/wide_h2d.py": "c09335aaaee40ba56ad793ac50b1aa1b976dd75bb553c81c123ba77cb704847b",
+        "independent-r8/queue_bridge.cu": "b075ebccf5918577ef2614d031d6c609d70870c69ef02c5206ba1720ec3feaee",
+        "independent/submission.py": "efaf246f58e1e6863aeff48ae637d98411b10c6fce4897409f596b87f8923fcf"
+      },
+      "sha256": "3815ccefe76eabfbb52cdddca7986a48030ca584cb01374a0d3aefb2575ce701"
+    },
+    "R41-worker-increment.zip": {
+      "bytes": 13177,
+      "entries": 7,
+      "member_sha256": {
+        "independent-r41/gpu-study/PREFLIGHT.json": "37aafeaf2aac94c14e97adabb27a7d8b5067aad9bff47ffb200a86b8369ed285",
+        "independent-r41/gpu-study/README.md": "0d237abc0510d550c3cdf102458e03b39d2d15a36ebd7bdda13cea94c84216c4",
+        "independent-r41/gpu-study/r41_trace.py": "29d394343ec088a6716856fe22dc873c83ab6713fb6f4acf4a505f13807a22bb",
+        "independent-r41/gpu-study/test_gpu_worker.py": "b6bdee25b91b3f6b93960c9d291a0525725908511733799ef34db81a4a103930",
+        "independent-r41/gpu-study/wire.py": "e121ae8b0086eab785224a9b3e0c75cb80da445b98eed1c48f8f1835f335fec4",
+        "independent-r41/gpu-study/worker.py": "e64e63113b97b867a141b3cc49f4ecdaebc1ac3fc6afcce2ab0c4f1b5ce3fc1e"
+      },
+      "sha256": "4be5c70097a92983bb8bfe72a440ccde4b802ddc6c8ab347938d0b9553d08218"
+    }
+  },
+  "increment_base": "R41 frozen CPU/SM120 audit and existing independent R1/R8/R16/R36/R37 source tree",
+  "official_submission": false,
+  "repeated_zip_byte_identical": true,
+  "schema_version": 1,
+  "source_bytes_verified": true,
+  "status": "cpu-preflight"
+}
