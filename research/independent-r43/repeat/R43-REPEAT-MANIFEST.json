@@ -1,0 +1,75 @@
+{
+  "aggregate": {
+    "name": "R43-REPEAT-aggregate.json",
+    "sha256": "9d7e16128005098fcedd438d604e82608874938ee63457ecb43be69f4285988b"
+  },
+  "bound_readbacks": {
+    "plan.json": "b2ecb821e09b43d4b804084a2509e574629659a96f7f3013dec361921b74afa6",
+    "readback.json": "e62672174537f9686b830284a14771a2b058758db43007b5f76049a4975dbddd",
+    "verified.json": "64c15324648ef3e7750506168ceb7aaec9fb85b31100cdad640741bea8f22cfe"
+  },
+  "full": {
+    "bytes": 107676,
+    "members": {
+      "independent-r41/gpu-study/r41_trace.py": "bfe48458f53351aa538fcdd740498f00e6a2f03050c705762d7df4c9ebfa8830",
+      "independent-r41/gpu-study/worker.py": "33a72083a88272d35412aed055cd748811d98248ae6c0c4e40eb2f1be3619f32",
+      "independent-r41/wide_h2d.py": "c09335aaaee40ba56ad793ac50b1aa1b976dd75bb553c81c123ba77cb704847b",
+      "independent-r43/gpu-study/PORTABLE.md": "cb31c15ccd1d40356717ff813ee221a2248715f677aec75bb3fb9330cc308747",
+      "independent-r43/gpu-study/PREFLIGHT.json": "de785e4b7454af57ca5c2dd1806dccc4e8da876b0ee670c11ca515dc8415c650",
+      "independent-r43/gpu-study/R2-COUNTER-RECOVERY.md": "aefe2e6356ba69cc353886965f3a302a97bf4a78335f4a0a7a9122094a93072d",
+      "independent-r43/gpu-study/R2-RESULTS.md": "c64705560b60f1f014113db48144451fbe3baf1b5a62bd8439e2632a06274e32",
+      "independent-r43/gpu-study/R43-INITIAL-aggregate.json": "cfd40e4af6a36451f58ec94a4e797196f4f59d14415b81807d70ba76c8522bb2",
+      "independent-r43/gpu-study/R43-R2-aggregate.json": "995e759d7e98c951a02650000a15668dab95aa2e5e744c039ba3e25bf26e5a4e",
+      "independent-r43/gpu-study/R43-REPEAT-aggregate.json": "9d7e16128005098fcedd438d604e82608874938ee63457ecb43be69f4285988b",
+      "independent-r43/gpu-study/README.md": "816a5b6b17410030d052e364ff72bc4f85e3d13865d88fe4d6d04d92e337d07d",
+      "independent-r43/gpu-study/REPEAT-RESULTS.md": "cda52173c99dc6ff7f6a6b1b4418ab1fce57e2a4d8e57e1416d5c8e78fac6506",
+      "independent-r43/gpu-study/egress_trace.py": "40d46ea6d73645f87dc50ef3dc2ead659b47cf9f30472a9b4b7fe284729a2b36",
+      "independent-r43/gpu-study/r2_guard.py": "d1a2127ed12a95f08e980e3f44e1a3a4b43537f2e66666396c255bdf8c965c2e",
+      "independent-r43/gpu-study/tail_r43.py": "81983d178ccbdf4ad97251aed09327018a05dde3ebe064e209be1948e0858007",
+      "independent-r43/gpu-study/test_local.py": "840d575165a4d8014f7a57d6762aea433f11d1e6b65783546c21119f7fef64d4",
+      "independent-r43/gpu-study/test_portable.py": "85cc689d9059852935a43be977a95d73c18fcd60b7dd0616620fe63128b03077",
+      "independent-r43/gpu-study/test_r2_guard.py": "3cf5e0fd02ebbd9e6ed42d20f2bcdd206d06aef3507613135ef3bce1b54063d4",
+      "independent-r43/gpu-study/worker_r43.py": "cd3a165b0f4fc800b539f4bf33e9ab4f5781e5582c258b8f11399bff9b6a61f1",
+      "independent-r43/gpu-study/worker_r43_r2.py": "392451bf6bfde6bd7735eed4489ccbe7bd5323fcdca0de6d1bfa6f04f8c9ade9",
+      "independent-r43/gpu-study/worker_r43_repeat.py": "8502116fb1b7416ece8ab0f26d0cc59309750591b44a7aba11edcd9855470f31",
+      "independent-r43/wide_d2h.py": "ef5c9a3087f5b5dc595741bb945fc9ed678cfe746659ded4848b293b46023f5d",
+      "independent/submission.py": "efaf246f58e1e6863aeff48ae637d98411b10c6fce4897409f596b87f8923fcf",
+      "paired.py": "a152031d8568513e846dc3566fe5d4186abd318c2bb766545451a238936120fc",
+      "stages.py": "649637769552c8d5e2fb5d6531b4c299c404fcc52753b4d15eba8cf68a0b2b71"
+    },
+    "name": "R43-repeat-full.zip",
+    "sha256": "c44768f55af5009a8e285bfe630147c4e939de41c5544ba27968ba57a676c430"
+  },
+  "increment": {
+    "bytes": 36824,
+    "members": {
+      "independent-r43/gpu-study/PORTABLE.md": "cb31c15ccd1d40356717ff813ee221a2248715f677aec75bb3fb9330cc308747",
+      "independent-r43/gpu-study/R43-REPEAT-aggregate.json": "9d7e16128005098fcedd438d604e82608874938ee63457ecb43be69f4285988b",
+      "independent-r43/gpu-study/REPEAT-RESULTS.md": "cda52173c99dc6ff7f6a6b1b4418ab1fce57e2a4d8e57e1416d5c8e78fac6506",
+      "independent-r43/gpu-study/tail_r43.py": "81983d178ccbdf4ad97251aed09327018a05dde3ebe064e209be1948e0858007",
+      "independent-r43/gpu-study/test_portable.py": "85cc689d9059852935a43be977a95d73c18fcd60b7dd0616620fe63128b03077",
+      "independent-r43/gpu-study/worker_r43_repeat.py": "8502116fb1b7416ece8ab0f26d0cc59309750591b44a7aba11edcd9855470f31"
+    },
+    "name": "R43-repeat-increment.zip",
+    "sha256": "0597a988527c3f6b9e83197bad9fb4674b72fa238f43b24f9954258596923f22"
+  },
+  "prior_r2_full_zip_sha256": "cd0e3d2fd0415060882535afcf6171ebd5c7f7f06d77830884e88a290a56c040",
+  "public_inputs_sha256": {
+    "paired.py": "a152031d8568513e846dc3566fe5d4186abd318c2bb766545451a238936120fc",
+    "public/cases.json": "0c5382046b2d4eb9b0c8739bd22715c05e9d1b0d1b97469e568b28cdb3bf315d",
+    "public/check.py": "f69f9feba1cd7ae343b328dd51818b330df9c4f0745b2b7d9f98c07669ddde44",
+    "public/reference.py": "605f7461892d3b67081f91685ae2fd48095f61b33a23ca5bbcfc6676f7f28b4e",
+    "stages.py": "649637769552c8d5e2fb5d6531b4c299c404fcc52753b4d15eba8cf68a0b2b71"
+  },
+  "source_sha256": {
+    "independent-r41/gpu-study/r41_trace.py": "bfe48458f53351aa538fcdd740498f00e6a2f03050c705762d7df4c9ebfa8830",
+    "independent-r41/gpu-study/wire.py": "e121ae8b0086eab785224a9b3e0c75cb80da445b98eed1c48f8f1835f335fec4",
+    "independent-r41/gpu-study/worker.py": "33a72083a88272d35412aed055cd748811d98248ae6c0c4e40eb2f1be3619f32",
+    "independent-r41/wide_h2d.py": "c09335aaaee40ba56ad793ac50b1aa1b976dd75bb553c81c123ba77cb704847b",
+    "independent-r43/gpu-study/egress_trace.py": "40d46ea6d73645f87dc50ef3dc2ead659b47cf9f30472a9b4b7fe284729a2b36",
+    "independent-r43/gpu-study/tail_r43.py": "81983d178ccbdf4ad97251aed09327018a05dde3ebe064e209be1948e0858007",
+    "independent-r43/gpu-study/worker_r43.py": "8502116fb1b7416ece8ab0f26d0cc59309750591b44a7aba11edcd9855470f31",
+    "independent-r43/wide_d2h.py": "ef5c9a3087f5b5dc595741bb945fc9ed678cfe746659ded4848b293b46023f5d",
+    "independent/submission.py": "efaf246f58e1e6863aeff48ae637d98411b10c6fce4897409f596b87f8923fcf"
+  }
+}
