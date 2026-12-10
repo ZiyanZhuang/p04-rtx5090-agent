@@ -1,0 +1,1056 @@
+{
+  "cases": [
+    {
+      "arms": {
+        "direct-initial": {
+          "round_seconds": [
+            0.00012902673333883285,
+            0.0001269599422812462,
+            0.00012306533753871917
+          ],
+          "state": {
+            "additional_gpu_peak_bytes": 327680,
+            "fresh_outputs": true,
+            "inputs_preserved": true,
+            "pinned_host_peak_bytes": 0,
+            "two_streams": true,
+            "valid": true
+          },
+          "windows": [
+            {
+              "d2h_calls": 1,
+              "d2h_us": 1.503,
+              "gpu_busy_us": 15.3916015625,
+              "gpu_span_us": 246.494140625,
+              "h2d_calls": 1,
+              "h2d_us": 5.984,
+              "host_copy_us": 0,
+              "host_scope_us": 1552.098,
+              "kernels_calls": 1,
+              "kernels_us": 7.904,
+              "sync_api_us": 28.805
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 1.472,
+              "gpu_busy_us": 13.82421875,
+              "gpu_span_us": 102.431640625,
+              "h2d_calls": 1,
+              "h2d_us": 5.889,
+              "host_copy_us": 0,
+              "host_scope_us": 211.071,
+              "kernels_calls": 1,
+              "kernels_us": 6.464,
+              "sync_api_us": 7.759
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 1.504,
+              "gpu_busy_us": 14.1435546875,
+              "gpu_span_us": 70.3359375,
+              "h2d_calls": 1,
+              "h2d_us": 5.92,
+              "host_copy_us": 0,
+              "host_scope_us": 150.702,
+              "kernels_calls": 1,
+              "kernels_us": 6.72,
+              "sync_api_us": 4.2219999999999995
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 1.471,
+              "gpu_busy_us": 13.791015625,
+              "gpu_span_us": 61.6630859375,
+              "h2d_calls": 1,
+              "h2d_us": 5.856,
+              "host_copy_us": 0,
+              "host_scope_us": 129.809,
+              "kernels_calls": 1,
+              "kernels_us": 6.464,
+              "sync_api_us": 3.726
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 1.504,
+              "gpu_busy_us": 13.7275390625,
+              "gpu_span_us": 56.6083984375,
+              "h2d_calls": 1,
+              "h2d_us": 5.76,
+              "host_copy_us": 0,
+              "host_scope_us": 123.765,
+              "kernels_calls": 1,
+              "kernels_us": 6.464,
+              "sync_api_us": 3.6470000000000002
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 1.504,
+              "gpu_busy_us": 13.82421875,
+              "gpu_span_us": 54.080078125,
+              "h2d_calls": 1,
+              "h2d_us": 5.856,
+              "host_copy_us": 0,
+              "host_scope_us": 125.889,
+              "kernels_calls": 1,
+              "kernels_us": 6.464,
+              "sync_api_us": 3.2760000000000002
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 1.472,
+              "gpu_busy_us": 13.8544921875,
+              "gpu_span_us": 54.3681640625,
+              "h2d_calls": 1,
+              "h2d_us": 5.824,
+              "host_copy_us": 0,
+              "host_scope_us": 116.702,
+              "kernels_calls": 1,
+              "kernels_us": 6.559,
+              "sync_api_us": 3.427
+            }
+          ]
+        },
+        "direct-repair": {
+          "round_seconds": [
+            0.00012276116758584975,
+            0.00010199341922998429,
+            0.00011701062321662903
+          ],
+          "state": {
+            "additional_gpu_peak_bytes": 327680,
+            "fresh_outputs": true,
+            "inputs_preserved": true,
+            "pinned_host_peak_bytes": 0,
+            "two_streams": true,
+            "valid": true
+          },
+          "windows": [
+            {
+              "d2h_calls": 1,
+              "d2h_us": 1.504,
+              "gpu_busy_us": 17.7919921875,
+              "gpu_span_us": 188.3515625,
+              "h2d_calls": 1,
+              "h2d_us": 5.792,
+              "host_copy_us": 0,
+              "host_scope_us": 1283.924,
+              "kernels_calls": 1,
+              "kernels_us": 10.496,
+              "sync_api_us": 14.014999999999999
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 1.472,
+              "gpu_busy_us": 16.7041015625,
+              "gpu_span_us": 109.310546875,
+              "h2d_calls": 1,
+              "h2d_us": 5.856,
+              "host_copy_us": 0,
+              "host_scope_us": 214.226,
+              "kernels_calls": 1,
+              "kernels_us": 9.376,
+              "sync_api_us": 6.032
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 1.505,
+              "gpu_busy_us": 16.3857421875,
+              "gpu_span_us": 84.5751953125,
+              "h2d_calls": 1,
+              "h2d_us": 5.856,
+              "host_copy_us": 0,
+              "host_scope_us": 185.615,
+              "kernels_calls": 1,
+              "kernels_us": 9.024,
+              "sync_api_us": 5.344
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 1.504,
+              "gpu_busy_us": 16.16015625,
+              "gpu_span_us": 82.9755859375,
+              "h2d_calls": 1,
+              "h2d_us": 5.76,
+              "host_copy_us": 0,
+              "host_scope_us": 171.18,
+              "kernels_calls": 1,
+              "kernels_us": 8.896,
+              "sync_api_us": 5.124
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 1.504,
+              "gpu_busy_us": 16.0625,
+              "gpu_span_us": 79.2314453125,
+              "h2d_calls": 1,
+              "h2d_us": 5.888,
+              "host_copy_us": 0,
+              "host_scope_us": 179.052,
+              "kernels_calls": 1,
+              "kernels_us": 8.671,
+              "sync_api_us": 4.984
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 1.504,
+              "gpu_busy_us": 16.255859375,
+              "gpu_span_us": 75.7763671875,
+              "h2d_calls": 1,
+              "h2d_us": 5.792,
+              "host_copy_us": 0,
+              "host_scope_us": 187.66,
+              "kernels_calls": 1,
+              "kernels_us": 8.96,
+              "sync_api_us": 4.854
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 1.504,
+              "gpu_busy_us": 16.1279296875,
+              "gpu_span_us": 71.935546875,
+              "h2d_calls": 1,
+              "h2d_us": 5.856,
+              "host_copy_us": 0,
+              "host_scope_us": 163.024,
+              "kernels_calls": 1,
+              "kernels_us": 8.768,
+              "sync_api_us": 4.981
+            }
+          ]
+        },
+        "tensorcore-initial": {
+          "round_seconds": [
+            0.00010498743504285812,
+            0.00010462906211614609,
+            0.00010024160146713257
+          ],
+          "state": {
+            "additional_gpu_peak_bytes": 327680,
+            "fresh_outputs": true,
+            "inputs_preserved": true,
+            "pinned_host_peak_bytes": 0,
+            "two_streams": true,
+            "valid": true
+          },
+          "windows": [
+            {
+              "d2h_calls": 1,
+              "d2h_us": 1.568,
+              "gpu_busy_us": 15.6806640625,
+              "gpu_span_us": 128.6396484375,
+              "h2d_calls": 1,
+              "h2d_us": 5.92,
+              "host_copy_us": 0,
+              "host_scope_us": 915.26,
+              "kernels_calls": 1,
+              "kernels_us": 8.192,
+              "sync_api_us": 9.965
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 1.504,
+              "gpu_busy_us": 14.2080078125,
+              "gpu_span_us": 66.6875,
+              "h2d_calls": 1,
+              "h2d_us": 5.888,
+              "host_copy_us": 0,
+              "host_scope_us": 163.665,
+              "kernels_calls": 1,
+              "kernels_us": 6.816,
+              "sync_api_us": 4.519
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 1.504,
+              "gpu_busy_us": 14.142578125,
+              "gpu_span_us": 53.119140625,
+              "h2d_calls": 1,
+              "h2d_us": 5.759,
+              "host_copy_us": 0,
+              "host_scope_us": 129.333,
+              "kernels_calls": 1,
+              "kernels_us": 6.88,
+              "sync_api_us": 4.026
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 1.44,
+              "gpu_busy_us": 14.1123046875,
+              "gpu_span_us": 49.408203125,
+              "h2d_calls": 1,
+              "h2d_us": 5.888,
+              "host_copy_us": 0,
+              "host_scope_us": 118.009,
+              "kernels_calls": 1,
+              "kernels_us": 6.784,
+              "sync_api_us": 3.792
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 1.408,
+              "gpu_busy_us": 13.9521484375,
+              "gpu_span_us": 55.9677734375,
+              "h2d_calls": 1,
+              "h2d_us": 5.76,
+              "host_copy_us": 0,
+              "host_scope_us": 138.366,
+              "kernels_calls": 1,
+              "kernels_us": 6.784,
+              "sync_api_us": 3.7199999999999998
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 1.408,
+              "gpu_busy_us": 13.984375,
+              "gpu_span_us": 47.5205078125,
+              "h2d_calls": 1,
+              "h2d_us": 5.792,
+              "host_copy_us": 0,
+              "host_scope_us": 113.796,
+              "kernels_calls": 1,
+              "kernels_us": 6.784,
+              "sync_api_us": 3.5829999999999997
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 1.504,
+              "gpu_busy_us": 13.9833984375,
+              "gpu_span_us": 50.400390625,
+              "h2d_calls": 1,
+              "h2d_us": 5.728,
+              "host_copy_us": 0,
+              "host_scope_us": 75541.987,
+              "kernels_calls": 1,
+              "kernels_us": 6.752,
+              "sync_api_us": 13.381
+            }
+          ]
+        }
+      },
+      "reference_round_seconds": [
+        0.00023898594081401826,
+        0.00017275772988796235,
+        0.00017288345843553544
+      ],
+      "synthetic_base_seed": 179110000,
+      "workload": {
+        "B": 1,
+        "Cin": 32,
+        "Cout": 8,
+        "H": 64,
+        "W": 64,
+        "kernel": 3
+      }
+    },
+    {
+      "arms": {
+        "direct-initial": {
+          "round_seconds": [
+            6.029214709997177e-05,
+            5.1472336053848267e-05,
+            4.994254559278488e-05
+          ],
+          "state": {
+            "additional_gpu_peak_bytes": 49152,
+            "fresh_outputs": true,
+            "inputs_preserved": true,
+            "pinned_host_peak_bytes": 0,
+            "two_streams": true,
+            "valid": true
+          },
+          "windows": [
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.672,
+              "gpu_busy_us": 8.640625,
+              "gpu_span_us": 134.5283203125,
+              "h2d_calls": 1,
+              "h2d_us": 1.377,
+              "host_copy_us": 0,
+              "host_scope_us": 1259.541,
+              "kernels_calls": 1,
+              "kernels_us": 6.592,
+              "sync_api_us": 9.949
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.64,
+              "gpu_busy_us": 8.4150390625,
+              "gpu_span_us": 64.8955078125,
+              "h2d_calls": 1,
+              "h2d_us": 1.216,
+              "host_copy_us": 0,
+              "host_scope_us": 126.143,
+              "kernels_calls": 1,
+              "kernels_us": 6.56,
+              "sync_api_us": 3.925
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.672,
+              "gpu_busy_us": 8.447265625,
+              "gpu_span_us": 55.8076171875,
+              "h2d_calls": 1,
+              "h2d_us": 1.216,
+              "host_copy_us": 0,
+              "host_scope_us": 103.206,
+              "kernels_calls": 1,
+              "kernels_us": 6.56,
+              "sync_api_us": 3.42
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.64,
+              "gpu_busy_us": 8.416015625,
+              "gpu_span_us": 52.4462890625,
+              "h2d_calls": 1,
+              "h2d_us": 1.184,
+              "host_copy_us": 0,
+              "host_scope_us": 91.891,
+              "kernels_calls": 1,
+              "kernels_us": 6.593,
+              "sync_api_us": 3.344
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.64,
+              "gpu_busy_us": 8.3515625,
+              "gpu_span_us": 52.19140625,
+              "h2d_calls": 1,
+              "h2d_us": 1.184,
+              "host_copy_us": 0,
+              "host_scope_us": 90.784,
+              "kernels_calls": 1,
+              "kernels_us": 6.528,
+              "sync_api_us": 3.236
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.672,
+              "gpu_busy_us": 8.4140625,
+              "gpu_span_us": 50.2705078125,
+              "h2d_calls": 1,
+              "h2d_us": 1.183,
+              "host_copy_us": 0,
+              "host_scope_us": 88.94,
+              "kernels_calls": 1,
+              "kernels_us": 6.56,
+              "sync_api_us": 3.121
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.64,
+              "gpu_busy_us": 8.3818359375,
+              "gpu_span_us": 49.53515625,
+              "h2d_calls": 1,
+              "h2d_us": 1.184,
+              "host_copy_us": 0,
+              "host_scope_us": 99.846,
+              "kernels_calls": 1,
+              "kernels_us": 6.559,
+              "sync_api_us": 3.198
+            }
+          ]
+        },
+        "direct-repair": {
+          "round_seconds": [
+            6.240382790565491e-05,
+            6.237924098968506e-05,
+            5.458351224660873e-05
+          ],
+          "state": {
+            "additional_gpu_peak_bytes": 49152,
+            "fresh_outputs": true,
+            "inputs_preserved": true,
+            "pinned_host_peak_bytes": 0,
+            "two_streams": true,
+            "valid": true
+          },
+          "windows": [
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.64,
+              "gpu_busy_us": 11.2626953125,
+              "gpu_span_us": 132.9267578125,
+              "h2d_calls": 1,
+              "h2d_us": 1.376,
+              "host_copy_us": 0,
+              "host_scope_us": 1208.15,
+              "kernels_calls": 1,
+              "kernels_us": 9.247,
+              "sync_api_us": 10.123
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.64,
+              "gpu_busy_us": 11.2646484375,
+              "gpu_span_us": 70.2060546875,
+              "h2d_calls": 1,
+              "h2d_us": 1.184,
+              "host_copy_us": 0,
+              "host_scope_us": 137.32,
+              "kernels_calls": 1,
+              "kernels_us": 9.441,
+              "sync_api_us": 4.084
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.672,
+              "gpu_busy_us": 11.16796875,
+              "gpu_span_us": 58.6875,
+              "h2d_calls": 1,
+              "h2d_us": 1.216,
+              "host_copy_us": 0,
+              "host_scope_us": 116.715,
+              "kernels_calls": 1,
+              "kernels_us": 9.28,
+              "sync_api_us": 3.6899999999999995
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.672,
+              "gpu_busy_us": 11.2626953125,
+              "gpu_span_us": 54.5908203125,
+              "h2d_calls": 1,
+              "h2d_us": 1.183,
+              "host_copy_us": 0,
+              "host_scope_us": 104.999,
+              "kernels_calls": 1,
+              "kernels_us": 9.408,
+              "sync_api_us": 4.469
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.64,
+              "gpu_busy_us": 11.134765625,
+              "gpu_span_us": 51.775390625,
+              "h2d_calls": 1,
+              "h2d_us": 1.184,
+              "host_copy_us": 0,
+              "host_scope_us": 97.496,
+              "kernels_calls": 1,
+              "kernels_us": 9.312,
+              "sync_api_us": 3.203
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.672,
+              "gpu_busy_us": 11.13671875,
+              "gpu_span_us": 49.056640625,
+              "h2d_calls": 1,
+              "h2d_us": 1.217,
+              "host_copy_us": 0,
+              "host_scope_us": 87.653,
+              "kernels_calls": 1,
+              "kernels_us": 9.248,
+              "sync_api_us": 3.1109999999999998
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.672,
+              "gpu_busy_us": 11.423828125,
+              "gpu_span_us": 48.9921875,
+              "h2d_calls": 1,
+              "h2d_us": 1.216,
+              "host_copy_us": 0,
+              "host_scope_us": 85.304,
+              "kernels_calls": 1,
+              "kernels_us": 9.536,
+              "sync_api_us": 3.0389999999999997
+            }
+          ]
+        },
+        "tensorcore-initial": {
+          "round_seconds": [
+            5.134381353855133e-05,
+            4.9422867596149446e-05,
+            4.369374364614487e-05
+          ],
+          "state": {
+            "additional_gpu_peak_bytes": 49152,
+            "fresh_outputs": true,
+            "inputs_preserved": true,
+            "pinned_host_peak_bytes": 0,
+            "two_streams": true,
+            "valid": true
+          },
+          "windows": [
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.672,
+              "gpu_busy_us": 8.76953125,
+              "gpu_span_us": 113.375,
+              "h2d_calls": 1,
+              "h2d_us": 1.345,
+              "host_copy_us": 0,
+              "host_scope_us": 960.206,
+              "kernels_calls": 1,
+              "kernels_us": 6.753,
+              "sync_api_us": 9.654
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.672,
+              "gpu_busy_us": 8.640625,
+              "gpu_span_us": 52.83203125,
+              "h2d_calls": 1,
+              "h2d_us": 1.217,
+              "host_copy_us": 0,
+              "host_scope_us": 101.36,
+              "kernels_calls": 1,
+              "kernels_us": 6.752,
+              "sync_api_us": 3.645
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.64,
+              "gpu_busy_us": 8.5751953125,
+              "gpu_span_us": 44.416015625,
+              "h2d_calls": 1,
+              "h2d_us": 1.216,
+              "host_copy_us": 0,
+              "host_scope_us": 85.013,
+              "kernels_calls": 1,
+              "kernels_us": 6.72,
+              "sync_api_us": 3.16
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.672,
+              "gpu_busy_us": 8.6396484375,
+              "gpu_span_us": 41.8876953125,
+              "h2d_calls": 1,
+              "h2d_us": 1.216,
+              "host_copy_us": 0,
+              "host_scope_us": 97.488,
+              "kernels_calls": 1,
+              "kernels_us": 6.752,
+              "sync_api_us": 3.216
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.672,
+              "gpu_busy_us": 8.5751953125,
+              "gpu_span_us": 40.3193359375,
+              "h2d_calls": 1,
+              "h2d_us": 1.184,
+              "host_copy_us": 0,
+              "host_scope_us": 76.965,
+              "kernels_calls": 1,
+              "kernels_us": 6.72,
+              "sync_api_us": 3.2840000000000003
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.64,
+              "gpu_busy_us": 8.5751953125,
+              "gpu_span_us": 39.3916015625,
+              "h2d_calls": 1,
+              "h2d_us": 1.216,
+              "host_copy_us": 0,
+              "host_scope_us": 83.641,
+              "kernels_calls": 1,
+              "kernels_us": 6.72,
+              "sync_api_us": 3.221
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.64,
+              "gpu_busy_us": 8.5439453125,
+              "gpu_span_us": 38.240234375,
+              "h2d_calls": 1,
+              "h2d_us": 1.185,
+              "host_copy_us": 0,
+              "host_scope_us": 74.094,
+              "kernels_calls": 1,
+              "kernels_us": 6.72,
+              "sync_api_us": 3.082
+            }
+          ]
+        }
+      },
+      "reference_round_seconds": [
+        8.475743234157563e-05,
+        7.670242339372635e-05,
+        7.498394697904586e-05
+      ],
+      "synthetic_base_seed": 179111000,
+      "workload": {
+        "B": 1,
+        "Cin": 32,
+        "Cout": 16,
+        "H": 16,
+        "W": 32,
+        "kernel": 3
+      }
+    },
+    {
+      "arms": {
+        "direct-initial": {
+          "round_seconds": [
+            0.00011518467217683793,
+            0.0001205001026391983,
+            0.00011715143918991088
+          ],
+          "state": {
+            "additional_gpu_peak_bytes": 294912,
+            "fresh_outputs": true,
+            "inputs_preserved": true,
+            "pinned_host_peak_bytes": 0,
+            "two_streams": true,
+            "valid": true
+          },
+          "windows": [
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.833,
+              "gpu_busy_us": 20.1923828125,
+              "gpu_span_us": 167.51953125,
+              "h2d_calls": 1,
+              "h2d_us": 5.76,
+              "host_copy_us": 0,
+              "host_scope_us": 1515.601,
+              "kernels_calls": 1,
+              "kernels_us": 13.6,
+              "sync_api_us": 10.262
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.8,
+              "gpu_busy_us": 17.85546875,
+              "gpu_span_us": 105.1171875,
+              "h2d_calls": 1,
+              "h2d_us": 5.728,
+              "host_copy_us": 0,
+              "host_scope_us": 217.325,
+              "kernels_calls": 1,
+              "kernels_us": 11.328,
+              "sync_api_us": 5.882
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.8,
+              "gpu_busy_us": 17.8544921875,
+              "gpu_span_us": 83.2939453125,
+              "h2d_calls": 1,
+              "h2d_us": 5.728,
+              "host_copy_us": 0,
+              "host_scope_us": 168.269,
+              "kernels_calls": 1,
+              "kernels_us": 11.327,
+              "sync_api_us": 5.211
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.8,
+              "gpu_busy_us": 17.953125,
+              "gpu_span_us": 76.416015625,
+              "h2d_calls": 1,
+              "h2d_us": 5.792,
+              "host_copy_us": 0,
+              "host_scope_us": 158.878,
+              "kernels_calls": 1,
+              "kernels_us": 11.361,
+              "sync_api_us": 4.958
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.831,
+              "gpu_busy_us": 17.982421875,
+              "gpu_span_us": 74.3994140625,
+              "h2d_calls": 1,
+              "h2d_us": 5.792,
+              "host_copy_us": 0,
+              "host_scope_us": 165.334,
+              "kernels_calls": 1,
+              "kernels_us": 11.359,
+              "sync_api_us": 4.720000000000001
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.8,
+              "gpu_busy_us": 17.8876953125,
+              "gpu_span_us": 71.390625,
+              "h2d_calls": 1,
+              "h2d_us": 5.728,
+              "host_copy_us": 0,
+              "host_scope_us": 159.998,
+              "kernels_calls": 1,
+              "kernels_us": 11.36,
+              "sync_api_us": 4.604
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.8,
+              "gpu_busy_us": 17.8876953125,
+              "gpu_span_us": 69.6943359375,
+              "h2d_calls": 1,
+              "h2d_us": 5.728,
+              "host_copy_us": 0,
+              "host_scope_us": 147.783,
+              "kernels_calls": 1,
+              "kernels_us": 11.36,
+              "sync_api_us": 4.452
+            }
+          ]
+        },
+        "direct-repair": {
+          "round_seconds": [
+            0.00013042520731687546,
+            0.00012353882193565368,
+            0.00012151878327131272
+          ],
+          "state": {
+            "additional_gpu_peak_bytes": 294912,
+            "fresh_outputs": true,
+            "inputs_preserved": true,
+            "pinned_host_peak_bytes": 0,
+            "two_streams": true,
+            "valid": true
+          },
+          "windows": [
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.832,
+              "gpu_busy_us": 29.4716796875,
+              "gpu_span_us": 177.470703125,
+              "h2d_calls": 1,
+              "h2d_us": 7.008,
+              "host_copy_us": 0,
+              "host_scope_us": 662.989,
+              "kernels_calls": 1,
+              "kernels_us": 21.632,
+              "sync_api_us": 13.095
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.8,
+              "gpu_busy_us": 24.6728515625,
+              "gpu_span_us": 116.3203125,
+              "h2d_calls": 1,
+              "h2d_us": 5.761,
+              "host_copy_us": 0,
+              "host_scope_us": 218.832,
+              "kernels_calls": 1,
+              "kernels_us": 18.112,
+              "sync_api_us": 7.0920000000000005
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.8,
+              "gpu_busy_us": 24.5751953125,
+              "gpu_span_us": 88.4482421875,
+              "h2d_calls": 1,
+              "h2d_us": 5.76,
+              "host_copy_us": 0,
+              "host_scope_us": 176.495,
+              "kernels_calls": 1,
+              "kernels_us": 18.016,
+              "sync_api_us": 5.140000000000001
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.8,
+              "gpu_busy_us": 24.5439453125,
+              "gpu_span_us": 82.4638671875,
+              "h2d_calls": 1,
+              "h2d_us": 5.76,
+              "host_copy_us": 0,
+              "host_scope_us": 165.106,
+              "kernels_calls": 1,
+              "kernels_us": 17.984,
+              "sync_api_us": 4.866
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.8,
+              "gpu_busy_us": 24.3193359375,
+              "gpu_span_us": 81.7900390625,
+              "h2d_calls": 1,
+              "h2d_us": 5.76,
+              "host_copy_us": 0,
+              "host_scope_us": 180.62,
+              "kernels_calls": 1,
+              "kernels_us": 17.76,
+              "sync_api_us": 5.011
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.8,
+              "gpu_busy_us": 24.7353515625,
+              "gpu_span_us": 80.095703125,
+              "h2d_calls": 1,
+              "h2d_us": 5.728,
+              "host_copy_us": 0,
+              "host_scope_us": 162.33,
+              "kernels_calls": 1,
+              "kernels_us": 18.208,
+              "sync_api_us": 5.138
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.832,
+              "gpu_busy_us": 24.478515625,
+              "gpu_span_us": 93.1513671875,
+              "h2d_calls": 1,
+              "h2d_us": 5.759,
+              "host_copy_us": 0,
+              "host_scope_us": 188.089,
+              "kernels_calls": 1,
+              "kernels_us": 17.888,
+              "sync_api_us": 5.221
+            }
+          ]
+        },
+        "tensorcore-initial": {
+          "round_seconds": [
+            0.00010832473635673523,
+            0.00010475236922502518,
+            0.00010441206395626069
+          ],
+          "state": {
+            "additional_gpu_peak_bytes": 294912,
+            "fresh_outputs": true,
+            "inputs_preserved": true,
+            "pinned_host_peak_bytes": 0,
+            "two_streams": true,
+            "valid": true
+          },
+          "windows": [
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.8,
+              "gpu_busy_us": 21.759765625,
+              "gpu_span_us": 126.302734375,
+              "h2d_calls": 1,
+              "h2d_us": 5.92,
+              "host_copy_us": 0,
+              "host_scope_us": 638.84,
+              "kernels_calls": 1,
+              "kernels_us": 15.04,
+              "sync_api_us": 10.199
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.8,
+              "gpu_busy_us": 19.1669921875,
+              "gpu_span_us": 73.8544921875,
+              "h2d_calls": 1,
+              "h2d_us": 5.728,
+              "host_copy_us": 0,
+              "host_scope_us": 180.525,
+              "kernels_calls": 1,
+              "kernels_us": 12.64,
+              "sync_api_us": 5.872
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.8,
+              "gpu_busy_us": 19.1669921875,
+              "gpu_span_us": 65.0556640625,
+              "h2d_calls": 1,
+              "h2d_us": 5.76,
+              "host_copy_us": 0,
+              "host_scope_us": 147.557,
+              "kernels_calls": 1,
+              "kernels_us": 12.607,
+              "sync_api_us": 5.284000000000001
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.896,
+              "gpu_busy_us": 19.263671875,
+              "gpu_span_us": 64.3203125,
+              "h2d_calls": 1,
+              "h2d_us": 5.759,
+              "host_copy_us": 0,
+              "host_scope_us": 166.27,
+              "kernels_calls": 1,
+              "kernels_us": 12.608,
+              "sync_api_us": 4.934
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.864,
+              "gpu_busy_us": 19.3916015625,
+              "gpu_span_us": 71.8076171875,
+              "h2d_calls": 1,
+              "h2d_us": 5.888,
+              "host_copy_us": 0,
+              "host_scope_us": 168.119,
+              "kernels_calls": 1,
+              "kernels_us": 12.64,
+              "sync_api_us": 4.954
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.8,
+              "gpu_busy_us": 19.1982421875,
+              "gpu_span_us": 57.5986328125,
+              "h2d_calls": 1,
+              "h2d_us": 5.759,
+              "host_copy_us": 0,
+              "host_scope_us": 135.255,
+              "kernels_calls": 1,
+              "kernels_us": 12.64,
+              "sync_api_us": 4.533
+            },
+            {
+              "d2h_calls": 1,
+              "d2h_us": 0.8,
+              "gpu_busy_us": 19.19921875,
+              "gpu_span_us": 61.18359375,
+              "h2d_calls": 1,
+              "h2d_us": 5.76,
+              "host_copy_us": 0,
+              "host_scope_us": 140.252,
+              "kernels_calls": 1,
+              "kernels_us": 12.64,
+              "sync_api_us": 4.57
+            }
+          ]
+        }
+      },
+      "reference_round_seconds": [
+        0.00016105957329273223,
+        0.00015647485852241517,
+        0.0001587348058819771
+      ],
+      "synthetic_base_seed": 179112000,
+      "workload": {
+        "B": 1,
+        "Cin": 64,
+        "Cout": 8,
+        "H": 32,
+        "W": 64,
+        "kernel": 3
+      }
+    }
+  ],
+  "experiment": "v233 synthetic BF16 3x3 equal pageable boundaries",
+  "gpu": {
+    "capability": [
+      12,
+      0
+    ],
+    "cpu_threads": 64,
+    "cuda_runtime": "12.9",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "torch": "2.8.0a0+5228986c39.nv25.06"
+  },
+  "official_score": false,
+  "structure": {
+    "direct-initial": {
+      "for_sites": 3,
+      "tl_dot_sites": 1
+    },
+    "direct-repair": {
+      "for_sites": 3,
+      "tl_dot_sites": 1
+    },
+    "tensorcore-initial": {
+      "for_sites": 1,
+      "tl_dot_sites": 1
+    }
+  }
+}
