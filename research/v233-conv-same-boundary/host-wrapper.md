@@ -21,3 +21,5 @@ Direct 的 12 处 `.stride()` 全位于 launch 操作数，两个 direct 版本�
 单独核验主机原因时，可以固定同一编译计划、使用实际测得且相同的 stride 数值，比较 stride 查询放在计时区内或外。Qwen 的文字反馈可以要求它在布局合同和实测都允许时简化重复 stride 查询及 launch 实参，检查非连续或其他有效布局的回退路径。CPU 观察者未运行算子，也未生成候选或改变课程提交状态。
 
 分类回执 SHA-256 为 `40c07530b466cf47f464e806420279f2c2cae3aa3633c92a5dbef7c834afea08`。Windows、WSL 的三项合成测试全部通过。
+
+后续单变量实测中，三个 stride 元组替代逐轴 12 次查询。高 Cin 矩形的完整测量赢三轮，64×64 赢两轮，kernel 时长基本不变。 [同算术查询对照](stride-query-ablation.md)
