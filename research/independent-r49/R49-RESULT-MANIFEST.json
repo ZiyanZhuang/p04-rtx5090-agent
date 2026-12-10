@@ -1,0 +1,80 @@
+{
+  "actual_source_pair_sha256": {
+    "A": {
+      "dense.py": "eed4fd61d4846abec35a7a0360f611e83e54ab0bdf0f9d9cca1a6b9a22f6abe3",
+      "submission.py": "a0a24b60e3b7f65d020e20dfb3c5d4e2b7a78e02d88272c9cb438edf9cd08fa3"
+    },
+    "B": {
+      "dense.py": "eed4fd61d4846abec35a7a0360f611e83e54ab0bdf0f9d9cca1a6b9a22f6abe3",
+      "submission.py": "1ffbdfa3ea4015df8fd7d76a879884d56cad0e026c1ec9a2b1388edd96cd3d57"
+    }
+  },
+  "aggregate": {
+    "name": "R49-aggregate.json",
+    "sha256": "38dd4b2693b808b695ce5881c55043dc3bcab920a03053b6a42f68b8388be6d0"
+  },
+  "evidence_sha256": {
+    "plan.local.json": "78aa7a8fe2c934faf32a6fe11323ecaa5a6b25aa05c0fa2f3d1268f2be43d851",
+    "r49-launch.local.json": "f8ed83d4c0ee847b246562d03fdf0abe9b0fbea1509ce01222f8bb197cbe9b5d",
+    "r49-result.local.json": "b1b287bc2baac0c2f3f322d287a2a70ed27d96eaf39bfa92238e4c6c2311f123",
+    "r49.live.local.log": "82aba9dd4bbfb085809cf29daefe84de1379ad00a05fe6a6cd83b52279d95cc6"
+  },
+  "full": {
+    "bytes": 36229,
+    "members": {
+      "PORTABLE.md": "06af756d46cfb095eb4f2929a05d4fda249321875e1431fee3bd36cc9f1ceeed",
+      "R49-aggregate.json": "38dd4b2693b808b695ce5881c55043dc3bcab920a03053b6a42f68b8388be6d0",
+      "RESULTS.md": "27a6c905f91b92714786519046dea454b1a2b961fc150da693f8d3ee26559351",
+      "activities.py": "8a6eaf6646a969ee2b6c5409c7633dc527dcdddb36b4e5aa12131dc3213efebe",
+      "child.py": "ee3ae173a8a650d03f4443c36c69243e023f614dba9c29f4897d2e780a1cba07",
+      "contract.py": "e3d24bb96dc871aef3bda42e30ccdd2974f01edb6b80a829f64442ee67546f1b",
+      "focus_child.py": "e585529fda333c3ad856fb15f6eabaecd33aff910eeb2d3b74a569977acf26d8",
+      "followup_clock.py": "1f2dfbd59ff9eb891dc9d18d28ae77e51d4566480480141b7dfdd8009774ab0f",
+      "overlay.py": "7b0325d8147db96f9fc57c96ceea5af35c9da7cbe05081fffe23ae9753130bfa",
+      "paired.py": "a152031d8568513e846dc3566fe5d4186abd318c2bb766545451a238936120fc",
+      "physical.py": "01c0c8c6f98fde1b09ac78175523f9ba432eb80512838bb857acc3d3921049de",
+      "prepare_payload.py": "31d0f32f0f61f50f139fee0fac83767344c57dea865f81a9beac0e0b92e3e47e",
+      "protocol.py": "32c77c14c47a33dfc90b68a20580d212e2cb3d02697cb77f83936171b9c96b72",
+      "provenance.py": "f11af74018c7f234b77c54c42019834a96039c6db29cfccc7de38567125fc38f",
+      "replay.py": "bab1a6cf210bbce2680dc27b6381199abe1298d5623260953a28e615d03ae748",
+      "test_portable.py": "36b1953cb2083666354eca0457a9d7cecda741772fb4715fece3699380989111",
+      "trace_summary.py": "b9a6a2e89ba41fec100698ae458373c282a7b9f29fd14491b185c68887ec10f5"
+    },
+    "name": "R49-source.zip",
+    "sha256": "ee9419fe6086bf187823c051216d8feabfdd840b39c1188b0d80fef3caf2da80"
+  },
+  "increment": {
+    "bytes": 19932,
+    "members": {
+      "PORTABLE.md": "06af756d46cfb095eb4f2929a05d4fda249321875e1431fee3bd36cc9f1ceeed",
+      "R49-aggregate.json": "38dd4b2693b808b695ce5881c55043dc3bcab920a03053b6a42f68b8388be6d0",
+      "RESULTS.md": "27a6c905f91b92714786519046dea454b1a2b961fc150da693f8d3ee26559351",
+      "child.py": "ee3ae173a8a650d03f4443c36c69243e023f614dba9c29f4897d2e780a1cba07",
+      "contract.py": "e3d24bb96dc871aef3bda42e30ccdd2974f01edb6b80a829f64442ee67546f1b",
+      "overlay.py": "7b0325d8147db96f9fc57c96ceea5af35c9da7cbe05081fffe23ae9753130bfa",
+      "physical.py": "01c0c8c6f98fde1b09ac78175523f9ba432eb80512838bb857acc3d3921049de",
+      "prepare_payload.py": "31d0f32f0f61f50f139fee0fac83767344c57dea865f81a9beac0e0b92e3e47e",
+      "test_portable.py": "36b1953cb2083666354eca0457a9d7cecda741772fb4715fece3699380989111"
+    },
+    "name": "R49-increment.zip",
+    "sha256": "50584cef550f1eab5ba9f1117e66646080dfa0a8bfadaa27b58714be1c24582b"
+  },
+  "observer_runtime_sha256": {
+    "activities.py": "8a6eaf6646a969ee2b6c5409c7633dc527dcdddb36b4e5aa12131dc3213efebe",
+    "binding.py": "07a5035f227a15d04713456da00ad2de77501e9c934151292764aebed02c5cb7",
+    "child.py": "ee3ae173a8a650d03f4443c36c69243e023f614dba9c29f4897d2e780a1cba07",
+    "contract.py": "e3d24bb96dc871aef3bda42e30ccdd2974f01edb6b80a829f64442ee67546f1b",
+    "entry.py": "32b671616aea3825ca0eb66b0a438b3ec1401c6aa5828eb5883ccaef5e3c4a9f",
+    "focus_child.py": "e585529fda333c3ad856fb15f6eabaecd33aff910eeb2d3b74a569977acf26d8",
+    "followup_clock.py": "1f2dfbd59ff9eb891dc9d18d28ae77e51d4566480480141b7dfdd8009774ab0f",
+    "overlay.py": "7b0325d8147db96f9fc57c96ceea5af35c9da7cbe05081fffe23ae9753130bfa",
+    "paired.py": "a152031d8568513e846dc3566fe5d4186abd318c2bb766545451a238936120fc",
+    "physical.py": "01c0c8c6f98fde1b09ac78175523f9ba432eb80512838bb857acc3d3921049de",
+    "protocol.py": "32c77c14c47a33dfc90b68a20580d212e2cb3d02697cb77f83936171b9c96b72",
+    "provenance.py": "f11af74018c7f234b77c54c42019834a96039c6db29cfccc7de38567125fc38f",
+    "replay.py": "bab1a6cf210bbce2680dc27b6381199abe1298d5623260953a28e615d03ae748",
+    "trace_summary.py": "b9a6a2e89ba41fec100698ae458373c282a7b9f29fd14491b185c68887ec10f5",
+    "wire.py": "e121ae8b0086eab785224a9b3e0c75cb80da445b98eed1c48f8f1835f335fec4"
+  },
+  "portable_base_sha256": "8c8e3cc1f56965347817a95bfd3bddd148102638c453674164c878396c363154"
+}
