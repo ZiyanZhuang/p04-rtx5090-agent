@@ -9,6 +9,7 @@ v2.58 在本版四个独立压力块上均分 **99.549**。v2.55 两次现场生
 [卷积 launch 时间线](research/v233-conv-same-boundary/launch-timeline.md) 和 [小 LayerNorm 四线程复测](research/layernorm-v230-v232-controlled/omp4-validation.md) 记录固定搬运边界的阶段测量和热端到端计时。
 
 [Qwen 现场生成的故障定位](research/qwen-field-guide.md) 汇总已复现的错误、同卡证据和提示修订。[早期生成诊断](research/qwen-lessons.md) 记录前三组小算子的调试过程。
+[12 月 10 日 20 小时研究报告](research/2026-12-10-20h-report.md) 汇总完整双卡预演、独立算子配对、部分回执及公开发布。
 [v2.10–v2.11 实测诊断](research/qwen-lessons-v210-v211.md) 提供任务失分拆解、同算术搬运试验与卷积生成约束。
 
 [独立对照 R1](research/independent-r1/report.md) 和 [输入缓冲复用 R2](research/independent-r2/report.md) 提供算子研究源码、逐版本增量及双卡流程中同一 Task 卡上的配对结果。两组公开 GPU 检查均为 9/9。第二版的输入缓冲复用在两项重点小算子上均降低了本次配对加速。
@@ -97,8 +98,8 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 | [v2.63](releases/v2.63/) | 开启定向矩阵现场生成和同次候选配对，[双卡实测](releases/v2.63/gpu-validation.md) |
 | [v2.64](releases/v2.64/) | 明确公开探针的 Python 输出格式，[双卡实测](releases/v2.64/gpu-validation.md) |
 | [v2.65](releases/v2.65/) | 宽归一化专用搬运限制到归一化组件排序，[双卡实测](releases/v2.65/gpu-validation.md) |
-| [v2.66](releases/v2.66/) | 给合格但较慢的矩阵候选选择一个实际用例作单设置修订 |
-| [v2.67](releases/v2.67/) | 已有完整候选时，为首个可选开发验证设置 90 秒预算 |
+| [v2.66](releases/v2.66/) | 给合格但较慢的矩阵候选选择一个实际用例作单设置修订，[部分双卡实测](releases/v2.66/gpu-partial.md) |
+| [v2.67](releases/v2.67/) | 已有完整候选时，为首个可选开发验证设置 90 秒预算，[双卡实测](releases/v2.67/gpu-validation.md) |
 | [v2.68](releases/v2.68/) | 公开探针独立参考计算使用各个操作数的 CPU 副本 |
 | [v2.69](releases/v2.69/) | 窄 3×3 TensorCore 首稿建议空间 tile32 |
 
