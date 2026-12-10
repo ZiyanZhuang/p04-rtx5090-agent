@@ -4,11 +4,15 @@
 
 [`agent/`](agent/) 展示已验证的 **v2.6** 基线源码。[版本归档](#版本归档) 列出后续的发布和实测结果。[阶段测量](measurements.md) 记录 64×64 窄输出卷积、小 LayerNorm 和搬运路径的实测。
 
+截至 v2.45，[v2.33 双卡预演](releases/v2.33/gpu-validation.md) 的完整独立代理均分最高，为 **97.952**。三次公开检查均为 9/9，四轮独立压力均为 24/24，无参考变体外测 8/8、自测 15/15。
+
+[卷积 launch 时间线](research/v233-conv-same-boundary/launch-timeline.md) 和 [小 LayerNorm 四线程复测](research/layernorm-v230-v232-controlled/omp4-validation.md) 记录固定搬运边界的阶段测量和热端到端计时。
+
 [Qwen 算子生成诊断](research/qwen-lessons.md) 记录编译错误、无参考探针、端到端搬运开销，以及同卡对照计划。
 [v2.10–v2.11 实测诊断](research/qwen-lessons-v210-v211.md) 提供任务失分拆解、同算术搬运试验与卷积生成约束。
 
 [独立对照 R1](research/independent-r1/report.md) 和 [输入缓冲复用 R2](research/independent-r2/report.md) 提供算子研究源码、逐版本增量及双卡流程中同一 Task 卡上的配对结果。两组公开 GPU 检查均为 9/9。第二版的输入缓冲复用在两项重点小算子上均降低了本次配对加速。
-[独立算子实验目录](research/) 也收录 R3、R4 的启动器和窄卷积 tile 对照。
+[独立算子实验目录](research/) 汇总各版增量、[R35 归一化内存对照](research/independent-r35/gpu-validation.md) 和 [R36 三臂卷积发射对照](research/independent-r36/gpu-validation.md)。
 
 ## 算子配方
 
@@ -51,5 +55,27 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 | [v2.21](releases/v2.21/) | 窄 3×3 现场生成时明确输入与权重 stride，[双卡结果](releases/v2.21/gpu-validation.md) |
 | [v2.22](releases/v2.22/) | 避免窄 3×3 卷积的逐输入通道串行循环 |
 | [v2.23](releases/v2.23/) | 明确窄 3×3 的短静态循环和动态通道 tile |
+| [v2.24](releases/v2.24/) | 按真实共享内存门槛选择直接 3×3 卷积分块，[双卡记录](releases/v2.24/gpu-validation.md) |
+| [v2.25](releases/v2.25/) | 无参考探针使用具名用例字段并验证形状，[双卡记录](releases/v2.25/gpu-validation.md) |
+| [v2.26](releases/v2.26/) | 定位无参考探针的字段数错误并重测同一候选，[双卡记录](releases/v2.26/gpu-validation.md) |
+| [v2.27](releases/v2.27/) | 窄 1×1 卷积使用合法点积分块及低流水级数，[双卡记录](releases/v2.27/gpu-validation.md) |
+| [v2.28](releases/v2.28/) | 小 LayerNorm 的 pageable 与锁页输出对照，[双卡记录](releases/v2.28/gpu-validation.md) |
+| [v2.29](releases/v2.29/) | 1×1 卷积核对掩码加载签名及索引定义，[双卡记录](releases/v2.29/gpu-validation.md) |
+| [v2.30](releases/v2.30/) | 加入小面积窄 3×3 卷积的开发计时，[双卡记录](releases/v2.30/gpu-validation.md) |
+| [v2.31](releases/v2.31/) | 终选时优先公开性能逐轮过线的合格候选，[双卡记录](releases/v2.31/gpu-validation.md) |
+| [v2.32](releases/v2.32/) | 无参考探针按声明名称调用实际生成接口，[双卡记录](releases/v2.32/gpu-validation.md) |
+| [v2.33](releases/v2.33/) | 直接 3×3 卷积的点积收缩轴与累加器形状，[双卡记录](releases/v2.33/gpu-validation.md) |
+| [v2.34](releases/v2.34/) | 完整备选已验证后使用可选优化软预算，[双卡记录](releases/v2.34/gpu-validation.md) |
+| [v2.35](releases/v2.35/) | 合格慢卷积尝试合并归约轴，[双卡记录](releases/v2.35/gpu-validation.md) |
+| [v2.36](releases/v2.36/) | 编译修订区分点积操作数类型与 FP32 累加器，[双卡记录](releases/v2.36/gpu-validation.md) |
+| [v2.37](releases/v2.37/) | 明确 1×1 卷积的权重及像素广播轴 |
+| [v2.38](releases/v2.38/) | 合格慢 1×1 卷积尝试通道分块归约 |
+| [v2.39](releases/v2.39/) | 给可选第二次通用优化设置验证预算 |
+| [v2.40](releases/v2.40/) | 小 LayerNorm 生成提示说明 Triton 向上取整函数 |
+| [v2.41](releases/v2.41/) | 公开流水线探针明确独立参考的设备放置 |
+| [v2.42](releases/v2.42/) | 公开参考的混设备异常进入下一轮探针修订 |
+| [v2.43](releases/v2.43/) | 3×3 性能修订只保留一种归约方式 |
+| [v2.44](releases/v2.44/) | 直接 3×3 编译修订接收精简的 Triton 底层诊断 |
+| [v2.45](releases/v2.45/) | 直接 3×3 语法修订说明 constexpr 声明位置 |
 
 版本报告区分公开正确性、独立压力代理分、资源检查及无参考变体验证。测试面板与正式评测各有自己的结果。原创源码按 [MIT License](LICENSE) 发布。
