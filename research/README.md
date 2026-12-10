@@ -66,3 +66,11 @@
 [矩阵 K 与 16 MiB 输出分块](matrix-k-output-boundary.md) 对照两个冻结生成产物的冷首调、热端到端与 CUDA 分段，并隔离配对内的矩阵尺寸差异。
 
 [LayerNorm Triton helper 单因素复测](layernorm-triton-api/report.md) 记录实际生成代码的 API 失败及改名后的数值结果。
+
+[三版公开终选回放](final-public-selection-repeat.md) 重放 v2.33、v2.35、v2.38 的原选型并量化最慢轮的选择分歧。
+
+[v2.39 矩阵长尾](../releases/v2.39/matrix-tail.md) 比较四个压力块中候选和参考的各轮端到端时延。
+
+[R37 每块归一化行数](independent-r37/RESULTS-R3.md) 保持原生队列和精度合同，对照每 CTA 四行和八行的完整调用。
+
+[R38 窄卷积归约](independent-r38/report.md) 用相同算术和队列做 BK32 与 BK16 的离线编译及数值对照。

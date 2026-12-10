@@ -1,0 +1,22 @@
+{
+  "files": {
+    "PREFLIGHT.json": "7a69d56c09426974558b9c5967993eb8c386a878ca81fa882cf436ca5710362d",
+    "R37-aggregate.json": "0176a8e4be78cd11b6b5ef3424d76a3135cfb84d449d8b0a7feadde64c932fa3",
+    "RESULTS-R3.md": "3d5d1bffb75a990eef14679f5ce84ce4360c19883de60903caa62de829d72b06",
+    "fallback.py": "25a3ac287967dee654f29c0d8ac12d41f32be9ca2f0645cc2e7b14afc8d9dafb",
+    "r3_worker.py": "9c933303a4d68fb9fd27bd7c3055bcabe50b3d9eccfdb07399f69970cda4fe92",
+    "test_r3.py": "154c711a8d7e85273a788cae37823dd58d9385d35985eee14e7b3881b5435246",
+    "worker.py": "b9812530a161de57c540588eabdfff76c7877cf7ce94576b04b361c3648f2253"
+  },
+  "frozen_preflight_sha256": "7a69d56c09426974558b9c5967993eb8c386a878ca81fa882cf436ca5710362d",
+  "official_score": false,
+  "offline_archive_sha256": "1014b027de222b88f2a6e6fe7a83dd8640b086fe4dc10a055120543d360940bb",
+  "runtime_library_sha256": {
+    "binding": "7f9bf8cff1a395b50e2217cb70e29fa7587c0eebc236412a792506554445cf0f",
+    "queue": "fd2b10e056f6c0ea324d09db41f01b8d5474429240bcc90a8df2b5f18aa90e97"
+  },
+  "scope": "Public-safe aggregate and manifest. The private AFS transport, worker identifiers and raw fixture tensors are excluded.",
+  "sealed_verified_readback_sha256": "1813d6a81746511c6436e1946c9a3ea52fb684b3cdaa1a7af088d90dbb860503",
+  "source_archive_sha256": "b7bd5f1f062cbd3b0d9315657ae8abbb445123c5b3fb39774127bd8665394a17",
+  "study": "R37"
+}

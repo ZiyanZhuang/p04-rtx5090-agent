@@ -4,7 +4,7 @@
 
 [`agent/`](agent/) 展示已验证的 **v2.6** 基线源码。[版本归档](#版本归档) 列出后续的发布和实测结果。[阶段测量](measurements.md) 记录 64×64 窄输出卷积、小 LayerNorm 和搬运路径的实测。
 
-截至 v2.49，[v2.38 双卡预演](releases/v2.38/gpu-validation.md) 的完整独立代理均分最高，为 **98.155**。三次公开检查均为 9/9，其中两次每个公开性能形状都逐轮超过 2×。四轮独立压力均为 24/24，无参考变体外测 8/8、自测 13/13。 新面板上的 [三份冻结产物同卡对照](research/v233-v235-v238-matched-full.md) 显示 v2.38 的任务代理比 v2.35 高 0.014/90。
+截至 v2.50，[v2.38 双卡预演](releases/v2.38/gpu-validation.md) 的完整独立代理均分最高，为 **98.155**。三次公开检查均为 9/9，其中两次每个公开性能形状都逐轮超过 2×。四轮独立压力均为 24/24，无参考变体外测 8/8、自测 13/13。 新面板上的 [三份冻结产物同卡对照](research/v233-v235-v238-matched-full.md) 显示 v2.38 的任务代理比 v2.35 高 0.014/90。
 
 [卷积 launch 时间线](research/v233-conv-same-boundary/launch-timeline.md) 和 [小 LayerNorm 四线程复测](research/layernorm-v230-v232-controlled/omp4-validation.md) 记录固定搬运边界的阶段测量和热端到端计时。
 
@@ -12,7 +12,7 @@
 [v2.10–v2.11 实测诊断](research/qwen-lessons-v210-v211.md) 提供任务失分拆解、同算术搬运试验与卷积生成约束。
 
 [独立对照 R1](research/independent-r1/report.md) 和 [输入缓冲复用 R2](research/independent-r2/report.md) 提供算子研究源码、逐版本增量及双卡流程中同一 Task 卡上的配对结果。两组公开 GPU 检查均为 9/9。第二版的输入缓冲复用在两项重点小算子上均降低了本次配对加速。
-[独立算子实验目录](research/) 汇总各版增量、[R35 归一化内存对照](research/independent-r35/gpu-validation.md) 和 [R36 三臂卷积发射对照](research/independent-r36/gpu-validation.md)。
+[独立算子实验目录](research/) 汇总各版增量。近期有 [R36 三臂卷积对照](research/independent-r36/gpu-validation.md)、[R37 归一化实测](research/independent-r37/RESULTS-R3.md) 和 [R38 窄卷积离线对照](research/independent-r38/report.md)。
 
 ## 算子配方
 
@@ -81,5 +81,6 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 | [v2.47](releases/v2.47/) | 在合格慢 3×3 修订中减少同一次调用的重复 stride 查询 |
 | [v2.48](releases/v2.48/) | 1×1 初稿和修订核对 Triton 发射实参和输出 stride |
 | [v2.49](releases/v2.49/) | 公开探针的意外异常交由原校验器记录 |
+| [v2.50](releases/v2.50/) | 显式记录公开终选的性能余量分歧 |
 
 版本报告区分公开正确性、独立压力代理分、资源检查及无参考变体验证。测试面板与正式评测各有自己的结果。原创源码按 [MIT License](LICENSE) 发布。
