@@ -98,4 +98,4 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 
 [v2.41 与 v2.55 同卡困难集复测](research/v241-v255-matched-dw-dx.md) · [v2.55 同次终选配对](research/v255-finalist-replay/RESULTS.md)
 
-[R42 窄 3×3 设备查询对照](research/independent-r42/report.md)
+[R42 窄 3×3 设备查询对照](research/independent-r42/report.md) · [R44 窄 3×3 输入搬运对照](research/independent-r44/gpu-validation.md)
