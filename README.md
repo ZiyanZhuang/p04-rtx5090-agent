@@ -88,9 +88,12 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 | [v2.54](releases/v2.54/) | 私有保留同一轮的两份真实终选候选供复验 |
 | [v2.55](releases/v2.55/) | 公开探针按题面合法维度构造尾部用例，[双卡完整验证](releases/v2.55/gpu-validation.md) · [同次终选证据](releases/v2.55/probe-and-finalists.md) |
 | [v2.56](releases/v2.56/) | 在研究回执中记录算子族选型前两名与比较依据 |
+| [v2.57](releases/v2.57/) | 根据实测为现场生成的宽 LayerNorm 配对直传与锁页输入 |
 
 版本报告区分公开正确性、独立压力代理分、资源检查及无参考变体验证。测试面板与正式评测各有自己的结果。原创源码按 [MIT License](LICENSE) 发布。
 
 [距离 99 分的实测分解](research/proxy-score-headroom.md) · [现场写算子的故障定位](research/qwen-field-guide.md)
 
 [R41 宽 LayerNorm 同卡结果](research/independent-r41/R6-RESULTS.md) · [v2.44 同源委托对照](research/v244-norm-forwarding/report.md)
+
+[v2.41 与 v2.55 同卡困难集复测](research/v241-v255-matched-dw-dx.md)
