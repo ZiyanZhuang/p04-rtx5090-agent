@@ -89,6 +89,7 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 | [v2.55](releases/v2.55/) | 公开探针按题面合法维度构造尾部用例，[双卡完整验证](releases/v2.55/gpu-validation.md) · [换种子复验](releases/v2.55/independent-repeat.md) · [同次终选证据](releases/v2.55/probe-and-finalists.md) |
 | [v2.56](releases/v2.56/) | 在研究回执中记录算子族选型前两名与比较依据 |
 | [v2.57](releases/v2.57/) | 根据实测为现场生成的宽 LayerNorm 配对直传与锁页输入 |
+| [v2.58](releases/v2.58/) | 第二次整流水线优化明确窄 3×3 的实际单核分派 |
 
 版本报告区分公开正确性、独立压力代理分、资源检查及无参考变体验证。测试面板与正式评测各有自己的结果。原创源码按 [MIT License](LICENSE) 发布。
 
@@ -97,5 +98,7 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 [R41 宽 LayerNorm 同卡结果](research/independent-r41/R6-RESULTS.md) · [v2.44 同源委托对照](research/v244-norm-forwarding/report.md)
 
 [v2.41 与 v2.55 同卡困难集复测](research/v241-v255-matched-dw-dx.md) · [v2.55 同次终选配对](research/v255-finalist-replay/RESULTS.md)
+
+[v2.55 参考与候选的线程和 CUDA 分段诊断](research/v255-finalist-focus/report.md)
 
 [R42 窄 3×3 设备查询对照](research/independent-r42/report.md) · [R44 窄 3×3 输入搬运对照](research/independent-r44/gpu-validation.md)
