@@ -1,0 +1,297 @@
+{
+  "cross_job_pooling": false,
+  "matched_jobs": {
+    "R47": {
+      "arms": {
+        "v255": {
+          "mean_task_points": 88.51806066253044,
+          "task_points_by_block": [
+            88.77256162770712,
+            87.74290077208586,
+            89.01109370379714,
+            88.54568654653167
+          ]
+        },
+        "v258": {
+          "mean_task_points": 88.46431668434559,
+          "task_points_by_block": [
+            88.95791405520657,
+            87.8140803622569,
+            88.57749796590494,
+            88.50777435401392
+          ]
+        }
+      },
+      "best_whole_arm": "v255",
+      "blocks": 4,
+      "diagnostics": {
+        "best_whole": {
+          "gain_vs_best_whole": 0.0,
+          "historical_agent_only": {
+            "additional_task_points_to_99": 0.7433162990256079,
+            "bonus": 9.738623038443944,
+            "needed_task_points_exclusive": 89.26137696155605,
+            "seconds": 752.7656492814422,
+            "strictly_over_99": false,
+            "total_proxy": 98.25668370097439
+          },
+          "historical_agent_plus_this_replay": {
+            "additional_task_points_to_99": 0.7734274839837241,
+            "bonus": 9.708511853485835,
+            "needed_task_points_exclusive": 89.29148814651417,
+            "seconds": 839.4858619607985,
+            "strictly_over_99": false,
+            "total_proxy": 98.22657251601628
+          },
+          "mean_task_points": 88.51806066253044,
+          "perfect_time_proxy": 98.51806066253044,
+          "strict_time_budget_for_over_99_seconds": null,
+          "task_points_by_block": [
+            88.77256162770712,
+            87.74290077208586,
+            89.01109370379714,
+            88.54568654653167
+          ]
+        },
+        "cell_upper_bound": {
+          "gain_vs_best_whole": 0.3471997613326323,
+          "historical_agent_only": {
+            "additional_task_points_to_99": 0.3961165376929756,
+            "bonus": 9.738623038443944,
+            "needed_task_points_exclusive": 89.26137696155605,
+            "seconds": 752.7656492814422,
+            "strictly_over_99": false,
+            "total_proxy": 98.60388346230702
+          },
+          "historical_agent_plus_this_replay": {
+            "additional_task_points_to_99": 0.42622772265109177,
+            "bonus": 9.708511853485835,
+            "needed_task_points_exclusive": 89.29148814651417,
+            "seconds": 839.4858619607985,
+            "strictly_over_99": false,
+            "total_proxy": 98.57377227734891
+          },
+          "mean_task_points": 88.86526042386308,
+          "perfect_time_proxy": 98.86526042386308,
+          "strict_time_budget_for_over_99_seconds": null,
+          "task_points_by_block": [
+            89.1875876697222,
+            88.1830736118504,
+            89.28731359046097,
+            88.8030668234187
+          ]
+        },
+        "fixed_by_family": {
+          "gain_vs_best_whole": 0.24380457319921334,
+          "historical_agent_only": {
+            "additional_task_points_to_99": 0.4995117258263946,
+            "bonus": 9.738623038443944,
+            "needed_task_points_exclusive": 89.26137696155605,
+            "seconds": 752.7656492814422,
+            "strictly_over_99": false,
+            "total_proxy": 98.5004882741736
+          },
+          "historical_agent_plus_this_replay": {
+            "additional_task_points_to_99": 0.5296229107845107,
+            "bonus": 9.708511853485835,
+            "needed_task_points_exclusive": 89.29148814651417,
+            "seconds": 839.4858619607985,
+            "strictly_over_99": false,
+            "total_proxy": 98.47037708921549
+          },
+          "mean_task_points": 88.76186523572966,
+          "perfect_time_proxy": 98.76186523572966,
+          "strict_time_budget_for_over_99_seconds": null,
+          "task_points_by_block": [
+            89.1875876697222,
+            88.1830736118504,
+            88.9453999325388,
+            88.73139972880719
+          ]
+        }
+      },
+      "family_performance_points_by_arm": {
+        "conv": {
+          "v255": 16.021605681372893,
+          "v258": 16.221764736933295
+        },
+        "matrix": {
+          "v255": 16.47617758315925,
+          "v258": 16.17862903177518
+        },
+        "norm": {
+          "v255": 16.020277397998306,
+          "v258": 16.06392291563711
+        }
+      },
+      "fixed_family_arm": {
+        "conv": "v258",
+        "matrix": "v255",
+        "norm": "v258"
+      },
+      "historical_agent_seconds_by_arm": {
+        "v255": 752.7656492814422,
+        "v258": 775.4289189097472
+      },
+      "job": "R47",
+      "measured_replay_seconds": 86.72021267935634,
+      "public_correctness": 9,
+      "scored_counts_each_block": {
+        "local_correct": 24,
+        "local_perf": 18,
+        "public_correct": 9,
+        "public_perf": 3
+      },
+      "state_checks_per_arm": 6,
+      "verified_receipt_sha256": "6cf7a17c82eb475b4090caffb98d31c7c5fc2a5b4be47a5e65560693d0809d3e"
+    },
+    "R56": {
+      "arms": {
+        "v241": {
+          "mean_task_points": 89.02936111640338,
+          "task_points_by_block": [
+            89.28428633060315,
+            88.8989850955271,
+            89.10410676891475,
+            88.83006627056852
+          ]
+        },
+        "v255": {
+          "mean_task_points": 88.82390014775973,
+          "task_points_by_block": [
+            88.80032247351757,
+            88.52046750229931,
+            89.18494432758756,
+            88.78986628763448
+          ]
+        }
+      },
+      "best_whole_arm": "v241",
+      "blocks": 4,
+      "diagnostics": {
+        "best_whole": {
+          "gain_vs_best_whole": 0.0,
+          "historical_agent_only": {
+            "additional_task_points_to_99": 0.23278123426744912,
+            "bonus": 9.73785764932917,
+            "needed_task_points_exclusive": 89.26214235067083,
+            "seconds": 754.9699699319899,
+            "strictly_over_99": false,
+            "total_proxy": 98.76721876573255
+          },
+          "historical_agent_plus_this_replay": {
+            "additional_task_points_to_99": 0.2624605202519916,
+            "bonus": 9.708178363344631,
+            "needed_task_points_exclusive": 89.29182163665537,
+            "seconds": 840.4463135674596,
+            "strictly_over_99": false,
+            "total_proxy": 98.73753947974801
+          },
+          "mean_task_points": 89.02936111640338,
+          "perfect_time_proxy": 99.02936111640338,
+          "strict_time_budget_for_over_99_seconds": 84.56001524173189,
+          "task_points_by_block": [
+            89.28428633060315,
+            88.8989850955271,
+            89.10410676891475,
+            88.83006627056852
+          ]
+        },
+        "cell_upper_bound": {
+          "gain_vs_best_whole": 0.0796327092147493,
+          "historical_agent_only": {
+            "additional_task_points_to_99": 0.1523831359379244,
+            "bonus": 9.738623038443944,
+            "needed_task_points_exclusive": 89.26137696155605,
+            "seconds": 752.7656492814422,
+            "strictly_over_99": false,
+            "total_proxy": 98.84761686406208
+          },
+          "historical_agent_plus_this_replay": {
+            "additional_task_points_to_99": 0.1820624219224669,
+            "bonus": 9.708943752459406,
+            "needed_task_points_exclusive": 89.2910562475406,
+            "seconds": 838.2419929169118,
+            "strictly_over_99": false,
+            "total_proxy": 98.81793757807753
+          },
+          "mean_task_points": 89.10899382561813,
+          "perfect_time_proxy": 99.10899382561813,
+          "strict_time_budget_for_over_99_seconds": 313.90221778020987,
+          "task_points_by_block": [
+            89.34577850066549,
+            88.91711231910304,
+            89.25720170478903,
+            88.91588277791494
+          ]
+        },
+        "fixed_by_family": {
+          "gain_vs_best_whole": 0.045468610662936726,
+          "historical_agent_only": {
+            "additional_task_points_to_99": 0.18654723448973698,
+            "bonus": 9.738623038443944,
+            "needed_task_points_exclusive": 89.26137696155605,
+            "seconds": 752.7656492814422,
+            "strictly_over_99": false,
+            "total_proxy": 98.81345276551026
+          },
+          "historical_agent_plus_this_replay": {
+            "additional_task_points_to_99": 0.21622652047427948,
+            "bonus": 9.708943752459406,
+            "needed_task_points_exclusive": 89.2910562475406,
+            "seconds": 838.2419929169118,
+            "strictly_over_99": false,
+            "total_proxy": 98.78377347952572
+          },
+          "mean_task_points": 89.07482972706632,
+          "perfect_time_proxy": 99.07482972706632,
+          "strict_time_budget_for_over_99_seconds": 215.50961395098966,
+          "task_points_by_block": [
+            89.34577850066549,
+            88.91711231910304,
+            89.14645976206091,
+            88.8899683264358
+          ]
+        }
+      },
+      "family_performance_points_by_arm": {
+        "conv": {
+          "v241": 16.146632053611892,
+          "v255": 15.974334403513534
+        },
+        "matrix": {
+          "v241": 16.62119805600373,
+          "v255": 16.666666666666668
+        },
+        "norm": {
+          "v241": 16.261531006787756,
+          "v255": 16.182899077579528
+        }
+      },
+      "fixed_family_arm": {
+        "conv": "v241",
+        "matrix": "v255",
+        "norm": "v241"
+      },
+      "historical_agent_seconds_by_arm": {
+        "v241": 754.9699699319899,
+        "v255": 752.7656492814422
+      },
+      "job": "R56",
+      "measured_replay_seconds": 85.47634363546968,
+      "public_correctness": 9,
+      "scored_counts_each_block": {
+        "local_correct": 24,
+        "local_perf": 18,
+        "public_correct": 9,
+        "public_perf": 3
+      },
+      "state_checks_per_arm": 6,
+      "verified_receipt_sha256": "edd155a1c50862551213faa66c785129cbaf48907ad07771b46d5ee41bddbb3e"
+    }
+  },
+  "official_score": false,
+  "proxy_gate": "strictly_over_99",
+  "scale": 90,
+  "study": "post-hoc diagnostic headroom only"
+}
