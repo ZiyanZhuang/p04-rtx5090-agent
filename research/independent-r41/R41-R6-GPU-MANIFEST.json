@@ -1,0 +1,66 @@
+{
+  "accepted_public_helper_sha256": {
+    "paired.py": "a152031d8568513e846dc3566fe5d4186abd318c2bb766545451a238936120fc",
+    "public/cases.json": "0c5382046b2d4eb9b0c8739bd22715c05e9d1b0d1b97469e568b28cdb3bf315d",
+    "public/check.py": "f69f9feba1cd7ae343b328dd51818b330df9c4f0745b2b7d9f98c07669ddde44",
+    "public/reference.py": "605f7461892d3b67081f91685ae2fd48095f61b33a23ca5bbcfc6676f7f28b4e",
+    "stages.py": "649637769552c8d5e2fb5d6531b4c299c404fcc52753b4d15eba8cf68a0b2b71"
+  },
+  "accepted_source_sha256": {
+    "independent-r41/gpu-study/r41_trace.py": "bfe48458f53351aa538fcdd740498f00e6a2f03050c705762d7df4c9ebfa8830",
+    "independent-r41/gpu-study/wire.py": "e121ae8b0086eab785224a9b3e0c75cb80da445b98eed1c48f8f1835f335fec4",
+    "independent-r41/gpu-study/worker.py": "33a72083a88272d35412aed055cd748811d98248ae6c0c4e40eb2f1be3619f32",
+    "independent-r41/wide_h2d.py": "c09335aaaee40ba56ad793ac50b1aa1b976dd75bb553c81c123ba77cb704847b",
+    "independent/submission.py": "efaf246f58e1e6863aeff48ae637d98411b10c6fce4897409f596b87f8923fcf"
+  },
+  "config_sha256": "8b21f316434f4bd9962458b999be51e616a5621027af9041c5799742324fe9e3",
+  "files": {
+    "R41-R6-MANIFEST.json": {
+      "bytes": 814,
+      "sha256": "be2412f13a367244f4249c17123429736f5eee3cc72c52ff0475209b3644e765"
+    },
+    "R41-R6-aggregate.json": {
+      "bytes": 172000,
+      "sha256": "34a520ec192485627bc79261634f4c34b44baf5f4b98aac0b005f60521de6c80"
+    },
+    "R41-r6-counter-increment.zip": {
+      "bytes": 12364,
+      "sha256": "677620e5709a67bd9939b4b6ad011a4ca9169bee8f145d0ca86b6feecd764b3a"
+    },
+    "R41-task-source-r6.zip": {
+      "bytes": 52658,
+      "sha256": "635f1197f20378bb5b170dd6661f50918ffac6f91f435a35d4326fa0e2e870ff"
+    },
+    "R6-COUNTER-INDEPENDENCE.md": {
+      "bytes": 2197,
+      "sha256": "5512cb0186caab48ac56139d7c4cee472cd28d97f621f38983b67a460c3b4105"
+    },
+    "R6-RESULTS.md": {
+      "bytes": 5507,
+      "sha256": "8f8ed92e50a39fbc9b541274630010aa89bea93b5a903ec52424ad596f4b22e5"
+    }
+  },
+  "matched_cubin_per_shape": {
+    "d1024-control": "cb4c180e2c4d7c558cfca36bcc13c91a9384b64bc442901d92bb0ffac9bc3d4c",
+    "d512-boundary": "93609d56e8de041e7dc24a38a5b905a98b7f9e53d6cd9211fd46433611c177f1",
+    "d512-second-extent": "4176e5edbcce34af4cefa34821eb553c26f82965c725b0811ca3e152f13aebf2"
+  },
+  "official_submission": false,
+  "physical_windows": {
+    "A": 21,
+    "A0": 21,
+    "B": 21
+  },
+  "plan_sha256": "1d2f5e61d8d5b74bd7de62350f35ee16e89d2cf503f335c00991500e53d36d11",
+  "raw_readback_sha256": "8cdb0bc13a05c8da7c97d0e27b306b17809cc553d62721102108c09cad15c335",
+  "runtime": {
+    "device": "NVIDIA GeForce RTX 5090",
+    "threads": 4,
+    "torch": "2.8.0a0+5228986c39.nv25.06",
+    "triton": "3.3.0"
+  },
+  "schema_version": 1,
+  "scope": "independent single-card evaluator-only operator study",
+  "validated_report_sha256": "c4215413332a6396c741209d18a7722f607b4f6db9489abaf13aeb8c1e4678c1",
+  "verification": "Recomputed result gate from captured stdout packet and confirmed local terminal-binding receipt."
+}

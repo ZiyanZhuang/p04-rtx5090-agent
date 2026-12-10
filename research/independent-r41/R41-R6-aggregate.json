@@ -1,0 +1,5335 @@
+{
+  "arms": {
+    "A": "controlled pageable ingress",
+    "A0": "frozen R1 normal host-to-host path",
+    "B": "controlled per-call pinned host ingress"
+  },
+  "cases": [
+    {
+      "B_margin_above_half_reference_us": [
+        26.298686861991882,
+        15.970319509506226,
+        29.534846544265736
+      ],
+      "B_minus_control_wall_us": {
+        "A": [
+          -38.438290357589736,
+          -39.674341678619385,
+          -31.732022762298584
+        ],
+        "A0": [
+          -39.89636898040771,
+          -34.63253378868102,
+          -33.47545862197876
+        ]
+      },
+      "case": {
+        "calls": 2,
+        "id": "d512-boundary",
+        "split": "r41-local-research",
+        "workload": {
+          "D": 512,
+          "M": 1027,
+          "family": "norm"
+        }
+      },
+      "cgroup_cpu_block_delta": {
+        "A": [
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 11959
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 11938
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 7976
+          }
+        ],
+        "A0": [
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 11940
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 7920
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 7974
+          }
+        ],
+        "B": [
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 7962
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 11832
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 4002
+          }
+        ],
+        "reference": [
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 11944
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 11979
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 11960
+          }
+        ]
+      },
+      "paired_reference_speedup": {
+        "A": [
+          1.3920246021222478,
+          1.467947553456364,
+          1.4172209367015944
+        ],
+        "A0": [
+          1.382558567824703,
+          1.5042047478611265,
+          1.405566118301979
+        ],
+        "B": [
+          1.6986184991333602,
+          1.8115546412417085,
+          1.6691247970686065
+        ]
+      },
+      "profiles": {
+        "A": {
+          "medians_us": {
+            "d2h_dma_us": 19.264,
+            "d2h_host_api_us": 74.51,
+            "h2d_dma_us": 20.96,
+            "h2d_host_api_us": 84.42,
+            "kernel_us": 2.112,
+            "stage_cpu_us": 0,
+            "stream_sync_us": 1.729
+          },
+          "pinned_after": {
+            "allocated_bytes.allocated": 293601322,
+            "allocated_bytes.current": 293601377,
+            "allocated_bytes.freed": -55,
+            "allocated_bytes.peak": 293601378,
+            "allocation.allocated": 140,
+            "allocation.current": 1,
+            "allocation.freed": 139,
+            "allocation.peak": 2,
+            "num_host_alloc": 5,
+            "num_host_free": 0,
+            "reserved_bytes.allocated": 31457281,
+            "reserved_bytes.current": 31457281,
+            "reserved_bytes.freed": 0,
+            "reserved_bytes.peak": 31457281,
+            "segment.allocated": 5,
+            "segment.current": 5,
+            "segment.freed": 0,
+            "segment.peak": 5
+          },
+          "samples": [
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1051648,
+                "correlation": 413,
+                "dma_us": 19.392,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 78.979,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                257,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1051648,
+                "correlation": 394,
+                "dma_us": 21.024,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 88.802,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.528,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 2.282,
+              "window": 0
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1051648,
+                "correlation": 455,
+                "dma_us": 19.264,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 75.915,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                257,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1051648,
+                "correlation": 436,
+                "dma_us": 20.864,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 85.268,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.144,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 2.042,
+              "window": 1
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1051648,
+                "correlation": 497,
+                "dma_us": 19.264,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 74.285,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                257,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1051648,
+                "correlation": 478,
+                "dma_us": 21.024,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 84.655,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.111,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.84,
+              "window": 2
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1051648,
+                "correlation": 539,
+                "dma_us": 19.361,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 74.352,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                257,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1051648,
+                "correlation": 520,
+                "dma_us": 20.928,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 83.292,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.111,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.526,
+              "window": 3
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1051648,
+                "correlation": 581,
+                "dma_us": 19.008,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 73.924,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                257,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1051648,
+                "correlation": 562,
+                "dma_us": 20.992,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 84.42,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.111,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.576,
+              "window": 4
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1051648,
+                "correlation": 623,
+                "dma_us": 19.232,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 75.258,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                257,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1051648,
+                "correlation": 604,
+                "dma_us": 20.96,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 75.738,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.112,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.729,
+              "window": 5
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1051648,
+                "correlation": 665,
+                "dma_us": 19.073,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 74.51,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                257,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1051648,
+                "correlation": 646,
+                "dma_us": 20.96,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 62.861,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.113,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.46,
+              "window": 6
+            }
+          ],
+          "trace_sha256": "4452920789303038b905f4730eb3da6d5a4ba4d6918e37b6ce9222ce9568c890"
+        },
+        "A0": {
+          "medians_us": {
+            "d2h_dma_us": 19.232,
+            "d2h_host_api_us": 74.096,
+            "h2d_dma_us": 20.992,
+            "h2d_host_api_us": 90.214,
+            "kernel_us": 2.112,
+            "stage_cpu_us": 0,
+            "stream_sync_us": 1.757
+          },
+          "pinned_after": {
+            "allocated_bytes.allocated": 293601322,
+            "allocated_bytes.current": 293601377,
+            "allocated_bytes.freed": -55,
+            "allocated_bytes.peak": 293601378,
+            "allocation.allocated": 140,
+            "allocation.current": 1,
+            "allocation.freed": 139,
+            "allocation.peak": 2,
+            "num_host_alloc": 5,
+            "num_host_free": 0,
+            "reserved_bytes.allocated": 31457281,
+            "reserved_bytes.current": 31457281,
+            "reserved_bytes.freed": 0,
+            "reserved_bytes.peak": 31457281,
+            "segment.allocated": 5,
+            "segment.current": 5,
+            "segment.freed": 0,
+            "segment.peak": 5
+          },
+          "samples": [
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1051648,
+                "correlation": 29,
+                "dma_us": 19.456,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 78.902,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                257,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1051648,
+                "correlation": 10,
+                "dma_us": 20.96,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 113.088,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.528,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 2.986,
+              "window": 0
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1051648,
+                "correlation": 65,
+                "dma_us": 18.976,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 76.039,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                257,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1051648,
+                "correlation": 46,
+                "dma_us": 21.024,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 92.608,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.112,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 2.324,
+              "window": 1
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1051648,
+                "correlation": 101,
+                "dma_us": 19.265,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 74.01,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                257,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1051648,
+                "correlation": 82,
+                "dma_us": 20.992,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 99.815,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.112,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.895,
+              "window": 2
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1051648,
+                "correlation": 137,
+                "dma_us": 19.009,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 73.925,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                257,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1051648,
+                "correlation": 118,
+                "dma_us": 20.896,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 90.214,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.08,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.757,
+              "window": 3
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1051648,
+                "correlation": 173,
+                "dma_us": 19.36,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 73.168,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                257,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1051648,
+                "correlation": 154,
+                "dma_us": 20.993,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 89.683,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.112,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.703,
+              "window": 4
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1051648,
+                "correlation": 209,
+                "dma_us": 19.2,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 74.096,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                257,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1051648,
+                "correlation": 190,
+                "dma_us": 20.992,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 77.597,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.143,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.638,
+              "window": 5
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1051648,
+                "correlation": 245,
+                "dma_us": 19.232,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 74.865,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                257,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1051648,
+                "correlation": 226,
+                "dma_us": 20.992,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 66.719,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.112,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.392,
+              "window": 6
+            }
+          ],
+          "trace_sha256": "4503a69422442128cf9d0d3658b269c998a6d8de2a3f850b94a77088bdc7e2a4"
+        },
+        "B": {
+          "medians_us": {
+            "d2h_dma_us": 20.672,
+            "d2h_host_api_us": 75.443,
+            "h2d_dma_us": 33.728,
+            "h2d_host_api_us": 5.015,
+            "kernel_us": 2.112,
+            "stage_cpu_us": 19.971,
+            "stream_sync_us": 1.531
+          },
+          "pinned_after": {
+            "allocated_bytes.allocated": 316669994,
+            "allocated_bytes.current": 316670060,
+            "allocated_bytes.freed": -66,
+            "allocated_bytes.peak": 316670060,
+            "allocation.allocated": 151,
+            "allocation.current": 1,
+            "allocation.freed": 150,
+            "allocation.peak": 3,
+            "num_host_alloc": 5,
+            "num_host_free": 0,
+            "reserved_bytes.allocated": 31457281,
+            "reserved_bytes.current": 31457281,
+            "reserved_bytes.freed": 0,
+            "reserved_bytes.peak": 31457281,
+            "segment.allocated": 5,
+            "segment.current": 5,
+            "segment.freed": 0,
+            "segment.peak": 5
+          },
+          "samples": [
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1051648,
+                "correlation": 848,
+                "dma_us": 19.265,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 75.887,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                257,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1051648,
+                "correlation": 829,
+                "dma_us": 35.233,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 12.241,
+                "host_kind": "pinned"
+              },
+              "kernel_us": 2.144,
+              "stage_cpu_us": 57.767,
+              "stream_sync_us": 2.385,
+              "window": 0
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1051648,
+                "correlation": 895,
+                "dma_us": 19.712,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 75.365,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                257,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1051648,
+                "correlation": 876,
+                "dma_us": 33.664,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 12.625,
+                "host_kind": "pinned"
+              },
+              "kernel_us": 2.111,
+              "stage_cpu_us": 19.954,
+              "stream_sync_us": 1.938,
+              "window": 1
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1051648,
+                "correlation": 942,
+                "dma_us": 20.704,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 75.113,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                257,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1051648,
+                "correlation": 923,
+                "dma_us": 33.568,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 4.886,
+                "host_kind": "pinned"
+              },
+              "kernel_us": 2.08,
+              "stage_cpu_us": 20.61,
+              "stream_sync_us": 1.572,
+              "window": 2
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1051648,
+                "correlation": 989,
+                "dma_us": 20.672,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 75.746,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                257,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1051648,
+                "correlation": 970,
+                "dma_us": 33.248,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 5.003,
+                "host_kind": "pinned"
+              },
+              "kernel_us": 2.08,
+              "stage_cpu_us": 19.971,
+              "stream_sync_us": 1.531,
+              "window": 3
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1051648,
+                "correlation": 1036,
+                "dma_us": 20.48,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 74.663,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                257,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1051648,
+                "correlation": 1017,
+                "dma_us": 34.593,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 5.015,
+                "host_kind": "pinned"
+              },
+              "kernel_us": 2.112,
+              "stage_cpu_us": 21.489,
+              "stream_sync_us": 1.453,
+              "window": 4
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1051648,
+                "correlation": 1083,
+                "dma_us": 20.865,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 75.619,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                257,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1051648,
+                "correlation": 1064,
+                "dma_us": 33.728,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 5.019,
+                "host_kind": "pinned"
+              },
+              "kernel_us": 2.143,
+              "stage_cpu_us": 19.627,
+              "stream_sync_us": 1.336,
+              "window": 5
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1051648,
+                "correlation": 1130,
+                "dma_us": 21.28,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 75.443,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                257,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1051648,
+                "correlation": 1111,
+                "dma_us": 34.913,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 4.532,
+                "host_kind": "pinned"
+              },
+              "kernel_us": 2.144,
+              "stage_cpu_us": 18.868,
+              "stream_sync_us": 1.44,
+              "window": 6
+            }
+          ],
+          "trace_sha256": "f03638c7fe6da51dd60925ec1df47bb148c9f8661688dc974e62bb294a409087"
+        }
+      },
+      "round_seconds": {
+        "A": [
+          0.0002129592001438141,
+          0.00020916983485221862,
+          0.0002102576196193695
+        ],
+        "A0": [
+          0.00021441727876663207,
+          0.00020412802696228026,
+          0.00021200105547904968
+        ],
+        "B": [
+          0.00017452090978622436,
+          0.00016949549317359924,
+          0.00017852559685707092
+        ],
+        "reference": [
+          0.00029644444584846495,
+          0.000307050347328186,
+          0.00029798150062561036
+        ]
+      },
+      "state": [
+        {
+          "arms": {
+            "A": {
+              "checks": {
+                "cpu_bf16": true,
+                "earlier_output_kept": true,
+                "input_not_modified": true,
+                "output_independent_of_input": true,
+                "parameters_not_modified": true,
+                "public_numeric": true
+              },
+              "launch": {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "constants": [
+                  1027,
+                  512,
+                  4,
+                  512
+                ],
+                "cubin_sha256": "93609d56e8de041e7dc24a38a5b905a98b7f9e53d6cd9211fd46433611c177f1",
+                "dynamic_shared_bytes": 1024,
+                "grid": [
+                  257,
+                  1,
+                  1
+                ],
+                "ptx_sha256": "e86b4b1ab6736ed1efc0b1ea97f695fb390178bf393faad2341c623d2fb08a55",
+                "regs_per_thread": 55,
+                "spills": 0,
+                "warps": 4
+              },
+              "peak_gpu_delta_bytes": 2103296,
+              "pinned_allocator": {
+                "active_bucket_peak_delta_bytes": 0,
+                "after": {
+                  "allocated_bytes.allocated": 25165826,
+                  "allocated_bytes.current": 25165826,
+                  "allocated_bytes.freed": 0,
+                  "allocated_bytes.peak": 25165826,
+                  "allocation.allocated": 4,
+                  "allocation.current": 0,
+                  "allocation.freed": 4,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 3,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 25165825,
+                  "reserved_bytes.current": 25165825,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 25165825,
+                  "segment.allocated": 3,
+                  "segment.current": 3,
+                  "segment.freed": 0,
+                  "segment.peak": 3
+                },
+                "before": {
+                  "allocated_bytes.allocated": 25165826,
+                  "allocated_bytes.current": 25165826,
+                  "allocated_bytes.freed": 0,
+                  "allocated_bytes.peak": 25165826,
+                  "allocation.allocated": 4,
+                  "allocation.current": 0,
+                  "allocation.freed": 4,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 3,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 25165825,
+                  "reserved_bytes.current": 25165825,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 25165825,
+                  "segment.allocated": 3,
+                  "segment.current": 3,
+                  "segment.freed": 0,
+                  "segment.peak": 3
+                },
+                "lease_request_count": 0,
+                "lease_request_rounded_bytes": 0,
+                "new_host_segment_bytes": 0,
+                "new_host_segment_count": 0,
+                "reserved_minus_active_current_bytes": {
+                  "after": -1,
+                  "before": -1
+                }
+              },
+              "post_verify_pinned": {
+                "allocated_bytes.allocated": 25165828,
+                "allocated_bytes.current": 25165826,
+                "allocated_bytes.freed": 2,
+                "allocated_bytes.peak": 25165827,
+                "allocation.allocated": 6,
+                "allocation.current": 0,
+                "allocation.freed": 6,
+                "allocation.peak": 1,
+                "num_host_alloc": 3,
+                "num_host_free": 0,
+                "reserved_bytes.allocated": 25165825,
+                "reserved_bytes.current": 25165825,
+                "reserved_bytes.freed": 0,
+                "reserved_bytes.peak": 25165825,
+                "segment.allocated": 3,
+                "segment.current": 3,
+                "segment.freed": 0,
+                "segment.peak": 3
+              },
+              "post_verify_pinned_activity": {
+                "lease_request_count": 2,
+                "lease_request_rounded_bytes": 2,
+                "new_host_segment_count": 0,
+                "one_byte_per_lease": true
+              }
+            },
+            "A0": {
+              "checks": {
+                "cpu_bf16": true,
+                "earlier_output_kept": true,
+                "input_not_modified": true,
+                "output_independent_of_input": true,
+                "parameters_not_modified": true,
+                "public_numeric": true
+              },
+              "launch": {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "constants": [
+                  1027,
+                  512,
+                  4,
+                  512
+                ],
+                "cubin_sha256": "93609d56e8de041e7dc24a38a5b905a98b7f9e53d6cd9211fd46433611c177f1",
+                "dynamic_shared_bytes": 1024,
+                "grid": [
+                  257,
+                  1,
+                  1
+                ],
+                "ptx_sha256": "e86b4b1ab6736ed1efc0b1ea97f695fb390178bf393faad2341c623d2fb08a55",
+                "regs_per_thread": 55,
+                "spills": 0,
+                "warps": 4
+              },
+              "peak_gpu_delta_bytes": 2103296,
+              "pinned_allocator": {
+                "active_bucket_peak_delta_bytes": 0,
+                "after": {
+                  "allocated_bytes.allocated": 25165824,
+                  "allocated_bytes.current": 25165825,
+                  "allocated_bytes.freed": -1,
+                  "allocated_bytes.peak": 25165825,
+                  "allocation.allocated": 2,
+                  "allocation.current": 1,
+                  "allocation.freed": 1,
+                  "allocation.peak": 1,
+                  "num_host_alloc": 2,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 25165824,
+                  "reserved_bytes.current": 25165824,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 25165824,
+                  "segment.allocated": 2,
+                  "segment.current": 2,
+                  "segment.freed": 0,
+                  "segment.peak": 2
+                },
+                "before": {
+                  "allocated_bytes.allocated": 25165824,
+                  "allocated_bytes.current": 25165825,
+                  "allocated_bytes.freed": -1,
+                  "allocated_bytes.peak": 25165825,
+                  "allocation.allocated": 2,
+                  "allocation.current": 1,
+                  "allocation.freed": 1,
+                  "allocation.peak": 1,
+                  "num_host_alloc": 2,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 25165824,
+                  "reserved_bytes.current": 25165824,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 25165824,
+                  "segment.allocated": 2,
+                  "segment.current": 2,
+                  "segment.freed": 0,
+                  "segment.peak": 2
+                },
+                "lease_request_count": 0,
+                "lease_request_rounded_bytes": 0,
+                "new_host_segment_bytes": 0,
+                "new_host_segment_count": 0,
+                "reserved_minus_active_current_bytes": {
+                  "after": -1,
+                  "before": -1
+                }
+              },
+              "post_verify_pinned": {
+                "allocated_bytes.allocated": 25165826,
+                "allocated_bytes.current": 25165826,
+                "allocated_bytes.freed": 0,
+                "allocated_bytes.peak": 25165826,
+                "allocation.allocated": 4,
+                "allocation.current": 0,
+                "allocation.freed": 4,
+                "allocation.peak": 2,
+                "num_host_alloc": 3,
+                "num_host_free": 0,
+                "reserved_bytes.allocated": 25165825,
+                "reserved_bytes.current": 25165825,
+                "reserved_bytes.freed": 0,
+                "reserved_bytes.peak": 25165825,
+                "segment.allocated": 3,
+                "segment.current": 3,
+                "segment.freed": 0,
+                "segment.peak": 3
+              },
+              "post_verify_pinned_activity": {
+                "lease_request_count": 2,
+                "lease_request_rounded_bytes": 2,
+                "new_host_segment_count": 1,
+                "one_byte_per_lease": true
+              }
+            },
+            "B": {
+              "checks": {
+                "cpu_bf16": true,
+                "earlier_output_kept": true,
+                "input_not_modified": true,
+                "output_independent_of_input": true,
+                "parameters_not_modified": true,
+                "public_numeric": true
+              },
+              "launch": {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "constants": [
+                  1027,
+                  512,
+                  4,
+                  512
+                ],
+                "cubin_sha256": "93609d56e8de041e7dc24a38a5b905a98b7f9e53d6cd9211fd46433611c177f1",
+                "dynamic_shared_bytes": 1024,
+                "grid": [
+                  257,
+                  1,
+                  1
+                ],
+                "ptx_sha256": "e86b4b1ab6736ed1efc0b1ea97f695fb390178bf393faad2341c623d2fb08a55",
+                "regs_per_thread": 55,
+                "spills": 0,
+                "warps": 4
+              },
+              "peak_gpu_delta_bytes": 2103296,
+              "pinned_allocator": {
+                "active_bucket_peak_delta_bytes": 2097152,
+                "after": {
+                  "allocated_bytes.allocated": 27262980,
+                  "allocated_bytes.current": 27262978,
+                  "allocated_bytes.freed": 2,
+                  "allocated_bytes.peak": 27262978,
+                  "allocation.allocated": 7,
+                  "allocation.current": 1,
+                  "allocation.freed": 6,
+                  "allocation.peak": 1,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "before": {
+                  "allocated_bytes.allocated": 25165828,
+                  "allocated_bytes.current": 25165826,
+                  "allocated_bytes.freed": 2,
+                  "allocated_bytes.peak": 25165826,
+                  "allocation.allocated": 6,
+                  "allocation.current": 0,
+                  "allocation.freed": 6,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 3,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 25165825,
+                  "reserved_bytes.current": 25165825,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 25165825,
+                  "segment.allocated": 3,
+                  "segment.current": 3,
+                  "segment.freed": 0,
+                  "segment.peak": 3
+                },
+                "lease_request_count": 1,
+                "lease_request_rounded_bytes": 2097152,
+                "new_host_segment_bytes": 2097152,
+                "new_host_segment_count": 1,
+                "reserved_minus_active_current_bytes": {
+                  "after": -1,
+                  "before": -1
+                }
+              },
+              "post_verify_pinned": {
+                "allocated_bytes.allocated": 27262982,
+                "allocated_bytes.current": 27262979,
+                "allocated_bytes.freed": 3,
+                "allocated_bytes.peak": 27262979,
+                "allocation.allocated": 9,
+                "allocation.current": 0,
+                "allocation.freed": 9,
+                "allocation.peak": 2,
+                "num_host_alloc": 4,
+                "num_host_free": 0,
+                "reserved_bytes.allocated": 27262977,
+                "reserved_bytes.current": 27262977,
+                "reserved_bytes.freed": 0,
+                "reserved_bytes.peak": 27262977,
+                "segment.allocated": 4,
+                "segment.current": 4,
+                "segment.freed": 0,
+                "segment.peak": 4
+              },
+              "post_verify_pinned_activity": {
+                "lease_request_count": 2,
+                "lease_request_rounded_bytes": 2,
+                "new_host_segment_count": 0,
+                "one_byte_per_lease": true
+              }
+            }
+          },
+          "bitwise_across_arms": true,
+          "independent_outputs": true,
+          "refreshed_inputs_and_params_in_place": false,
+          "stream": "default"
+        },
+        {
+          "arms": {
+            "A": {
+              "checks": {
+                "cpu_bf16": true,
+                "earlier_output_kept": true,
+                "input_not_modified": true,
+                "output_independent_of_input": true,
+                "parameters_not_modified": true,
+                "public_numeric": true
+              },
+              "launch": {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "constants": [
+                  1027,
+                  512,
+                  4,
+                  512
+                ],
+                "cubin_sha256": "93609d56e8de041e7dc24a38a5b905a98b7f9e53d6cd9211fd46433611c177f1",
+                "dynamic_shared_bytes": 1024,
+                "grid": [
+                  257,
+                  1,
+                  1
+                ],
+                "ptx_sha256": "e86b4b1ab6736ed1efc0b1ea97f695fb390178bf393faad2341c623d2fb08a55",
+                "regs_per_thread": 55,
+                "spills": 0,
+                "warps": 4
+              },
+              "peak_gpu_delta_bytes": 2103296,
+              "pinned_allocator": {
+                "active_bucket_peak_delta_bytes": 0,
+                "after": {
+                  "allocated_bytes.allocated": 27262986,
+                  "allocated_bytes.current": 27262979,
+                  "allocated_bytes.freed": 7,
+                  "allocated_bytes.peak": 27262979,
+                  "allocation.allocated": 13,
+                  "allocation.current": 0,
+                  "allocation.freed": 13,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "before": {
+                  "allocated_bytes.allocated": 27262986,
+                  "allocated_bytes.current": 27262979,
+                  "allocated_bytes.freed": 7,
+                  "allocated_bytes.peak": 27262979,
+                  "allocation.allocated": 13,
+                  "allocation.current": 0,
+                  "allocation.freed": 13,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "lease_request_count": 0,
+                "lease_request_rounded_bytes": 0,
+                "new_host_segment_bytes": 0,
+                "new_host_segment_count": 0,
+                "reserved_minus_active_current_bytes": {
+                  "after": -2,
+                  "before": -2
+                }
+              },
+              "post_verify_pinned": {
+                "allocated_bytes.allocated": 27262988,
+                "allocated_bytes.current": 27262979,
+                "allocated_bytes.freed": 9,
+                "allocated_bytes.peak": 27262980,
+                "allocation.allocated": 15,
+                "allocation.current": 0,
+                "allocation.freed": 15,
+                "allocation.peak": 1,
+                "num_host_alloc": 4,
+                "num_host_free": 0,
+                "reserved_bytes.allocated": 27262977,
+                "reserved_bytes.current": 27262977,
+                "reserved_bytes.freed": 0,
+                "reserved_bytes.peak": 27262977,
+                "segment.allocated": 4,
+                "segment.current": 4,
+                "segment.freed": 0,
+                "segment.peak": 4
+              },
+              "post_verify_pinned_activity": {
+                "lease_request_count": 2,
+                "lease_request_rounded_bytes": 2,
+                "new_host_segment_count": 0,
+                "one_byte_per_lease": true
+              }
+            },
+            "A0": {
+              "checks": {
+                "cpu_bf16": true,
+                "earlier_output_kept": true,
+                "input_not_modified": true,
+                "output_independent_of_input": true,
+                "parameters_not_modified": true,
+                "public_numeric": true
+              },
+              "launch": {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "constants": [
+                  1027,
+                  512,
+                  4,
+                  512
+                ],
+                "cubin_sha256": "93609d56e8de041e7dc24a38a5b905a98b7f9e53d6cd9211fd46433611c177f1",
+                "dynamic_shared_bytes": 1024,
+                "grid": [
+                  257,
+                  1,
+                  1
+                ],
+                "ptx_sha256": "e86b4b1ab6736ed1efc0b1ea97f695fb390178bf393faad2341c623d2fb08a55",
+                "regs_per_thread": 55,
+                "spills": 0,
+                "warps": 4
+              },
+              "peak_gpu_delta_bytes": 2103296,
+              "pinned_allocator": {
+                "active_bucket_peak_delta_bytes": 0,
+                "after": {
+                  "allocated_bytes.allocated": 27262984,
+                  "allocated_bytes.current": 27262979,
+                  "allocated_bytes.freed": 5,
+                  "allocated_bytes.peak": 27262979,
+                  "allocation.allocated": 11,
+                  "allocation.current": 0,
+                  "allocation.freed": 11,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "before": {
+                  "allocated_bytes.allocated": 27262984,
+                  "allocated_bytes.current": 27262979,
+                  "allocated_bytes.freed": 5,
+                  "allocated_bytes.peak": 27262979,
+                  "allocation.allocated": 11,
+                  "allocation.current": 0,
+                  "allocation.freed": 11,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "lease_request_count": 0,
+                "lease_request_rounded_bytes": 0,
+                "new_host_segment_bytes": 0,
+                "new_host_segment_count": 0,
+                "reserved_minus_active_current_bytes": {
+                  "after": -2,
+                  "before": -2
+                }
+              },
+              "post_verify_pinned": {
+                "allocated_bytes.allocated": 27262986,
+                "allocated_bytes.current": 27262979,
+                "allocated_bytes.freed": 7,
+                "allocated_bytes.peak": 27262980,
+                "allocation.allocated": 13,
+                "allocation.current": 0,
+                "allocation.freed": 13,
+                "allocation.peak": 1,
+                "num_host_alloc": 4,
+                "num_host_free": 0,
+                "reserved_bytes.allocated": 27262977,
+                "reserved_bytes.current": 27262977,
+                "reserved_bytes.freed": 0,
+                "reserved_bytes.peak": 27262977,
+                "segment.allocated": 4,
+                "segment.current": 4,
+                "segment.freed": 0,
+                "segment.peak": 4
+              },
+              "post_verify_pinned_activity": {
+                "lease_request_count": 2,
+                "lease_request_rounded_bytes": 2,
+                "new_host_segment_count": 0,
+                "one_byte_per_lease": true
+              }
+            },
+            "B": {
+              "checks": {
+                "cpu_bf16": true,
+                "earlier_output_kept": true,
+                "input_not_modified": true,
+                "output_independent_of_input": true,
+                "parameters_not_modified": true,
+                "public_numeric": true
+              },
+              "launch": {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "constants": [
+                  1027,
+                  512,
+                  4,
+                  512
+                ],
+                "cubin_sha256": "93609d56e8de041e7dc24a38a5b905a98b7f9e53d6cd9211fd46433611c177f1",
+                "dynamic_shared_bytes": 1024,
+                "grid": [
+                  257,
+                  1,
+                  1
+                ],
+                "ptx_sha256": "e86b4b1ab6736ed1efc0b1ea97f695fb390178bf393faad2341c623d2fb08a55",
+                "regs_per_thread": 55,
+                "spills": 0,
+                "warps": 4
+              },
+              "peak_gpu_delta_bytes": 2103296,
+              "pinned_allocator": {
+                "active_bucket_peak_delta_bytes": 2097152,
+                "after": {
+                  "allocated_bytes.allocated": 29360140,
+                  "allocated_bytes.current": 29360131,
+                  "allocated_bytes.freed": 9,
+                  "allocated_bytes.peak": 29360131,
+                  "allocation.allocated": 16,
+                  "allocation.current": 1,
+                  "allocation.freed": 15,
+                  "allocation.peak": 1,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "before": {
+                  "allocated_bytes.allocated": 27262988,
+                  "allocated_bytes.current": 27262979,
+                  "allocated_bytes.freed": 9,
+                  "allocated_bytes.peak": 27262979,
+                  "allocation.allocated": 15,
+                  "allocation.current": 0,
+                  "allocation.freed": 15,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "lease_request_count": 1,
+                "lease_request_rounded_bytes": 2097152,
+                "new_host_segment_bytes": 0,
+                "new_host_segment_count": 0,
+                "reserved_minus_active_current_bytes": {
+                  "after": -2097154,
+                  "before": -2
+                }
+              },
+              "post_verify_pinned": {
+                "allocated_bytes.allocated": 29360142,
+                "allocated_bytes.current": 29360132,
+                "allocated_bytes.freed": 10,
+                "allocated_bytes.peak": 29360132,
+                "allocation.allocated": 18,
+                "allocation.current": 0,
+                "allocation.freed": 18,
+                "allocation.peak": 2,
+                "num_host_alloc": 4,
+                "num_host_free": 0,
+                "reserved_bytes.allocated": 27262977,
+                "reserved_bytes.current": 27262977,
+                "reserved_bytes.freed": 0,
+                "reserved_bytes.peak": 27262977,
+                "segment.allocated": 4,
+                "segment.current": 4,
+                "segment.freed": 0,
+                "segment.peak": 4
+              },
+              "post_verify_pinned_activity": {
+                "lease_request_count": 2,
+                "lease_request_rounded_bytes": 2,
+                "new_host_segment_count": 0,
+                "one_byte_per_lease": true
+              }
+            }
+          },
+          "bitwise_across_arms": true,
+          "independent_outputs": true,
+          "refreshed_inputs_and_params_in_place": true,
+          "stream": "alternate"
+        }
+      ],
+      "warm_median_us": {
+        "A": 210.2576196193695,
+        "A0": 212.00105547904968,
+        "B": 174.52090978622437,
+        "reference": 297.98150062561035
+      },
+      "warm_pinned_after": {
+        "allocated_bytes.allocated": 92274702,
+        "allocated_bytes.current": 92274721,
+        "allocated_bytes.freed": -19,
+        "allocated_bytes.peak": 92274722,
+        "allocation.allocated": 48,
+        "allocation.current": 1,
+        "allocation.freed": 47,
+        "allocation.peak": 2,
+        "num_host_alloc": 4,
+        "num_host_free": 0,
+        "reserved_bytes.allocated": 27262977,
+        "reserved_bytes.current": 27262977,
+        "reserved_bytes.freed": 0,
+        "reserved_bytes.peak": 27262977,
+        "segment.allocated": 4,
+        "segment.current": 4,
+        "segment.freed": 0,
+        "segment.peak": 4
+      },
+      "warm_wall_us": {
+        "A": [
+          212.9592001438141,
+          209.16983485221863,
+          210.2576196193695
+        ],
+        "A0": [
+          214.41727876663208,
+          204.12802696228027,
+          212.00105547904968
+        ],
+        "B": [
+          174.52090978622437,
+          169.49549317359924,
+          178.52559685707092
+        ],
+        "reference": [
+          296.44444584846497,
+          307.05034732818604,
+          297.98150062561035
+        ]
+      }
+    },
+    {
+      "B_margin_above_half_reference_us": [
+        20.114704966545105,
+        39.032101631164544,
+        38.33919763565063
+      ],
+      "B_minus_control_wall_us": {
+        "A": [
+          -78.76902818679807,
+          -52.06465721130374,
+          -47.26126790046691
+        ],
+        "A0": [
+          -54.12548780441283,
+          -39.94628787040713,
+          -53.08091640472411
+        ]
+      },
+      "case": {
+        "calls": 2,
+        "id": "d512-second-extent",
+        "split": "r41-local-research",
+        "workload": {
+          "D": 512,
+          "M": 1533,
+          "family": "norm"
+        }
+      },
+      "cgroup_cpu_block_delta": {
+        "A": [
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 15626
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 11959
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 11952
+          }
+        ],
+        "A0": [
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 11950
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 10949
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 11948
+          }
+        ],
+        "B": [
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 7928
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 7943
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 11955
+          }
+        ],
+        "reference": [
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 15921
+          },
+          {
+            "nr_periods": 1,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 15910
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 19915
+          }
+        ]
+      },
+      "paired_reference_speedup": {
+        "A": [
+          1.3547548842059718,
+          1.3588093702311093,
+          1.39720773565305
+        ],
+        "A0": [
+          1.4732051990346313,
+          1.419341409371893,
+          1.3691527401820534
+        ],
+        "B": [
+          1.8233465835664393,
+          1.6636382898124547,
+          1.6761234001441325
+        ]
+      },
+      "profiles": {
+        "A": {
+          "medians_us": {
+            "d2h_dma_us": 28.384,
+            "d2h_host_api_us": 103.222,
+            "h2d_dma_us": 47.968,
+            "h2d_host_api_us": 112.384,
+            "kernel_us": 2.336,
+            "stage_cpu_us": 0,
+            "stream_sync_us": 1.982
+          },
+          "pinned_after": {
+            "allocated_bytes.allocated": 316669994,
+            "allocated_bytes.current": 316670060,
+            "allocated_bytes.freed": -66,
+            "allocated_bytes.peak": 316670060,
+            "allocation.allocated": 151,
+            "allocation.current": 1,
+            "allocation.freed": 150,
+            "allocation.peak": 3,
+            "num_host_alloc": 5,
+            "num_host_free": 0,
+            "reserved_bytes.allocated": 31457281,
+            "reserved_bytes.current": 31457281,
+            "reserved_bytes.freed": 0,
+            "reserved_bytes.peak": 31457281,
+            "segment.allocated": 5,
+            "segment.current": 5,
+            "segment.freed": 0,
+            "segment.peak": 5
+          },
+          "samples": [
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1569792,
+                "correlation": 1880,
+                "dma_us": 28.513,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 103.348,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                384,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1569792,
+                "correlation": 1861,
+                "dma_us": 50.176,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 249.028,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.752,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 2.524,
+              "window": 0
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1569792,
+                "correlation": 1922,
+                "dma_us": 28.384,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 102.954,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                384,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1569792,
+                "correlation": 1903,
+                "dma_us": 49.825,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 114.68,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.336,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 2.236,
+              "window": 1
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1569792,
+                "correlation": 1964,
+                "dma_us": 28.384,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 101.827,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                384,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1569792,
+                "correlation": 1945,
+                "dma_us": 47.936,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 114.007,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.368,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 2.025,
+              "window": 2
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1569792,
+                "correlation": 2006,
+                "dma_us": 28.352,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 108.95,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                384,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1569792,
+                "correlation": 1987,
+                "dma_us": 46.464,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 110.052,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.336,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.896,
+              "window": 3
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1569792,
+                "correlation": 2048,
+                "dma_us": 28.384,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 103.222,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                384,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1569792,
+                "correlation": 2029,
+                "dma_us": 51.073,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 112.384,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.336,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.838,
+              "window": 4
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1569792,
+                "correlation": 2090,
+                "dma_us": 28.384,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 101.53,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                384,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1569792,
+                "correlation": 2071,
+                "dma_us": 47.968,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 108.509,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.337,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.777,
+              "window": 5
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1569792,
+                "correlation": 2132,
+                "dma_us": 28.385,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 108.331,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                384,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1569792,
+                "correlation": 2113,
+                "dma_us": 37.473,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 83.695,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.336,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.982,
+              "window": 6
+            }
+          ],
+          "trace_sha256": "4d4a80c4b9d5d834205d6fefc21a739b77894bf45d379905194672b2fad21494"
+        },
+        "A0": {
+          "medians_us": {
+            "d2h_dma_us": 28.416,
+            "d2h_host_api_us": 102.164,
+            "h2d_dma_us": 49.377,
+            "h2d_host_api_us": 115.658,
+            "kernel_us": 2.336,
+            "stage_cpu_us": 0,
+            "stream_sync_us": 1.854
+          },
+          "pinned_after": {
+            "allocated_bytes.allocated": 316669994,
+            "allocated_bytes.current": 316670060,
+            "allocated_bytes.freed": -66,
+            "allocated_bytes.peak": 316670060,
+            "allocation.allocated": 151,
+            "allocation.current": 1,
+            "allocation.freed": 150,
+            "allocation.peak": 3,
+            "num_host_alloc": 5,
+            "num_host_free": 0,
+            "reserved_bytes.allocated": 31457281,
+            "reserved_bytes.current": 31457281,
+            "reserved_bytes.freed": 0,
+            "reserved_bytes.peak": 31457281,
+            "segment.allocated": 5,
+            "segment.current": 5,
+            "segment.freed": 0,
+            "segment.peak": 5
+          },
+          "samples": [
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1569792,
+                "correlation": 1498,
+                "dma_us": 28.544,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 105.396,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                384,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1569792,
+                "correlation": 1479,
+                "dma_us": 53.089,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 261.21,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.753,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 2.796,
+              "window": 0
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1569792,
+                "correlation": 1534,
+                "dma_us": 28.385,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 101.08,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                384,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1569792,
+                "correlation": 1515,
+                "dma_us": 51.392,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 120.864,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.304,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 2.08,
+              "window": 1
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1569792,
+                "correlation": 1570,
+                "dma_us": 28.096,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 102.164,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                384,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1569792,
+                "correlation": 1551,
+                "dma_us": 49.152,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 115.658,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.336,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.782,
+              "window": 2
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1569792,
+                "correlation": 1606,
+                "dma_us": 28.416,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 107.424,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                384,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1569792,
+                "correlation": 1587,
+                "dma_us": 48.929,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 114.527,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.368,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.776,
+              "window": 3
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1569792,
+                "correlation": 1642,
+                "dma_us": 28.416,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 100.369,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                384,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1569792,
+                "correlation": 1623,
+                "dma_us": 52.481,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 125.044,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.304,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.902,
+              "window": 4
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1569792,
+                "correlation": 1678,
+                "dma_us": 28.416,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 101.191,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                384,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1569792,
+                "correlation": 1659,
+                "dma_us": 49.377,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 110.283,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.368,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.854,
+              "window": 5
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1569792,
+                "correlation": 1714,
+                "dma_us": 28.416,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 103.743,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                384,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1569792,
+                "correlation": 1695,
+                "dma_us": 38.368,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 86.068,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.336,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.834,
+              "window": 6
+            }
+          ],
+          "trace_sha256": "e4aa52c5b5d56f394ac4cb2070c1de8ecad6b789c2b3d4674dc0502b09e23008"
+        },
+        "B": {
+          "medians_us": {
+            "d2h_dma_us": 30.496,
+            "d2h_host_api_us": 101.204,
+            "h2d_dma_us": 48.128,
+            "h2d_host_api_us": 6.27,
+            "kernel_us": 2.336,
+            "stage_cpu_us": 27.657,
+            "stream_sync_us": 1.725
+          },
+          "pinned_after": {
+            "allocated_bytes.allocated": 339738666,
+            "allocated_bytes.current": 339738743,
+            "allocated_bytes.freed": -77,
+            "allocated_bytes.peak": 339738743,
+            "allocation.allocated": 162,
+            "allocation.current": 1,
+            "allocation.freed": 161,
+            "allocation.peak": 3,
+            "num_host_alloc": 5,
+            "num_host_free": 0,
+            "reserved_bytes.allocated": 31457281,
+            "reserved_bytes.current": 31457281,
+            "reserved_bytes.freed": 0,
+            "reserved_bytes.peak": 31457281,
+            "segment.allocated": 5,
+            "segment.current": 5,
+            "segment.freed": 0,
+            "segment.peak": 5
+          },
+          "samples": [
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1569792,
+                "correlation": 2315,
+                "dma_us": 28.128,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 105.306,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                384,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1569792,
+                "correlation": 2296,
+                "dma_us": 42.528,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 138.347,
+                "host_kind": "pinned"
+              },
+              "kernel_us": 2.784,
+              "stage_cpu_us": 32.69,
+              "stream_sync_us": 2.506,
+              "window": 0
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1569792,
+                "correlation": 2362,
+                "dma_us": 29.376,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 100.28,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                384,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1569792,
+                "correlation": 2343,
+                "dma_us": 48.064,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 6.989,
+                "host_kind": "pinned"
+              },
+              "kernel_us": 2.304,
+              "stage_cpu_us": 29.032,
+              "stream_sync_us": 2.021,
+              "window": 1
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1569792,
+                "correlation": 2409,
+                "dma_us": 30.496,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 100.079,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                384,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1569792,
+                "correlation": 2390,
+                "dma_us": 48.544,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 6.505,
+                "host_kind": "pinned"
+              },
+              "kernel_us": 2.304,
+              "stage_cpu_us": 28.095,
+              "stream_sync_us": 1.948,
+              "window": 2
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1569792,
+                "correlation": 2456,
+                "dma_us": 30.368,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 99.917,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                384,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1569792,
+                "correlation": 2437,
+                "dma_us": 47.264,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 5.907,
+                "host_kind": "pinned"
+              },
+              "kernel_us": 2.336,
+              "stage_cpu_us": 26.639,
+              "stream_sync_us": 1.644,
+              "window": 3
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1569792,
+                "correlation": 2503,
+                "dma_us": 31.105,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 102.119,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                384,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1569792,
+                "correlation": 2484,
+                "dma_us": 48.128,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 6.27,
+                "host_kind": "pinned"
+              },
+              "kernel_us": 2.336,
+              "stage_cpu_us": 26.505,
+              "stream_sync_us": 1.725,
+              "window": 4
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1569792,
+                "correlation": 2550,
+                "dma_us": 31.008,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 112.565,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                384,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1569792,
+                "correlation": 2531,
+                "dma_us": 49.441,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 5.573,
+                "host_kind": "pinned"
+              },
+              "kernel_us": 2.368,
+              "stage_cpu_us": 27.657,
+              "stream_sync_us": 1.625,
+              "window": 5
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 1569792,
+                "correlation": 2597,
+                "dma_us": 31.072,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 101.204,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                384,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 1569792,
+                "correlation": 2578,
+                "dma_us": 49.473,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 5.551,
+                "host_kind": "pinned"
+              },
+              "kernel_us": 2.336,
+              "stage_cpu_us": 26.743,
+              "stream_sync_us": 1.672,
+              "window": 6
+            }
+          ],
+          "trace_sha256": "8d32950d7274014086eb720ac76b3640d87c7c50d176516c416c914e232ee7fb"
+        }
+      },
+      "round_seconds": {
+        "A": [
+          0.00030649974942207334,
+          0.0002841487526893616,
+          0.00028401315212249755
+        ],
+        "A0": [
+          0.0002818562090396881,
+          0.000272030383348465,
+          0.00028983280062675474
+        ],
+        "B": [
+          0.00022773072123527527,
+          0.00023208409547805786,
+          0.00023675188422203063
+        ],
+        "reference": [
+          0.00041523203253746033,
+          0.0003861039876937866,
+          0.00039682537317276
+        ]
+      },
+      "state": [
+        {
+          "arms": {
+            "A": {
+              "checks": {
+                "cpu_bf16": true,
+                "earlier_output_kept": true,
+                "input_not_modified": true,
+                "output_independent_of_input": true,
+                "parameters_not_modified": true,
+                "public_numeric": true
+              },
+              "launch": {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "constants": [
+                  1533,
+                  512,
+                  4,
+                  512
+                ],
+                "cubin_sha256": "4176e5edbcce34af4cefa34821eb553c26f82965c725b0811ca3e152f13aebf2",
+                "dynamic_shared_bytes": 1024,
+                "grid": [
+                  384,
+                  1,
+                  1
+                ],
+                "ptx_sha256": "7da4b1663bd40b6510b4522a651a66ebd5311770622224224053149e05b2dff5",
+                "regs_per_thread": 55,
+                "spills": 0,
+                "warps": 4
+              },
+              "peak_gpu_delta_bytes": 3139584,
+              "pinned_allocator": {
+                "active_bucket_peak_delta_bytes": 0,
+                "after": {
+                  "allocated_bytes.allocated": 92274704,
+                  "allocated_bytes.current": 92274722,
+                  "allocated_bytes.freed": -18,
+                  "allocated_bytes.peak": 92274722,
+                  "allocation.allocated": 50,
+                  "allocation.current": 0,
+                  "allocation.freed": 50,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "before": {
+                  "allocated_bytes.allocated": 92274704,
+                  "allocated_bytes.current": 92274722,
+                  "allocated_bytes.freed": -18,
+                  "allocated_bytes.peak": 92274722,
+                  "allocation.allocated": 50,
+                  "allocation.current": 0,
+                  "allocation.freed": 50,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "lease_request_count": 0,
+                "lease_request_rounded_bytes": 0,
+                "new_host_segment_bytes": 0,
+                "new_host_segment_count": 0,
+                "reserved_minus_active_current_bytes": {
+                  "after": -65011745,
+                  "before": -65011745
+                }
+              },
+              "post_verify_pinned": {
+                "allocated_bytes.allocated": 92274706,
+                "allocated_bytes.current": 92274722,
+                "allocated_bytes.freed": -16,
+                "allocated_bytes.peak": 92274723,
+                "allocation.allocated": 52,
+                "allocation.current": 0,
+                "allocation.freed": 52,
+                "allocation.peak": 1,
+                "num_host_alloc": 4,
+                "num_host_free": 0,
+                "reserved_bytes.allocated": 27262977,
+                "reserved_bytes.current": 27262977,
+                "reserved_bytes.freed": 0,
+                "reserved_bytes.peak": 27262977,
+                "segment.allocated": 4,
+                "segment.current": 4,
+                "segment.freed": 0,
+                "segment.peak": 4
+              },
+              "post_verify_pinned_activity": {
+                "lease_request_count": 2,
+                "lease_request_rounded_bytes": 2,
+                "new_host_segment_count": 0,
+                "one_byte_per_lease": true
+              }
+            },
+            "A0": {
+              "checks": {
+                "cpu_bf16": true,
+                "earlier_output_kept": true,
+                "input_not_modified": true,
+                "output_independent_of_input": true,
+                "parameters_not_modified": true,
+                "public_numeric": true
+              },
+              "launch": {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "constants": [
+                  1533,
+                  512,
+                  4,
+                  512
+                ],
+                "cubin_sha256": "4176e5edbcce34af4cefa34821eb553c26f82965c725b0811ca3e152f13aebf2",
+                "dynamic_shared_bytes": 1024,
+                "grid": [
+                  384,
+                  1,
+                  1
+                ],
+                "ptx_sha256": "7da4b1663bd40b6510b4522a651a66ebd5311770622224224053149e05b2dff5",
+                "regs_per_thread": 55,
+                "spills": 0,
+                "warps": 4
+              },
+              "peak_gpu_delta_bytes": 3139584,
+              "pinned_allocator": {
+                "active_bucket_peak_delta_bytes": 0,
+                "after": {
+                  "allocated_bytes.allocated": 92274702,
+                  "allocated_bytes.current": 92274721,
+                  "allocated_bytes.freed": -19,
+                  "allocated_bytes.peak": 92274721,
+                  "allocation.allocated": 48,
+                  "allocation.current": 1,
+                  "allocation.freed": 47,
+                  "allocation.peak": 1,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "before": {
+                  "allocated_bytes.allocated": 92274702,
+                  "allocated_bytes.current": 92274721,
+                  "allocated_bytes.freed": -19,
+                  "allocated_bytes.peak": 92274721,
+                  "allocation.allocated": 48,
+                  "allocation.current": 1,
+                  "allocation.freed": 47,
+                  "allocation.peak": 1,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "lease_request_count": 0,
+                "lease_request_rounded_bytes": 0,
+                "new_host_segment_bytes": 0,
+                "new_host_segment_count": 0,
+                "reserved_minus_active_current_bytes": {
+                  "after": -65011744,
+                  "before": -65011744
+                }
+              },
+              "post_verify_pinned": {
+                "allocated_bytes.allocated": 92274704,
+                "allocated_bytes.current": 92274722,
+                "allocated_bytes.freed": -18,
+                "allocated_bytes.peak": 92274722,
+                "allocation.allocated": 50,
+                "allocation.current": 0,
+                "allocation.freed": 50,
+                "allocation.peak": 2,
+                "num_host_alloc": 4,
+                "num_host_free": 0,
+                "reserved_bytes.allocated": 27262977,
+                "reserved_bytes.current": 27262977,
+                "reserved_bytes.freed": 0,
+                "reserved_bytes.peak": 27262977,
+                "segment.allocated": 4,
+                "segment.current": 4,
+                "segment.freed": 0,
+                "segment.peak": 4
+              },
+              "post_verify_pinned_activity": {
+                "lease_request_count": 2,
+                "lease_request_rounded_bytes": 2,
+                "new_host_segment_count": 0,
+                "one_byte_per_lease": true
+              }
+            },
+            "B": {
+              "checks": {
+                "cpu_bf16": true,
+                "earlier_output_kept": true,
+                "input_not_modified": true,
+                "output_independent_of_input": true,
+                "parameters_not_modified": true,
+                "public_numeric": true
+              },
+              "launch": {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "constants": [
+                  1533,
+                  512,
+                  4,
+                  512
+                ],
+                "cubin_sha256": "4176e5edbcce34af4cefa34821eb553c26f82965c725b0811ca3e152f13aebf2",
+                "dynamic_shared_bytes": 1024,
+                "grid": [
+                  384,
+                  1,
+                  1
+                ],
+                "ptx_sha256": "7da4b1663bd40b6510b4522a651a66ebd5311770622224224053149e05b2dff5",
+                "regs_per_thread": 55,
+                "spills": 0,
+                "warps": 4
+              },
+              "peak_gpu_delta_bytes": 3139584,
+              "pinned_allocator": {
+                "active_bucket_peak_delta_bytes": 2097152,
+                "after": {
+                  "allocated_bytes.allocated": 94371858,
+                  "allocated_bytes.current": 94371874,
+                  "allocated_bytes.freed": -16,
+                  "allocated_bytes.peak": 94371874,
+                  "allocation.allocated": 53,
+                  "allocation.current": 1,
+                  "allocation.freed": 52,
+                  "allocation.peak": 1,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "before": {
+                  "allocated_bytes.allocated": 92274706,
+                  "allocated_bytes.current": 92274722,
+                  "allocated_bytes.freed": -16,
+                  "allocated_bytes.peak": 92274722,
+                  "allocation.allocated": 52,
+                  "allocation.current": 0,
+                  "allocation.freed": 52,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "lease_request_count": 1,
+                "lease_request_rounded_bytes": 2097152,
+                "new_host_segment_bytes": 0,
+                "new_host_segment_count": 0,
+                "reserved_minus_active_current_bytes": {
+                  "after": -67108897,
+                  "before": -65011745
+                }
+              },
+              "post_verify_pinned": {
+                "allocated_bytes.allocated": 94371860,
+                "allocated_bytes.current": 94371875,
+                "allocated_bytes.freed": -15,
+                "allocated_bytes.peak": 94371875,
+                "allocation.allocated": 55,
+                "allocation.current": 0,
+                "allocation.freed": 55,
+                "allocation.peak": 2,
+                "num_host_alloc": 4,
+                "num_host_free": 0,
+                "reserved_bytes.allocated": 27262977,
+                "reserved_bytes.current": 27262977,
+                "reserved_bytes.freed": 0,
+                "reserved_bytes.peak": 27262977,
+                "segment.allocated": 4,
+                "segment.current": 4,
+                "segment.freed": 0,
+                "segment.peak": 4
+              },
+              "post_verify_pinned_activity": {
+                "lease_request_count": 2,
+                "lease_request_rounded_bytes": 2,
+                "new_host_segment_count": 0,
+                "one_byte_per_lease": true
+              }
+            }
+          },
+          "bitwise_across_arms": true,
+          "independent_outputs": true,
+          "refreshed_inputs_and_params_in_place": false,
+          "stream": "default"
+        },
+        {
+          "arms": {
+            "A": {
+              "checks": {
+                "cpu_bf16": true,
+                "earlier_output_kept": true,
+                "input_not_modified": true,
+                "output_independent_of_input": true,
+                "parameters_not_modified": true,
+                "public_numeric": true
+              },
+              "launch": {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "constants": [
+                  1533,
+                  512,
+                  4,
+                  512
+                ],
+                "cubin_sha256": "4176e5edbcce34af4cefa34821eb553c26f82965c725b0811ca3e152f13aebf2",
+                "dynamic_shared_bytes": 1024,
+                "grid": [
+                  384,
+                  1,
+                  1
+                ],
+                "ptx_sha256": "7da4b1663bd40b6510b4522a651a66ebd5311770622224224053149e05b2dff5",
+                "regs_per_thread": 55,
+                "spills": 0,
+                "warps": 4
+              },
+              "peak_gpu_delta_bytes": 3139584,
+              "pinned_allocator": {
+                "active_bucket_peak_delta_bytes": 0,
+                "after": {
+                  "allocated_bytes.allocated": 94371864,
+                  "allocated_bytes.current": 94371875,
+                  "allocated_bytes.freed": -11,
+                  "allocated_bytes.peak": 94371875,
+                  "allocation.allocated": 59,
+                  "allocation.current": 0,
+                  "allocation.freed": 59,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "before": {
+                  "allocated_bytes.allocated": 94371864,
+                  "allocated_bytes.current": 94371875,
+                  "allocated_bytes.freed": -11,
+                  "allocated_bytes.peak": 94371875,
+                  "allocation.allocated": 59,
+                  "allocation.current": 0,
+                  "allocation.freed": 59,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "lease_request_count": 0,
+                "lease_request_rounded_bytes": 0,
+                "new_host_segment_bytes": 0,
+                "new_host_segment_count": 0,
+                "reserved_minus_active_current_bytes": {
+                  "after": -67108898,
+                  "before": -67108898
+                }
+              },
+              "post_verify_pinned": {
+                "allocated_bytes.allocated": 94371866,
+                "allocated_bytes.current": 94371875,
+                "allocated_bytes.freed": -9,
+                "allocated_bytes.peak": 94371876,
+                "allocation.allocated": 61,
+                "allocation.current": 0,
+                "allocation.freed": 61,
+                "allocation.peak": 1,
+                "num_host_alloc": 4,
+                "num_host_free": 0,
+                "reserved_bytes.allocated": 27262977,
+                "reserved_bytes.current": 27262977,
+                "reserved_bytes.freed": 0,
+                "reserved_bytes.peak": 27262977,
+                "segment.allocated": 4,
+                "segment.current": 4,
+                "segment.freed": 0,
+                "segment.peak": 4
+              },
+              "post_verify_pinned_activity": {
+                "lease_request_count": 2,
+                "lease_request_rounded_bytes": 2,
+                "new_host_segment_count": 0,
+                "one_byte_per_lease": true
+              }
+            },
+            "A0": {
+              "checks": {
+                "cpu_bf16": true,
+                "earlier_output_kept": true,
+                "input_not_modified": true,
+                "output_independent_of_input": true,
+                "parameters_not_modified": true,
+                "public_numeric": true
+              },
+              "launch": {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "constants": [
+                  1533,
+                  512,
+                  4,
+                  512
+                ],
+                "cubin_sha256": "4176e5edbcce34af4cefa34821eb553c26f82965c725b0811ca3e152f13aebf2",
+                "dynamic_shared_bytes": 1024,
+                "grid": [
+                  384,
+                  1,
+                  1
+                ],
+                "ptx_sha256": "7da4b1663bd40b6510b4522a651a66ebd5311770622224224053149e05b2dff5",
+                "regs_per_thread": 55,
+                "spills": 0,
+                "warps": 4
+              },
+              "peak_gpu_delta_bytes": 3139584,
+              "pinned_allocator": {
+                "active_bucket_peak_delta_bytes": 0,
+                "after": {
+                  "allocated_bytes.allocated": 94371862,
+                  "allocated_bytes.current": 94371875,
+                  "allocated_bytes.freed": -13,
+                  "allocated_bytes.peak": 94371875,
+                  "allocation.allocated": 57,
+                  "allocation.current": 0,
+                  "allocation.freed": 57,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "before": {
+                  "allocated_bytes.allocated": 94371862,
+                  "allocated_bytes.current": 94371875,
+                  "allocated_bytes.freed": -13,
+                  "allocated_bytes.peak": 94371875,
+                  "allocation.allocated": 57,
+                  "allocation.current": 0,
+                  "allocation.freed": 57,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "lease_request_count": 0,
+                "lease_request_rounded_bytes": 0,
+                "new_host_segment_bytes": 0,
+                "new_host_segment_count": 0,
+                "reserved_minus_active_current_bytes": {
+                  "after": -67108898,
+                  "before": -67108898
+                }
+              },
+              "post_verify_pinned": {
+                "allocated_bytes.allocated": 94371864,
+                "allocated_bytes.current": 94371875,
+                "allocated_bytes.freed": -11,
+                "allocated_bytes.peak": 94371876,
+                "allocation.allocated": 59,
+                "allocation.current": 0,
+                "allocation.freed": 59,
+                "allocation.peak": 1,
+                "num_host_alloc": 4,
+                "num_host_free": 0,
+                "reserved_bytes.allocated": 27262977,
+                "reserved_bytes.current": 27262977,
+                "reserved_bytes.freed": 0,
+                "reserved_bytes.peak": 27262977,
+                "segment.allocated": 4,
+                "segment.current": 4,
+                "segment.freed": 0,
+                "segment.peak": 4
+              },
+              "post_verify_pinned_activity": {
+                "lease_request_count": 2,
+                "lease_request_rounded_bytes": 2,
+                "new_host_segment_count": 0,
+                "one_byte_per_lease": true
+              }
+            },
+            "B": {
+              "checks": {
+                "cpu_bf16": true,
+                "earlier_output_kept": true,
+                "input_not_modified": true,
+                "output_independent_of_input": true,
+                "parameters_not_modified": true,
+                "public_numeric": true
+              },
+              "launch": {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "constants": [
+                  1533,
+                  512,
+                  4,
+                  512
+                ],
+                "cubin_sha256": "4176e5edbcce34af4cefa34821eb553c26f82965c725b0811ca3e152f13aebf2",
+                "dynamic_shared_bytes": 1024,
+                "grid": [
+                  384,
+                  1,
+                  1
+                ],
+                "ptx_sha256": "7da4b1663bd40b6510b4522a651a66ebd5311770622224224053149e05b2dff5",
+                "regs_per_thread": 55,
+                "spills": 0,
+                "warps": 4
+              },
+              "peak_gpu_delta_bytes": 3139584,
+              "pinned_allocator": {
+                "active_bucket_peak_delta_bytes": 2097152,
+                "after": {
+                  "allocated_bytes.allocated": 96469018,
+                  "allocated_bytes.current": 96469027,
+                  "allocated_bytes.freed": -9,
+                  "allocated_bytes.peak": 96469027,
+                  "allocation.allocated": 62,
+                  "allocation.current": 1,
+                  "allocation.freed": 61,
+                  "allocation.peak": 1,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "before": {
+                  "allocated_bytes.allocated": 94371866,
+                  "allocated_bytes.current": 94371875,
+                  "allocated_bytes.freed": -9,
+                  "allocated_bytes.peak": 94371875,
+                  "allocation.allocated": 61,
+                  "allocation.current": 0,
+                  "allocation.freed": 61,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "lease_request_count": 1,
+                "lease_request_rounded_bytes": 2097152,
+                "new_host_segment_bytes": 0,
+                "new_host_segment_count": 0,
+                "reserved_minus_active_current_bytes": {
+                  "after": -69206050,
+                  "before": -67108898
+                }
+              },
+              "post_verify_pinned": {
+                "allocated_bytes.allocated": 96469020,
+                "allocated_bytes.current": 96469028,
+                "allocated_bytes.freed": -8,
+                "allocated_bytes.peak": 96469028,
+                "allocation.allocated": 64,
+                "allocation.current": 0,
+                "allocation.freed": 64,
+                "allocation.peak": 2,
+                "num_host_alloc": 4,
+                "num_host_free": 0,
+                "reserved_bytes.allocated": 27262977,
+                "reserved_bytes.current": 27262977,
+                "reserved_bytes.freed": 0,
+                "reserved_bytes.peak": 27262977,
+                "segment.allocated": 4,
+                "segment.current": 4,
+                "segment.freed": 0,
+                "segment.peak": 4
+              },
+              "post_verify_pinned_activity": {
+                "lease_request_count": 2,
+                "lease_request_rounded_bytes": 2,
+                "new_host_segment_count": 0,
+                "one_byte_per_lease": true
+              }
+            }
+          },
+          "bitwise_across_arms": true,
+          "independent_outputs": true,
+          "refreshed_inputs_and_params_in_place": true,
+          "stream": "alternate"
+        }
+      ],
+      "warm_median_us": {
+        "A": 284.1487526893616,
+        "A0": 281.8562090396881,
+        "B": 232.08409547805786,
+        "reference": 396.82537317276
+      },
+      "warm_pinned_after": {
+        "allocated_bytes.allocated": 159383580,
+        "allocated_bytes.current": 159383617,
+        "allocated_bytes.freed": -37,
+        "allocated_bytes.peak": 159383618,
+        "allocation.allocated": 94,
+        "allocation.current": 1,
+        "allocation.freed": 93,
+        "allocation.peak": 2,
+        "num_host_alloc": 4,
+        "num_host_free": 0,
+        "reserved_bytes.allocated": 27262977,
+        "reserved_bytes.current": 27262977,
+        "reserved_bytes.freed": 0,
+        "reserved_bytes.peak": 27262977,
+        "segment.allocated": 4,
+        "segment.current": 4,
+        "segment.freed": 0,
+        "segment.peak": 4
+      },
+      "warm_wall_us": {
+        "A": [
+          306.49974942207336,
+          284.1487526893616,
+          284.01315212249756
+        ],
+        "A0": [
+          281.8562090396881,
+          272.03038334846497,
+          289.83280062675476
+        ],
+        "B": [
+          227.73072123527527,
+          232.08409547805786,
+          236.75188422203064
+        ],
+        "reference": [
+          415.2320325374603,
+          386.1039876937866,
+          396.82537317276
+        ]
+      }
+    },
+    {
+      "B_margin_above_half_reference_us": [
+        62.83856928348538,
+        45.4094260931015,
+        62.94511258602141
+      ],
+      "B_minus_control_wall_us": {
+        "A": [
+          -306.9385886192322,
+          -67.69895553588869,
+          -36.22621297836307
+        ],
+        "A0": [
+          -95.99924087524417,
+          -58.95718932151793,
+          -48.129260540008566
+        ]
+      },
+      "case": {
+        "calls": 2,
+        "id": "d1024-control",
+        "split": "r41-local-research",
+        "workload": {
+          "D": 1024,
+          "M": 1031,
+          "family": "norm"
+        }
+      },
+      "cgroup_cpu_block_delta": {
+        "A": [
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 14790
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 12731
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 15716
+          }
+        ],
+        "A0": [
+          {
+            "nr_periods": 1,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 13961
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 15058
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 14231
+          }
+        ],
+        "B": [
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 11938
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 11963
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 11892
+          }
+        ],
+        "reference": [
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 19921
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 19919
+          },
+          {
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "usage_usec": 19904
+          }
+        ]
+      },
+      "paired_reference_speedup": {
+        "A": [
+          0.8048539679749368,
+          1.364290754229889,
+          1.4294223300554691
+        ],
+        "A0": [
+          1.2211139912936892,
+          1.39864986691852,
+          1.3820968209889335
+        ],
+        "B": [
+          1.5970074372089802,
+          1.6848214216455635,
+          1.5957166305372517
+        ]
+      },
+      "profiles": {
+        "A": {
+          "medians_us": {
+            "d2h_dma_us": 81.921,
+            "d2h_host_api_us": 144.457,
+            "h2d_dma_us": 104.545,
+            "h2d_host_api_us": 169.297,
+            "kernel_us": 2.528,
+            "stage_cpu_us": 0,
+            "stream_sync_us": 2.736
+          },
+          "pinned_after": {
+            "allocated_bytes.allocated": 339738666,
+            "allocated_bytes.current": 339738743,
+            "allocated_bytes.freed": -77,
+            "allocated_bytes.peak": 339738743,
+            "allocation.allocated": 162,
+            "allocation.current": 1,
+            "allocation.freed": 161,
+            "allocation.peak": 3,
+            "num_host_alloc": 5,
+            "num_host_free": 0,
+            "reserved_bytes.allocated": 31457281,
+            "reserved_bytes.current": 31457281,
+            "reserved_bytes.freed": 0,
+            "reserved_bytes.peak": 31457281,
+            "segment.allocated": 5,
+            "segment.current": 5,
+            "segment.freed": 0,
+            "segment.peak": 5
+          },
+          "samples": [
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 2111488,
+                "correlation": 3347,
+                "dma_us": 82.24,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 168.769,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                258,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 2111488,
+                "correlation": 3328,
+                "dma_us": 104.545,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 340.49,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 3.072,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 3.395,
+              "window": 0
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 2111488,
+                "correlation": 3389,
+                "dma_us": 82.529,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 150.797,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                258,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 2111488,
+                "correlation": 3370,
+                "dma_us": 105.633,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 169.297,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.528,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 3.133,
+              "window": 1
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 2111488,
+                "correlation": 3431,
+                "dma_us": 81.921,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 148.933,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                258,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 2111488,
+                "correlation": 3412,
+                "dma_us": 108.193,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 177.833,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.528,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 2.736,
+              "window": 2
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 2111488,
+                "correlation": 3473,
+                "dma_us": 80.673,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 144.457,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                258,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 2111488,
+                "correlation": 3454,
+                "dma_us": 107.521,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 172.741,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.56,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 2.403,
+              "window": 3
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 2111488,
+                "correlation": 3515,
+                "dma_us": 78.817,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 138.202,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                258,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 2111488,
+                "correlation": 3496,
+                "dma_us": 98.753,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 156.809,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.528,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 3.209,
+              "window": 4
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 2111488,
+                "correlation": 3557,
+                "dma_us": 83.329,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 140.933,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                258,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 2111488,
+                "correlation": 3538,
+                "dma_us": 96.161,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 155.067,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.496,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 2.069,
+              "window": 5
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 2111488,
+                "correlation": 3599,
+                "dma_us": 75.586,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 137.245,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                258,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 2111488,
+                "correlation": 3580,
+                "dma_us": 78.688,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 124.024,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.528,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 2.201,
+              "window": 6
+            }
+          ],
+          "trace_sha256": "650db0ab07005618c78cd222df42fb02a03b288133cbcd652f1b6b6d0926ae58"
+        },
+        "A0": {
+          "medians_us": {
+            "d2h_dma_us": 72.768,
+            "d2h_host_api_us": 129.215,
+            "h2d_dma_us": 100.513,
+            "h2d_host_api_us": 162.754,
+            "kernel_us": 2.56,
+            "stage_cpu_us": 0,
+            "stream_sync_us": 1.882
+          },
+          "pinned_after": {
+            "allocated_bytes.allocated": 339738666,
+            "allocated_bytes.current": 339738743,
+            "allocated_bytes.freed": -77,
+            "allocated_bytes.peak": 339738743,
+            "allocation.allocated": 162,
+            "allocation.current": 1,
+            "allocation.freed": 161,
+            "allocation.peak": 3,
+            "num_host_alloc": 5,
+            "num_host_free": 0,
+            "reserved_bytes.allocated": 31457281,
+            "reserved_bytes.current": 31457281,
+            "reserved_bytes.freed": 0,
+            "reserved_bytes.peak": 31457281,
+            "segment.allocated": 5,
+            "segment.current": 5,
+            "segment.freed": 0,
+            "segment.peak": 5
+          },
+          "samples": [
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 2111488,
+                "correlation": 2965,
+                "dma_us": 72.641,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 130.97,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                258,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 2111488,
+                "correlation": 2946,
+                "dma_us": 100.513,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 293.708,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 3.072,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 2.369,
+              "window": 0
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 2111488,
+                "correlation": 3001,
+                "dma_us": 72.768,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 128.644,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                258,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 2111488,
+                "correlation": 2982,
+                "dma_us": 102.528,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 163.746,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.528,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 2.093,
+              "window": 1
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 2111488,
+                "correlation": 3037,
+                "dma_us": 72.033,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 127.146,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                258,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 2111488,
+                "correlation": 3018,
+                "dma_us": 102.817,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 162.754,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.56,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.838,
+              "window": 2
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 2111488,
+                "correlation": 3073,
+                "dma_us": 72.769,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 128.165,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                258,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 2111488,
+                "correlation": 3054,
+                "dma_us": 100.929,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 164.8,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.56,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.755,
+              "window": 3
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 2111488,
+                "correlation": 3109,
+                "dma_us": 73.345,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 129.215,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                258,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 2111488,
+                "correlation": 3090,
+                "dma_us": 99.297,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 157.856,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.56,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.874,
+              "window": 4
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 2111488,
+                "correlation": 3145,
+                "dma_us": 72.417,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 139.934,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                258,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 2111488,
+                "correlation": 3126,
+                "dma_us": 95.84,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 151.729,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.528,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.98,
+              "window": 5
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 2111488,
+                "correlation": 3181,
+                "dma_us": 75.296,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 132.49,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                258,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 2111488,
+                "correlation": 3162,
+                "dma_us": 77.632,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 121.266,
+                "host_kind": "pageable"
+              },
+              "kernel_us": 2.528,
+              "stage_cpu_us": 0,
+              "stream_sync_us": 1.882,
+              "window": 6
+            }
+          ],
+          "trace_sha256": "bdbaa4a907a7c1cfef7b24a2e22f94e846f740f06cceb1423b06d60ea1930306"
+        },
+        "B": {
+          "medians_us": {
+            "d2h_dma_us": 70.785,
+            "d2h_host_api_us": 139.809,
+            "h2d_dma_us": 63.585,
+            "h2d_host_api_us": 6.774,
+            "kernel_us": 2.528,
+            "stage_cpu_us": 35.7,
+            "stream_sync_us": 1.949
+          },
+          "pinned_after": {
+            "allocated_bytes.allocated": 385876010,
+            "allocated_bytes.current": 385876098,
+            "allocated_bytes.freed": -88,
+            "allocated_bytes.peak": 385876098,
+            "allocation.allocated": 173,
+            "allocation.current": 1,
+            "allocation.freed": 172,
+            "allocation.peak": 3,
+            "num_host_alloc": 5,
+            "num_host_free": 0,
+            "reserved_bytes.allocated": 31457281,
+            "reserved_bytes.current": 31457281,
+            "reserved_bytes.freed": 0,
+            "reserved_bytes.peak": 31457281,
+            "segment.allocated": 5,
+            "segment.current": 5,
+            "segment.freed": 0,
+            "segment.peak": 5
+          },
+          "samples": [
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 2111488,
+                "correlation": 3782,
+                "dma_us": 75.104,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 133.706,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                258,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 2111488,
+                "correlation": 3763,
+                "dma_us": 56.16,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 131.838,
+                "host_kind": "pinned"
+              },
+              "kernel_us": 3.071,
+              "stage_cpu_us": 42.239,
+              "stream_sync_us": 2.784,
+              "window": 0
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 2111488,
+                "correlation": 3829,
+                "dma_us": 70.785,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 139.142,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                258,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 2111488,
+                "correlation": 3810,
+                "dma_us": 62.977,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 7.323,
+                "host_kind": "pinned"
+              },
+              "kernel_us": 2.528,
+              "stage_cpu_us": 38.948,
+              "stream_sync_us": 2.361,
+              "window": 1
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 2111488,
+                "correlation": 3876,
+                "dma_us": 71.553,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 139.269,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                258,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 2111488,
+                "correlation": 3857,
+                "dma_us": 64.352,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 7.385,
+                "host_kind": "pinned"
+              },
+              "kernel_us": 2.528,
+              "stage_cpu_us": 40.922,
+              "stream_sync_us": 2.121,
+              "window": 2
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 2111488,
+                "correlation": 3923,
+                "dma_us": 70.752,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 139.809,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                258,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 2111488,
+                "correlation": 3904,
+                "dma_us": 63.68,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 6.55,
+                "host_kind": "pinned"
+              },
+              "kernel_us": 2.528,
+              "stage_cpu_us": 35.7,
+              "stream_sync_us": 1.944,
+              "window": 3
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 2111488,
+                "correlation": 3970,
+                "dma_us": 70.656,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 141.004,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                258,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 2111488,
+                "correlation": 3951,
+                "dma_us": 63.585,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 6.774,
+                "host_kind": "pinned"
+              },
+              "kernel_us": 2.56,
+              "stage_cpu_us": 34.422,
+              "stream_sync_us": 1.947,
+              "window": 4
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 2111488,
+                "correlation": 4017,
+                "dma_us": 70.689,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 142.341,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                258,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 2111488,
+                "correlation": 3998,
+                "dma_us": 64.129,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 6.318,
+                "host_kind": "pinned"
+              },
+              "kernel_us": 2.528,
+              "stage_cpu_us": 35.328,
+              "stream_sync_us": 1.949,
+              "window": 5
+            },
+            {
+              "block": [
+                128,
+                1,
+                1
+              ],
+              "d2h": {
+                "bytes": 2111488,
+                "correlation": 4064,
+                "dma_us": 70.977,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 140.975,
+                "host_kind": "pageable"
+              },
+              "grid": [
+                258,
+                1,
+                1
+              ],
+              "h2d": {
+                "bytes": 2111488,
+                "correlation": 4045,
+                "dma_us": 63.552,
+                "host_api": "cudaMemcpyAsync",
+                "host_api_us": 6.316,
+                "host_kind": "pinned"
+              },
+              "kernel_us": 2.528,
+              "stage_cpu_us": 34.558,
+              "stream_sync_us": 1.865,
+              "window": 6
+            }
+          ],
+          "trace_sha256": "36e38a24f0b817746c4d8b2deee61541a09724f49c22fe215909fa77edc1976a"
+        }
+      },
+      "round_seconds": {
+        "A": [
+          0.0006187982857227325,
+          0.00035584941506385805,
+          0.0003476172685623169
+        ],
+        "A0": [
+          0.0004078589379787445,
+          0.0003471076488494873,
+          0.0003595203161239624
+        ],
+        "B": [
+          0.00031185969710350036,
+          0.00028815045952796937,
+          0.00031139105558395384
+        ],
+        "reference": [
+          0.00049804225564003,
+          0.00048548206686973574,
+          0.0004968918859958648
+        ]
+      },
+      "state": [
+        {
+          "arms": {
+            "A": {
+              "checks": {
+                "cpu_bf16": true,
+                "earlier_output_kept": true,
+                "input_not_modified": true,
+                "output_independent_of_input": true,
+                "parameters_not_modified": true,
+                "public_numeric": true
+              },
+              "launch": {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "constants": [
+                  1031,
+                  1024,
+                  4,
+                  1024
+                ],
+                "cubin_sha256": "cb4c180e2c4d7c558cfca36bcc13c91a9384b64bc442901d92bb0ffac9bc3d4c",
+                "dynamic_shared_bytes": 64,
+                "grid": [
+                  258,
+                  1,
+                  1
+                ],
+                "ptx_sha256": "3da755b6eda99b3d84f319959f3b1b10c4bbffdd024f752b06c22d3a32dc6de6",
+                "regs_per_thread": 96,
+                "spills": 0,
+                "warps": 4
+              },
+              "peak_gpu_delta_bytes": 4222976,
+              "pinned_allocator": {
+                "active_bucket_peak_delta_bytes": 0,
+                "after": {
+                  "allocated_bytes.allocated": 159383582,
+                  "allocated_bytes.current": 159383618,
+                  "allocated_bytes.freed": -36,
+                  "allocated_bytes.peak": 159383618,
+                  "allocation.allocated": 96,
+                  "allocation.current": 0,
+                  "allocation.freed": 96,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "before": {
+                  "allocated_bytes.allocated": 159383582,
+                  "allocated_bytes.current": 159383618,
+                  "allocated_bytes.freed": -36,
+                  "allocated_bytes.peak": 159383618,
+                  "allocation.allocated": 96,
+                  "allocation.current": 0,
+                  "allocation.freed": 96,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "lease_request_count": 0,
+                "lease_request_rounded_bytes": 0,
+                "new_host_segment_bytes": 0,
+                "new_host_segment_count": 0,
+                "reserved_minus_active_current_bytes": {
+                  "after": -132120641,
+                  "before": -132120641
+                }
+              },
+              "post_verify_pinned": {
+                "allocated_bytes.allocated": 159383584,
+                "allocated_bytes.current": 159383618,
+                "allocated_bytes.freed": -34,
+                "allocated_bytes.peak": 159383619,
+                "allocation.allocated": 98,
+                "allocation.current": 0,
+                "allocation.freed": 98,
+                "allocation.peak": 1,
+                "num_host_alloc": 4,
+                "num_host_free": 0,
+                "reserved_bytes.allocated": 27262977,
+                "reserved_bytes.current": 27262977,
+                "reserved_bytes.freed": 0,
+                "reserved_bytes.peak": 27262977,
+                "segment.allocated": 4,
+                "segment.current": 4,
+                "segment.freed": 0,
+                "segment.peak": 4
+              },
+              "post_verify_pinned_activity": {
+                "lease_request_count": 2,
+                "lease_request_rounded_bytes": 2,
+                "new_host_segment_count": 0,
+                "one_byte_per_lease": true
+              }
+            },
+            "A0": {
+              "checks": {
+                "cpu_bf16": true,
+                "earlier_output_kept": true,
+                "input_not_modified": true,
+                "output_independent_of_input": true,
+                "parameters_not_modified": true,
+                "public_numeric": true
+              },
+              "launch": {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "constants": [
+                  1031,
+                  1024,
+                  4,
+                  1024
+                ],
+                "cubin_sha256": "cb4c180e2c4d7c558cfca36bcc13c91a9384b64bc442901d92bb0ffac9bc3d4c",
+                "dynamic_shared_bytes": 64,
+                "grid": [
+                  258,
+                  1,
+                  1
+                ],
+                "ptx_sha256": "3da755b6eda99b3d84f319959f3b1b10c4bbffdd024f752b06c22d3a32dc6de6",
+                "regs_per_thread": 96,
+                "spills": 0,
+                "warps": 4
+              },
+              "peak_gpu_delta_bytes": 4222976,
+              "pinned_allocator": {
+                "active_bucket_peak_delta_bytes": 0,
+                "after": {
+                  "allocated_bytes.allocated": 159383580,
+                  "allocated_bytes.current": 159383617,
+                  "allocated_bytes.freed": -37,
+                  "allocated_bytes.peak": 159383617,
+                  "allocation.allocated": 94,
+                  "allocation.current": 1,
+                  "allocation.freed": 93,
+                  "allocation.peak": 1,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "before": {
+                  "allocated_bytes.allocated": 159383580,
+                  "allocated_bytes.current": 159383617,
+                  "allocated_bytes.freed": -37,
+                  "allocated_bytes.peak": 159383617,
+                  "allocation.allocated": 94,
+                  "allocation.current": 1,
+                  "allocation.freed": 93,
+                  "allocation.peak": 1,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "lease_request_count": 0,
+                "lease_request_rounded_bytes": 0,
+                "new_host_segment_bytes": 0,
+                "new_host_segment_count": 0,
+                "reserved_minus_active_current_bytes": {
+                  "after": -132120640,
+                  "before": -132120640
+                }
+              },
+              "post_verify_pinned": {
+                "allocated_bytes.allocated": 159383582,
+                "allocated_bytes.current": 159383618,
+                "allocated_bytes.freed": -36,
+                "allocated_bytes.peak": 159383618,
+                "allocation.allocated": 96,
+                "allocation.current": 0,
+                "allocation.freed": 96,
+                "allocation.peak": 2,
+                "num_host_alloc": 4,
+                "num_host_free": 0,
+                "reserved_bytes.allocated": 27262977,
+                "reserved_bytes.current": 27262977,
+                "reserved_bytes.freed": 0,
+                "reserved_bytes.peak": 27262977,
+                "segment.allocated": 4,
+                "segment.current": 4,
+                "segment.freed": 0,
+                "segment.peak": 4
+              },
+              "post_verify_pinned_activity": {
+                "lease_request_count": 2,
+                "lease_request_rounded_bytes": 2,
+                "new_host_segment_count": 0,
+                "one_byte_per_lease": true
+              }
+            },
+            "B": {
+              "checks": {
+                "cpu_bf16": true,
+                "earlier_output_kept": true,
+                "input_not_modified": true,
+                "output_independent_of_input": true,
+                "parameters_not_modified": true,
+                "public_numeric": true
+              },
+              "launch": {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "constants": [
+                  1031,
+                  1024,
+                  4,
+                  1024
+                ],
+                "cubin_sha256": "cb4c180e2c4d7c558cfca36bcc13c91a9384b64bc442901d92bb0ffac9bc3d4c",
+                "dynamic_shared_bytes": 64,
+                "grid": [
+                  258,
+                  1,
+                  1
+                ],
+                "ptx_sha256": "3da755b6eda99b3d84f319959f3b1b10c4bbffdd024f752b06c22d3a32dc6de6",
+                "regs_per_thread": 96,
+                "spills": 0,
+                "warps": 4
+              },
+              "peak_gpu_delta_bytes": 4222976,
+              "pinned_allocator": {
+                "active_bucket_peak_delta_bytes": 4194304,
+                "after": {
+                  "allocated_bytes.allocated": 163577888,
+                  "allocated_bytes.current": 163577922,
+                  "allocated_bytes.freed": -34,
+                  "allocated_bytes.peak": 163577922,
+                  "allocation.allocated": 99,
+                  "allocation.current": 1,
+                  "allocation.freed": 98,
+                  "allocation.peak": 1,
+                  "num_host_alloc": 5,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 31457281,
+                  "reserved_bytes.current": 31457281,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 31457281,
+                  "segment.allocated": 5,
+                  "segment.current": 5,
+                  "segment.freed": 0,
+                  "segment.peak": 5
+                },
+                "before": {
+                  "allocated_bytes.allocated": 159383584,
+                  "allocated_bytes.current": 159383618,
+                  "allocated_bytes.freed": -34,
+                  "allocated_bytes.peak": 159383618,
+                  "allocation.allocated": 98,
+                  "allocation.current": 0,
+                  "allocation.freed": 98,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 4,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 27262977,
+                  "reserved_bytes.current": 27262977,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 27262977,
+                  "segment.allocated": 4,
+                  "segment.current": 4,
+                  "segment.freed": 0,
+                  "segment.peak": 4
+                },
+                "lease_request_count": 1,
+                "lease_request_rounded_bytes": 4194304,
+                "new_host_segment_bytes": 4194304,
+                "new_host_segment_count": 1,
+                "reserved_minus_active_current_bytes": {
+                  "after": -132120641,
+                  "before": -132120641
+                }
+              },
+              "post_verify_pinned": {
+                "allocated_bytes.allocated": 163577890,
+                "allocated_bytes.current": 163577923,
+                "allocated_bytes.freed": -33,
+                "allocated_bytes.peak": 163577923,
+                "allocation.allocated": 101,
+                "allocation.current": 0,
+                "allocation.freed": 101,
+                "allocation.peak": 2,
+                "num_host_alloc": 5,
+                "num_host_free": 0,
+                "reserved_bytes.allocated": 31457281,
+                "reserved_bytes.current": 31457281,
+                "reserved_bytes.freed": 0,
+                "reserved_bytes.peak": 31457281,
+                "segment.allocated": 5,
+                "segment.current": 5,
+                "segment.freed": 0,
+                "segment.peak": 5
+              },
+              "post_verify_pinned_activity": {
+                "lease_request_count": 2,
+                "lease_request_rounded_bytes": 2,
+                "new_host_segment_count": 0,
+                "one_byte_per_lease": true
+              }
+            }
+          },
+          "bitwise_across_arms": true,
+          "independent_outputs": true,
+          "refreshed_inputs_and_params_in_place": false,
+          "stream": "default"
+        },
+        {
+          "arms": {
+            "A": {
+              "checks": {
+                "cpu_bf16": true,
+                "earlier_output_kept": true,
+                "input_not_modified": true,
+                "output_independent_of_input": true,
+                "parameters_not_modified": true,
+                "public_numeric": true
+              },
+              "launch": {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "constants": [
+                  1031,
+                  1024,
+                  4,
+                  1024
+                ],
+                "cubin_sha256": "cb4c180e2c4d7c558cfca36bcc13c91a9384b64bc442901d92bb0ffac9bc3d4c",
+                "dynamic_shared_bytes": 64,
+                "grid": [
+                  258,
+                  1,
+                  1
+                ],
+                "ptx_sha256": "3da755b6eda99b3d84f319959f3b1b10c4bbffdd024f752b06c22d3a32dc6de6",
+                "regs_per_thread": 96,
+                "spills": 0,
+                "warps": 4
+              },
+              "peak_gpu_delta_bytes": 4222976,
+              "pinned_allocator": {
+                "active_bucket_peak_delta_bytes": 0,
+                "after": {
+                  "allocated_bytes.allocated": 163577894,
+                  "allocated_bytes.current": 163577923,
+                  "allocated_bytes.freed": -29,
+                  "allocated_bytes.peak": 163577923,
+                  "allocation.allocated": 105,
+                  "allocation.current": 0,
+                  "allocation.freed": 105,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 5,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 31457281,
+                  "reserved_bytes.current": 31457281,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 31457281,
+                  "segment.allocated": 5,
+                  "segment.current": 5,
+                  "segment.freed": 0,
+                  "segment.peak": 5
+                },
+                "before": {
+                  "allocated_bytes.allocated": 163577894,
+                  "allocated_bytes.current": 163577923,
+                  "allocated_bytes.freed": -29,
+                  "allocated_bytes.peak": 163577923,
+                  "allocation.allocated": 105,
+                  "allocation.current": 0,
+                  "allocation.freed": 105,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 5,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 31457281,
+                  "reserved_bytes.current": 31457281,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 31457281,
+                  "segment.allocated": 5,
+                  "segment.current": 5,
+                  "segment.freed": 0,
+                  "segment.peak": 5
+                },
+                "lease_request_count": 0,
+                "lease_request_rounded_bytes": 0,
+                "new_host_segment_bytes": 0,
+                "new_host_segment_count": 0,
+                "reserved_minus_active_current_bytes": {
+                  "after": -132120642,
+                  "before": -132120642
+                }
+              },
+              "post_verify_pinned": {
+                "allocated_bytes.allocated": 163577896,
+                "allocated_bytes.current": 163577923,
+                "allocated_bytes.freed": -27,
+                "allocated_bytes.peak": 163577924,
+                "allocation.allocated": 107,
+                "allocation.current": 0,
+                "allocation.freed": 107,
+                "allocation.peak": 1,
+                "num_host_alloc": 5,
+                "num_host_free": 0,
+                "reserved_bytes.allocated": 31457281,
+                "reserved_bytes.current": 31457281,
+                "reserved_bytes.freed": 0,
+                "reserved_bytes.peak": 31457281,
+                "segment.allocated": 5,
+                "segment.current": 5,
+                "segment.freed": 0,
+                "segment.peak": 5
+              },
+              "post_verify_pinned_activity": {
+                "lease_request_count": 2,
+                "lease_request_rounded_bytes": 2,
+                "new_host_segment_count": 0,
+                "one_byte_per_lease": true
+              }
+            },
+            "A0": {
+              "checks": {
+                "cpu_bf16": true,
+                "earlier_output_kept": true,
+                "input_not_modified": true,
+                "output_independent_of_input": true,
+                "parameters_not_modified": true,
+                "public_numeric": true
+              },
+              "launch": {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "constants": [
+                  1031,
+                  1024,
+                  4,
+                  1024
+                ],
+                "cubin_sha256": "cb4c180e2c4d7c558cfca36bcc13c91a9384b64bc442901d92bb0ffac9bc3d4c",
+                "dynamic_shared_bytes": 64,
+                "grid": [
+                  258,
+                  1,
+                  1
+                ],
+                "ptx_sha256": "3da755b6eda99b3d84f319959f3b1b10c4bbffdd024f752b06c22d3a32dc6de6",
+                "regs_per_thread": 96,
+                "spills": 0,
+                "warps": 4
+              },
+              "peak_gpu_delta_bytes": 4222976,
+              "pinned_allocator": {
+                "active_bucket_peak_delta_bytes": 0,
+                "after": {
+                  "allocated_bytes.allocated": 163577892,
+                  "allocated_bytes.current": 163577923,
+                  "allocated_bytes.freed": -31,
+                  "allocated_bytes.peak": 163577923,
+                  "allocation.allocated": 103,
+                  "allocation.current": 0,
+                  "allocation.freed": 103,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 5,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 31457281,
+                  "reserved_bytes.current": 31457281,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 31457281,
+                  "segment.allocated": 5,
+                  "segment.current": 5,
+                  "segment.freed": 0,
+                  "segment.peak": 5
+                },
+                "before": {
+                  "allocated_bytes.allocated": 163577892,
+                  "allocated_bytes.current": 163577923,
+                  "allocated_bytes.freed": -31,
+                  "allocated_bytes.peak": 163577923,
+                  "allocation.allocated": 103,
+                  "allocation.current": 0,
+                  "allocation.freed": 103,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 5,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 31457281,
+                  "reserved_bytes.current": 31457281,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 31457281,
+                  "segment.allocated": 5,
+                  "segment.current": 5,
+                  "segment.freed": 0,
+                  "segment.peak": 5
+                },
+                "lease_request_count": 0,
+                "lease_request_rounded_bytes": 0,
+                "new_host_segment_bytes": 0,
+                "new_host_segment_count": 0,
+                "reserved_minus_active_current_bytes": {
+                  "after": -132120642,
+                  "before": -132120642
+                }
+              },
+              "post_verify_pinned": {
+                "allocated_bytes.allocated": 163577894,
+                "allocated_bytes.current": 163577923,
+                "allocated_bytes.freed": -29,
+                "allocated_bytes.peak": 163577924,
+                "allocation.allocated": 105,
+                "allocation.current": 0,
+                "allocation.freed": 105,
+                "allocation.peak": 1,
+                "num_host_alloc": 5,
+                "num_host_free": 0,
+                "reserved_bytes.allocated": 31457281,
+                "reserved_bytes.current": 31457281,
+                "reserved_bytes.freed": 0,
+                "reserved_bytes.peak": 31457281,
+                "segment.allocated": 5,
+                "segment.current": 5,
+                "segment.freed": 0,
+                "segment.peak": 5
+              },
+              "post_verify_pinned_activity": {
+                "lease_request_count": 2,
+                "lease_request_rounded_bytes": 2,
+                "new_host_segment_count": 0,
+                "one_byte_per_lease": true
+              }
+            },
+            "B": {
+              "checks": {
+                "cpu_bf16": true,
+                "earlier_output_kept": true,
+                "input_not_modified": true,
+                "output_independent_of_input": true,
+                "parameters_not_modified": true,
+                "public_numeric": true
+              },
+              "launch": {
+                "block": [
+                  128,
+                  1,
+                  1
+                ],
+                "constants": [
+                  1031,
+                  1024,
+                  4,
+                  1024
+                ],
+                "cubin_sha256": "cb4c180e2c4d7c558cfca36bcc13c91a9384b64bc442901d92bb0ffac9bc3d4c",
+                "dynamic_shared_bytes": 64,
+                "grid": [
+                  258,
+                  1,
+                  1
+                ],
+                "ptx_sha256": "3da755b6eda99b3d84f319959f3b1b10c4bbffdd024f752b06c22d3a32dc6de6",
+                "regs_per_thread": 96,
+                "spills": 0,
+                "warps": 4
+              },
+              "peak_gpu_delta_bytes": 4222976,
+              "pinned_allocator": {
+                "active_bucket_peak_delta_bytes": 4194304,
+                "after": {
+                  "allocated_bytes.allocated": 167772200,
+                  "allocated_bytes.current": 167772227,
+                  "allocated_bytes.freed": -27,
+                  "allocated_bytes.peak": 167772227,
+                  "allocation.allocated": 108,
+                  "allocation.current": 1,
+                  "allocation.freed": 107,
+                  "allocation.peak": 1,
+                  "num_host_alloc": 5,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 31457281,
+                  "reserved_bytes.current": 31457281,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 31457281,
+                  "segment.allocated": 5,
+                  "segment.current": 5,
+                  "segment.freed": 0,
+                  "segment.peak": 5
+                },
+                "before": {
+                  "allocated_bytes.allocated": 163577896,
+                  "allocated_bytes.current": 163577923,
+                  "allocated_bytes.freed": -27,
+                  "allocated_bytes.peak": 163577923,
+                  "allocation.allocated": 107,
+                  "allocation.current": 0,
+                  "allocation.freed": 107,
+                  "allocation.peak": 0,
+                  "num_host_alloc": 5,
+                  "num_host_free": 0,
+                  "reserved_bytes.allocated": 31457281,
+                  "reserved_bytes.current": 31457281,
+                  "reserved_bytes.freed": 0,
+                  "reserved_bytes.peak": 31457281,
+                  "segment.allocated": 5,
+                  "segment.current": 5,
+                  "segment.freed": 0,
+                  "segment.peak": 5
+                },
+                "lease_request_count": 1,
+                "lease_request_rounded_bytes": 4194304,
+                "new_host_segment_bytes": 0,
+                "new_host_segment_count": 0,
+                "reserved_minus_active_current_bytes": {
+                  "after": -136314946,
+                  "before": -132120642
+                }
+              },
+              "post_verify_pinned": {
+                "allocated_bytes.allocated": 167772202,
+                "allocated_bytes.current": 167772228,
+                "allocated_bytes.freed": -26,
+                "allocated_bytes.peak": 167772228,
+                "allocation.allocated": 110,
+                "allocation.current": 0,
+                "allocation.freed": 110,
+                "allocation.peak": 2,
+                "num_host_alloc": 5,
+                "num_host_free": 0,
+                "reserved_bytes.allocated": 31457281,
+                "reserved_bytes.current": 31457281,
+                "reserved_bytes.freed": 0,
+                "reserved_bytes.peak": 31457281,
+                "segment.allocated": 5,
+                "segment.current": 5,
+                "segment.freed": 0,
+                "segment.peak": 5
+              },
+              "post_verify_pinned_activity": {
+                "lease_request_count": 2,
+                "lease_request_rounded_bytes": 2,
+                "new_host_segment_count": 0,
+                "one_byte_per_lease": true
+              }
+            }
+          },
+          "bitwise_across_arms": true,
+          "independent_outputs": true,
+          "refreshed_inputs_and_params_in_place": true,
+          "stream": "alternate"
+        }
+      ],
+      "warm_median_us": {
+        "A": 355.84941506385803,
+        "A0": 359.5203161239624,
+        "B": 311.39105558395386,
+        "reference": 496.89188599586487
+      },
+      "warm_pinned_after": {
+        "allocated_bytes.allocated": 293601322,
+        "allocated_bytes.current": 293601377,
+        "allocated_bytes.freed": -55,
+        "allocated_bytes.peak": 293601378,
+        "allocation.allocated": 140,
+        "allocation.current": 1,
+        "allocation.freed": 139,
+        "allocation.peak": 2,
+        "num_host_alloc": 5,
+        "num_host_free": 0,
+        "reserved_bytes.allocated": 31457281,
+        "reserved_bytes.current": 31457281,
+        "reserved_bytes.freed": 0,
+        "reserved_bytes.peak": 31457281,
+        "segment.allocated": 5,
+        "segment.current": 5,
+        "segment.freed": 0,
+        "segment.peak": 5
+      },
+      "warm_wall_us": {
+        "A": [
+          618.7982857227325,
+          355.84941506385803,
+          347.6172685623169
+        ],
+        "A0": [
+          407.8589379787445,
+          347.1076488494873,
+          359.5203161239624
+        ],
+        "B": [
+          311.85969710350037,
+          288.15045952796936,
+          311.39105558395386
+        ],
+        "reference": [
+          498.04225564002996,
+          485.4820668697357,
+          496.89188599586487
+        ]
+      }
+    }
+  ],
+  "device": "NVIDIA GeForce RTX 5090",
+  "official_score": false,
+  "public": [
+    {
+      "arms": {
+        "A": true,
+        "A0": true,
+        "B": true
+      },
+      "id": "public-matrix-0"
+    },
+    {
+      "arms": {
+        "A": true,
+        "A0": true,
+        "B": true
+      },
+      "id": "public-matrix-1"
+    },
+    {
+      "arms": {
+        "A": true,
+        "A0": true,
+        "B": true
+      },
+      "id": "public-matrix-2"
+    },
+    {
+      "arms": {
+        "A": true,
+        "A0": true,
+        "B": true
+      },
+      "id": "public-conv-0"
+    },
+    {
+      "arms": {
+        "A": true,
+        "A0": true,
+        "B": true
+      },
+      "id": "public-conv-1"
+    },
+    {
+      "arms": {
+        "A": true,
+        "A0": true,
+        "B": true
+      },
+      "id": "public-conv-2"
+    },
+    {
+      "arms": {
+        "A": true,
+        "A0": true,
+        "B": true
+      },
+      "id": "public-norm-0"
+    },
+    {
+      "arms": {
+        "A": true,
+        "A0": true,
+        "B": true
+      },
+      "id": "public-norm-1"
+    },
+    {
+      "arms": {
+        "A": true,
+        "A0": true,
+        "B": true
+      },
+      "id": "public-norm-2"
+    }
+  ],
+  "public_pinned_ledger": {
+    "cases": [
+      {
+        "id": "public-matrix-0",
+        "stats": {
+          "allocated_bytes.allocated": 0,
+          "allocated_bytes.current": 0,
+          "allocated_bytes.freed": 0,
+          "allocated_bytes.peak": 0,
+          "allocation.allocated": 0,
+          "allocation.current": 0,
+          "allocation.freed": 0,
+          "allocation.peak": 0,
+          "num_host_alloc": 0,
+          "num_host_free": 0,
+          "reserved_bytes.allocated": 0,
+          "reserved_bytes.current": 0,
+          "reserved_bytes.freed": 0,
+          "reserved_bytes.peak": 0,
+          "segment.allocated": 0,
+          "segment.current": 0,
+          "segment.freed": 0,
+          "segment.peak": 0
+        }
+      },
+      {
+        "id": "public-matrix-1",
+        "stats": {
+          "allocated_bytes.allocated": 0,
+          "allocated_bytes.current": 0,
+          "allocated_bytes.freed": 0,
+          "allocated_bytes.peak": 0,
+          "allocation.allocated": 0,
+          "allocation.current": 0,
+          "allocation.freed": 0,
+          "allocation.peak": 0,
+          "num_host_alloc": 0,
+          "num_host_free": 0,
+          "reserved_bytes.allocated": 0,
+          "reserved_bytes.current": 0,
+          "reserved_bytes.freed": 0,
+          "reserved_bytes.peak": 0,
+          "segment.allocated": 0,
+          "segment.current": 0,
+          "segment.freed": 0,
+          "segment.peak": 0
+        }
+      },
+      {
+        "id": "public-matrix-2",
+        "stats": {
+          "allocated_bytes.allocated": 0,
+          "allocated_bytes.current": 0,
+          "allocated_bytes.freed": 0,
+          "allocated_bytes.peak": 0,
+          "allocation.allocated": 0,
+          "allocation.current": 0,
+          "allocation.freed": 0,
+          "allocation.peak": 0,
+          "num_host_alloc": 0,
+          "num_host_free": 0,
+          "reserved_bytes.allocated": 0,
+          "reserved_bytes.current": 0,
+          "reserved_bytes.freed": 0,
+          "reserved_bytes.peak": 0,
+          "segment.allocated": 0,
+          "segment.current": 0,
+          "segment.freed": 0,
+          "segment.peak": 0
+        }
+      },
+      {
+        "id": "public-conv-0",
+        "stats": {
+          "allocated_bytes.allocated": 0,
+          "allocated_bytes.current": 0,
+          "allocated_bytes.freed": 0,
+          "allocated_bytes.peak": 0,
+          "allocation.allocated": 0,
+          "allocation.current": 0,
+          "allocation.freed": 0,
+          "allocation.peak": 0,
+          "num_host_alloc": 0,
+          "num_host_free": 0,
+          "reserved_bytes.allocated": 0,
+          "reserved_bytes.current": 0,
+          "reserved_bytes.freed": 0,
+          "reserved_bytes.peak": 0,
+          "segment.allocated": 0,
+          "segment.current": 0,
+          "segment.freed": 0,
+          "segment.peak": 0
+        }
+      },
+      {
+        "id": "public-conv-1",
+        "stats": {
+          "allocated_bytes.allocated": 0,
+          "allocated_bytes.current": 0,
+          "allocated_bytes.freed": 0,
+          "allocated_bytes.peak": 0,
+          "allocation.allocated": 0,
+          "allocation.current": 0,
+          "allocation.freed": 0,
+          "allocation.peak": 0,
+          "num_host_alloc": 0,
+          "num_host_free": 0,
+          "reserved_bytes.allocated": 0,
+          "reserved_bytes.current": 0,
+          "reserved_bytes.freed": 0,
+          "reserved_bytes.peak": 0,
+          "segment.allocated": 0,
+          "segment.current": 0,
+          "segment.freed": 0,
+          "segment.peak": 0
+        }
+      },
+      {
+        "id": "public-conv-2",
+        "stats": {
+          "allocated_bytes.allocated": 0,
+          "allocated_bytes.current": 0,
+          "allocated_bytes.freed": 0,
+          "allocated_bytes.peak": 0,
+          "allocation.allocated": 0,
+          "allocation.current": 0,
+          "allocation.freed": 0,
+          "allocation.peak": 0,
+          "num_host_alloc": 0,
+          "num_host_free": 0,
+          "reserved_bytes.allocated": 0,
+          "reserved_bytes.current": 0,
+          "reserved_bytes.freed": 0,
+          "reserved_bytes.peak": 0,
+          "segment.allocated": 0,
+          "segment.current": 0,
+          "segment.freed": 0,
+          "segment.peak": 0
+        }
+      },
+      {
+        "id": "public-norm-0",
+        "stats": {
+          "allocated_bytes.allocated": 0,
+          "allocated_bytes.current": 0,
+          "allocated_bytes.freed": 0,
+          "allocated_bytes.peak": 0,
+          "allocation.allocated": 0,
+          "allocation.current": 0,
+          "allocation.freed": 0,
+          "allocation.peak": 0,
+          "num_host_alloc": 0,
+          "num_host_free": 0,
+          "reserved_bytes.allocated": 0,
+          "reserved_bytes.current": 0,
+          "reserved_bytes.freed": 0,
+          "reserved_bytes.peak": 0,
+          "segment.allocated": 0,
+          "segment.current": 0,
+          "segment.freed": 0,
+          "segment.peak": 0
+        }
+      },
+      {
+        "id": "public-norm-1",
+        "stats": {
+          "allocated_bytes.allocated": 8388608,
+          "allocated_bytes.current": 8388608,
+          "allocated_bytes.freed": 0,
+          "allocated_bytes.peak": 8388608,
+          "allocation.allocated": 1,
+          "allocation.current": 1,
+          "allocation.freed": 0,
+          "allocation.peak": 1,
+          "num_host_alloc": 1,
+          "num_host_free": 0,
+          "reserved_bytes.allocated": 8388608,
+          "reserved_bytes.current": 8388608,
+          "reserved_bytes.freed": 0,
+          "reserved_bytes.peak": 8388608,
+          "segment.allocated": 1,
+          "segment.current": 1,
+          "segment.freed": 0,
+          "segment.peak": 1
+        }
+      },
+      {
+        "id": "public-norm-2",
+        "stats": {
+          "allocated_bytes.allocated": 25165824,
+          "allocated_bytes.current": 25165825,
+          "allocated_bytes.freed": -1,
+          "allocated_bytes.peak": 25165824,
+          "allocation.allocated": 2,
+          "allocation.current": 1,
+          "allocation.freed": 1,
+          "allocation.peak": 2,
+          "num_host_alloc": 2,
+          "num_host_free": 0,
+          "reserved_bytes.allocated": 25165824,
+          "reserved_bytes.current": 25165824,
+          "reserved_bytes.freed": 0,
+          "reserved_bytes.peak": 25165824,
+          "segment.allocated": 2,
+          "segment.current": 2,
+          "segment.freed": 0,
+          "segment.peak": 2
+        }
+      }
+    ],
+    "initial": {
+      "allocated_bytes.allocated": 0,
+      "allocated_bytes.current": 0,
+      "allocated_bytes.freed": 0,
+      "allocated_bytes.peak": 0,
+      "allocation.allocated": 0,
+      "allocation.current": 0,
+      "allocation.freed": 0,
+      "allocation.peak": 0,
+      "num_host_alloc": 0,
+      "num_host_free": 0,
+      "reserved_bytes.allocated": 0,
+      "reserved_bytes.current": 0,
+      "reserved_bytes.freed": 0,
+      "reserved_bytes.peak": 0,
+      "segment.allocated": 0,
+      "segment.current": 0,
+      "segment.freed": 0,
+      "segment.peak": 0
+    }
+  },
+  "schema_version": 1,
+  "scope": "one RTX 5090; same-card independent research",
+  "summary": {
+    "B_faster_than_A": 9,
+    "B_faster_than_A0": 9,
+    "B_warm_rounds_at_least_2x": 0,
+    "B_workloads_all_three_rounds_at_least_2x": 0,
+    "cgroup_blocks_with_counters": 36,
+    "cgroup_throttle_events": 0,
+    "physical_windows": {
+      "A": 21,
+      "A0": 21,
+      "B": 21
+    },
+    "post_candidate_verifier_one_byte_leases": 36,
+    "public_correct": {
+      "A": 9,
+      "A0": 9,
+      "B": 9
+    },
+    "warm_pairs": 9,
+    "whole_process_pinned_peak_raw_bucket_sum_bytes": 385876098,
+    "whole_process_pinned_peak_reserved_bytes": 31457281
+  },
+  "threads": 4,
+  "torch": "2.8.0a0+5228986c39.nv25.06",
+  "triton": "3.3.0"
+}

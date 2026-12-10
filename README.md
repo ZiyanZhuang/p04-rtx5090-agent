@@ -86,9 +86,11 @@ bash launch.sh --task-file "$TASK_FILE" --dataset-manifest "$DATASET_MANIFEST" -
 | [v2.52](releases/v2.52/) | 无参考探针遇到已知静态拒绝后明确语句和字典边界 |
 | [v2.53](releases/v2.53/) | 允许研究运行启用有预算的 Qwen4 低推理档 |
 | [v2.54](releases/v2.54/) | 私有保留同一轮的两份真实终选候选供复验 |
-| [v2.55](releases/v2.55/) | 公开探针按本次题面的合法维度构造尾部用例 |
+| [v2.55](releases/v2.55/) | 公开探针按题面合法维度构造尾部用例，[双卡完整验证](releases/v2.55/gpu-validation.md) · [同次终选证据](releases/v2.55/probe-and-finalists.md) |
 | [v2.56](releases/v2.56/) | 在研究回执中记录算子族选型前两名与比较依据 |
 
 版本报告区分公开正确性、独立压力代理分、资源检查及无参考变体验证。测试面板与正式评测各有自己的结果。原创源码按 [MIT License](LICENSE) 发布。
 
 [距离 99 分的实测分解](research/proxy-score-headroom.md) · [现场写算子的故障定位](research/qwen-field-guide.md)
+
+[R41 宽 LayerNorm 同卡结果](research/independent-r41/R6-RESULTS.md) · [v2.44 同源委托对照](research/v244-norm-forwarding/report.md)
